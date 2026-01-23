@@ -1,4 +1,4 @@
-![logo](https://drive.google.com/file/d/1arHglmM76QoY88WLrghYu-OXWNAdvATh/view?usp=drivesdk)
+![logo](https://drive.google.com/uc?export=view&id=1ggfE3ZxfwLJBzTkAEl4PmmgGchyMCS_G)
 
 ### Hi there 👋<h2> I'm Shivam Sharma</h2>
 
