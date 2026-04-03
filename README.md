@@ -39,20 +39,51 @@
 - 🔧 &nbsp; AWS | Docker🐳 | Firebase | Flask | GraphQL | Next.js | Kubernetes
 
 <hr>
+<h1>LeetCode — DSA Progress</h1>
 
+<div align="center">
 
+<a href="https://leetcode.com/u/shivam_sharma10230/">
+  <img src="https://leetcard.jacoblin.cool/shivam_sharma10230?theme=dark&font=Karma&ext=heatmap&border=1&radius=10" alt="LeetCode Stats" />
+</a>
 
 <br/><br/>
 
-[![Shivam's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ShivamSharma43&show_icons=true)](https://github.com/ShivamSharma43)
+<a href="https://leetcode.com/u/shivam_sharma10230/">
+  <img src="https://img.shields.io/badge/LeetCode-shivam_sharma10230-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+</a>
 
+</div>
+
+<br/><br/>
+
+<h2>GitHub Stats</h2>
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=ShivamSharma43&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true&count_private=true" height="170" alt="GitHub Stats" />
+&nbsp;&nbsp;
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShivamSharma43&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="170" alt="Top Languages" />
+
+<br/><br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=ShivamSharma43&theme=tokyonight&hide_border=true&stroke=A78BFA&ring=A78BFA&fire=FF6B6B&currStreakLabel=A78BFA" alt="GitHub Streak" />
+
+<br/><br/>
+
+<!-- Contribution Graph -->
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ShivamSharma43&theme=tokyo-night&hide_border=true&area=true&color=A78BFA&line=7C3AED&point=ffffff" alt="Contribution Graph" />
+
+</div>
 <br/>
 
 <br/>
 
-<img src="https://github.com/nirala69/nirala69/blob/master/70804f7e25b11f29db904f2fa7b4cd9d.gif" width="350" align='right'>
+<!-- <h2>GitHub Trophies</h2>
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ShivamSharma43&show_icons=true)
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=ShivamSharma43&theme=tokyonight&no-frame=true&row=1&column=7&margin-w=10" alt="GitHub Trophies" />
+</div> -->
 
 <br><br>
 
