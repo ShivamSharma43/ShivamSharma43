@@ -29,7 +29,7 @@
 
 > [!TIP]
 > ### ⚡ The 30-second version
-> - 💼 **Software & AI Engineer at [Isonapse GmbH](https://isonapse.com)** (local AI-agent security and policy enforcement) and **Software Engineering Intern at [CoreWorks AI](https://coreworks.ai)** (Legend, an AI chief of staff). I hold both roles at the same time.
+> - 💼 **Experience:** Software & AI Engineer at **[Isonapse GmbH](https://isonapse.com)** (local AI-agent security and policy enforcement) · Software Engineering Intern at **[CoreWorks AI](https://coreworks.ai)** (Legend, an AI chief of staff).
 > - 🌍 **350+ pull requests merged upstream since October 2026** into **Microsoft**, **Google Cloud**, **Apache**, **Elastic**, **NVIDIA**, the **Linux Foundation's A2A protocol**, **LiveKit**, **OpenTelemetry**, **Feast** and **Docling**. [See the live dashboard ↗](https://shivamsharma43.github.io/oss-contributions/)
 > - 🐛 **Mostly real bug fixes, not typo PRs**: Arrow IPC edge cases, Iceberg schema evolution, A2A protocol SDKs, agent-governance circuit breakers, Kubernetes operators. Each one reproduced first and shipped with a regression test.
 > - 🤖 **I also build GenAI products**: a LangGraph + local-Llama analytics agent that cites its sources, and an AI exam-paper generator on a BullMQ job queue.
@@ -39,7 +39,7 @@
 
 ## 🧭 About me
 
-I'm a software engineer at two AI startups, **Isonapse** and **CoreWorks AI**, and a computer science student at **BIT Mesra**, specializing in AI and ML. Outside work I'm usually in someone else's codebase: reading an issue, reproducing the bug, tracing it to the line that causes it, and sending a small fix with a test that fails without it.
+I'm a software engineer building with AI agents and a computer science student at **BIT Mesra**, specializing in AI and ML. Outside work I'm usually in someone else's codebase: reading an issue, reproducing the bug, tracing it to the line that causes it, and sending a small fix with a test that fails without it.
 
 That work led me into some big codebases, including Microsoft's agent-governance and AI red-teaming tools, Google Cloud's AI bill-of-materials controller, Apache Arrow and Iceberg, Elastic's connectors and the A2A agent protocol. Between those I build my own full-stack and GenAI projects.
 
@@ -67,7 +67,7 @@ var Me = Engineer{
     <td width="72" align="center" valign="top"><a href="https://isonapse.com"><img src="https://github.com/Isonapse.png?size=112" width="52" alt="Isonapse logo" /></a></td>
     <td valign="top">
 
-**Software & AI Engineer** · **[Isonapse GmbH](https://isonapse.com)** · <img src="https://img.shields.io/badge/current-22C55E?style=flat-square" alt="current role" />
+**Software & AI Engineer** · **[Isonapse GmbH](https://isonapse.com)**
 
 Isonapse is a local security layer for AI agents: it enforces policies on what agents are allowed to do on a developer's machine.
 
@@ -81,7 +81,7 @@ Isonapse is a local security layer for AI agents: it enforces policies on what a
     <td width="72" align="center" valign="top"><a href="https://coreworks.ai"><img src="https://github.com/CoreWorksAI.png?size=112" width="52" alt="CoreWorks AI logo" /></a></td>
     <td valign="top">
 
-**Software Engineering Intern** · **[CoreWorks AI](https://coreworks.ai)** · <img src="https://img.shields.io/badge/current-22C55E?style=flat-square" alt="current role" />
+**Software Engineering Intern** · **[CoreWorks AI](https://coreworks.ai)**
 
 Working on **Legend**, CoreWorks AI's AI chief of staff.
 
