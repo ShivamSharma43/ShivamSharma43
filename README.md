@@ -111,7 +111,7 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 <p align="center">
   <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged"><img src="https://img.shields.io/badge/merged%20upstream-354%20PRs-C4904A?style=for-the-badge&logo=git&logoColor=white" alt="354 merged pull requests"/></a>
   <img src="https://img.shields.io/badge/projects-20-2F6B58?style=for-the-badge&logo=github&logoColor=white" alt="20 projects"/>
-  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43+is%3Aopen"><img src="https://img.shields.io/badge/in%20review-59%20PRs-5E8C5A?style=for-the-badge&logo=githubactions&logoColor=white" alt="59 pull requests in review"/></a>
+  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43+is%3Aopen"><img src="https://img.shields.io/badge/in%20review-61%20PRs-5E8C5A?style=for-the-badge&logo=githubactions&logoColor=white" alt="61 pull requests in review"/></a>
   <img src="https://img.shields.io/badge/since-Oct%202026-334155?style=for-the-badge" alt="since Oct 2026"/>
 </p>
 <p align="center">
@@ -159,14 +159,14 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 <!-- LATEST:START -->
 | Repository | Pull request | Status |
 |:--|:--|:--:|
+| [k8sgpt-ai/k8sgpt](https://github.com/k8sgpt-ai/k8sgpt) | [fix: count beta-annotated default StorageClasses in the storage analyzer](https://github.com/k8sgpt-ai/k8sgpt/pull/1976) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
+| [k8sgpt-ai/k8sgpt](https://github.com/k8sgpt-ai/k8sgpt) | [fix: do not report kube-root-ca.crt as an unused ConfigMap](https://github.com/k8sgpt-ai/k8sgpt/pull/1975) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
+| [microsoft/PyRIT](https://github.com/microsoft/PyRIT) | [FIX: Detect indented Perl and Raku module statements in PackageHallucinationScorer](https://github.com/microsoft/PyRIT/pull/4752) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
 | [a2aproject/a2a-python](https://github.com/a2aproject/a2a-python) | [fix(client): map invalid gRPC status details trailers to A2AClientError](https://github.com/a2aproject/a2a-python/pull/1551) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
 | [k8sgpt-ai/k8sgpt](https://github.com/k8sgpt-ai/k8sgpt) | [fix: report privileged init containers in the security analyzer](https://github.com/k8sgpt-ai/k8sgpt/pull/1974) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
 | [k8sgpt-ai/k8sgpt](https://github.com/k8sgpt-ai/k8sgpt) | [fix: consider eventTime and series when picking the latest event](https://github.com/k8sgpt-ai/k8sgpt/pull/1973) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
 | [a2aproject/a2a-python](https://github.com/a2aproject/a2a-python) | [fix(server): write v0.3-format rows to a custom table_name](https://github.com/a2aproject/a2a-python/pull/1544) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
 | [apache/iceberg-go](https://github.com/apache/iceberg-go) | [fix(table): allow re-adding a removed partition field name on v1 tables](https://github.com/apache/iceberg-go/pull/2753) | <img src="https://img.shields.io/badge/merged-A0703C?style=flat-square&logo=git&logoColor=white" alt="merged"/> |
-| [k8sgpt-ai/k8sgpt](https://github.com/k8sgpt-ai/k8sgpt) | [fix: only require requests on hpa targets scaled by utilization](https://github.com/k8sgpt-ai/k8sgpt/pull/1971) | <img src="https://img.shields.io/badge/merged-A0703C?style=flat-square&logo=git&logoColor=white" alt="merged"/> |
-| [GoogleCloudPlatform/k8s-aibom](https://github.com/GoogleCloudPlatform/k8s-aibom) | [scraper: end the agent and training image patterns at the image name](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/439) | <img src="https://img.shields.io/badge/merged-A0703C?style=flat-square&logo=git&logoColor=white" alt="merged"/> |
-| [microsoft/agent-governance-toolkit](https://github.com/microsoft/agent-governance-toolkit) | [fix(agent-sre): bound the tool-call sequence buffer when sequential detection is off](https://github.com/microsoft/agent-governance-toolkit/pull/4664) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
 <!-- LATEST:END -->
 
 <!-- ALL:START -->
