@@ -105,20 +105,10 @@ var Me = Engineer{
 
 ### 🔁 How I land a fix in a codebase I've never seen
 
-```mermaid
-flowchart LR
-    I(["🐞 Issue / bug report"]) --> R["🔬 Reproduce it<br/>locally"]
-    R --> C["🧭 Trace the<br/>root cause"]
-    C --> T["🧪 Write a test<br/>that fails"]
-    T --> F["🔧 Smallest fix<br/>that passes it"]
-    F --> P["📬 PR that explains<br/>why, not just what"]
-    P --> V{"💬 Review"}
-    V -- "changes requested" --> F
-    V -- "approved" --> M(["✅ Merged upstream"])
-
-    style T stroke:#22d3ee,stroke-width:2px
-    style M stroke:#a78bfa,stroke-width:2px
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/flow-dark.svg" />
+  <img src="assets/flow-light.svg" width="100%" alt="Issue, reproduce, root cause, failing test, fix, review, merged upstream. Review feedback loops back to the fix." />
+</picture>
 
 ### 🛰️ Latest pull requests
 
@@ -700,8 +690,6 @@ flowchart LR
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShivamSharma43&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&hide=jupyter%20notebook,html,css" height="165" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com?user=ShivamSharma43&theme=tokyonight&hide_border=true&ring=A78BFA&fire=F472B6&currStreakLabel=A78BFA" alt="GitHub streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ShivamSharma43&theme=tokyo-night&hide_border=true&area=true&color=A78BFA&line=7C3AED&point=ffffff" width="100%" alt="Contribution activity graph" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShivamSharma43/ShivamSharma43/output/snake-dark.svg" />
