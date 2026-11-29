@@ -13,7 +13,7 @@
 </picture>
 
 <a href="https://github.com/ShivamSharma43">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=820&height=50&lines=350%2B+PRs+merged+into+Microsoft%2C+Google+Cloud%2C+Apache+%26+NVIDIA+%F0%9F%8C%8D;Go+%C2%B7+Python+%C2%B7+TypeScript+%E2%80%94+every+fix+ships+with+a+failing+test+%F0%9F%A7%AA;AI+agents+%C2%B7+agent+protocols+%C2%B7+data+infra+%C2%B7+Kubernetes+%E2%9A%99%EF%B8%8F;Building+GenAI+apps+with+LangGraph%2C+RAG+%26+local+LLMs+%F0%9F%A4%96;B.Tech+CSE+(AI+%26+ML)+%40+BIT+Mesra+%F0%9F%8E%93" alt="Typing animation: what I work on" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=1000&height=50&lines=350%2B+PRs+merged+into+Microsoft%2C+Google+Cloud%2C+Apache+%26+NVIDIA+%F0%9F%8C%8D;Go+%C2%B7+Python+%C2%B7+TypeScript+%E2%80%94+every+fix+ships+with+a+failing+test+%F0%9F%A7%AA;AI+agents+%C2%B7+agent+protocols+%C2%B7+data+infra+%C2%B7+Kubernetes+%E2%9A%99%EF%B8%8F;Building+GenAI+apps+with+LangGraph%2C+RAG+%26+local+LLMs+%F0%9F%A4%96;B.Tech+CSE+(AI+%26+ML)+%40+BIT+Mesra+%F0%9F%8E%93" alt="Typing animation: what I work on" />
 </a>
 
 <p>
