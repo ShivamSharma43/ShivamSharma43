@@ -20,6 +20,7 @@
   <a href="https://portfolio-website-shivamsharma43s-projects.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/shivam-sharma-1ss/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:shivamsharmaxd43@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://shivamsharma43.github.io/oss-contributions/"><img src="https://img.shields.io/badge/OSS%20dashboard-Live-22D3EE?style=for-the-badge&logo=githubpages&logoColor=white" alt="Open-source dashboard" /></a>
   <a href="https://leetcode.com/u/shivam_sharma10230/"><img src="https://img.shields.io/badge/LeetCode-shivam__sharma10230-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
   <a href="https://www.instagram.com/sharmashivam43/"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
@@ -28,7 +29,8 @@
 
 > [!TIP]
 > ### ⚡ The 30-second version
-> - 🌍 **350+ pull requests merged upstream since October 2026** into **Microsoft**, **Google Cloud**, **Apache**, **Elastic**, **NVIDIA**, the **Linux Foundation's A2A protocol**, **LiveKit**, **OpenTelemetry**, **Feast** and **Docling**. [See every one ↓](#-open-source)
+> - 💼 **Software & AI Engineer at [Isonapse GmbH](https://isonapse.com)** (local AI-agent security and policy enforcement) and **Software Engineering Intern at [CoreWorks AI](https://coreworks.ai)** (Legend, an AI chief of staff). I hold both roles at the same time.
+> - 🌍 **350+ pull requests merged upstream since October 2026** into **Microsoft**, **Google Cloud**, **Apache**, **Elastic**, **NVIDIA**, the **Linux Foundation's A2A protocol**, **LiveKit**, **OpenTelemetry**, **Feast** and **Docling**. [See the live dashboard ↗](https://shivamsharma43.github.io/oss-contributions/)
 > - 🐛 **Mostly real bug fixes, not typo PRs**: Arrow IPC edge cases, Iceberg schema evolution, A2A protocol SDKs, agent-governance circuit breakers, Kubernetes operators. Each one reproduced first and shipped with a regression test.
 > - 🤖 **I also build GenAI products**: a LangGraph + local-Llama analytics agent that cites its sources, and an AI exam-paper generator on a BullMQ job queue.
 > - 🎓 **B.Tech CSE (AI & ML) at BIT Mesra**. I work mainly in **Go and Python**, plus TypeScript, C++ and Java.
@@ -37,9 +39,7 @@
 
 ## 🧭 About me
 
-<img align="right" src="https://github.com/ShivamSharma43.png?size=460" width="230" alt="Shivam Sharma" />
-
-I'm a computer science student at **BIT Mesra**, specializing in AI and ML. Most days I'm in someone else's codebase: reading an issue, reproducing the bug, tracing it to the line that causes it, and sending a small fix with a test that fails without it.
+I'm a software engineer at two AI startups, **Isonapse** and **CoreWorks AI**, and a computer science student at **BIT Mesra**, specializing in AI and ML. Outside work I'm usually in someone else's codebase: reading an issue, reproducing the bug, tracing it to the line that causes it, and sending a small fix with a test that fails without it.
 
 That work led me into some big codebases, including Microsoft's agent-governance and AI red-teaming tools, Google Cloud's AI bill-of-materials controller, Apache Arrow and Iceberg, Elastic's connectors and the A2A agent protocol. Between those I build my own full-stack and GenAI projects.
 
@@ -48,6 +48,7 @@ package shivam
 
 var Me = Engineer{
     Name:       "Shivam Sharma",
+    Work:       []Role{{"Isonapse GmbH", "SWE & AI Engineer"}, {"CoreWorks AI", "SWE Intern"}},
     Studying:   "B.Tech CSE (AI & ML) @ BIT Mesra",
     Focus:      []string{"AI agents & protocols", "data infra", "cloud-native tooling"},
     Languages:  []string{"Go", "Python", "TypeScript", "C++", "Java"},
@@ -57,11 +58,54 @@ var Me = Engineer{
 }
 ```
 
-<br clear="right"/>
+---
+
+## 💼 Experience
+
+<table>
+  <tr>
+    <td width="72" align="center" valign="top"><a href="https://isonapse.com"><img src="https://github.com/Isonapse.png?size=112" width="52" alt="Isonapse logo" /></a></td>
+    <td valign="top">
+
+**Software & AI Engineer** · **[Isonapse GmbH](https://isonapse.com)** · <img src="https://img.shields.io/badge/current-22C55E?style=flat-square" alt="current role" />
+
+Isonapse is a local security layer for AI agents: it enforces policies on what agents are allowed to do on a developer's machine.
+
+- Work sample before joining ([isonapse-showcase](https://github.com/ShivamSharma43/isonapse-showcase)): a **Gemini CLI adapter** built on the Hook ADK, with 15/15 end-to-end tests through Gemini's own hook runner
+- A **prompt-injection firewall** written as a Lua policy, plus a red-team harness that runs the same agent against the same poisoned repo with and without Isonapse
+- A **policy-guard GitHub Action** that flags PRs widening agent permissions and detects rolled-back or re-keyed evidence chains (26/26 tests)
+
+</td>
+  </tr>
+  <tr>
+    <td width="72" align="center" valign="top"><a href="https://coreworks.ai"><img src="https://github.com/CoreWorksAI.png?size=112" width="52" alt="CoreWorks AI logo" /></a></td>
+    <td valign="top">
+
+**Software Engineering Intern** · **[CoreWorks AI](https://coreworks.ai)** · <img src="https://img.shields.io/badge/current-22C55E?style=flat-square" alt="current role" />
+
+Working on **Legend**, CoreWorks AI's AI chief of staff.
+
+</td>
+  </tr>
+  <tr>
+    <td width="72" align="center" valign="top">🌍</td>
+    <td valign="top">
+
+**Open-source contributor** · Microsoft · Google Cloud · Apache · Elastic · NVIDIA · Linux Foundation · <code>Oct 2026 – present</code>
+
+350+ merged pull requests across 20 projects, each reviewed and approved by the project's maintainers. [Live dashboard ↗](https://shivamsharma43.github.io/oss-contributions/)
+
+</td>
+  </tr>
+</table>
 
 ---
 
 ## 🌍 Open source
+
+<p align="center">
+  <a href="https://shivamsharma43.github.io/oss-contributions/"><img src="https://img.shields.io/badge/📈%20Open%20the%20live%20dashboard-every%20PR%2C%20charts%20%26%20streaks-7C3AED?style=for-the-badge" alt="Open the live open-source dashboard" /></a>
+</p>
 
 <!-- STATS:START -->
 <p align="center">
