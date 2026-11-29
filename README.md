@@ -67,7 +67,7 @@ var Me = Engineer{
 <p align="center">
   <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged"><img src="https://img.shields.io/badge/merged%20upstream-354%20PRs-8B5CF6?style=for-the-badge&logo=git&logoColor=white" alt="354 merged pull requests"/></a>
   <img src="https://img.shields.io/badge/projects-20-0891B2?style=for-the-badge&logo=github&logoColor=white" alt="20 projects"/>
-  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43+is%3Aopen"><img src="https://img.shields.io/badge/in%20review-58%20PRs-16A34A?style=for-the-badge&logo=githubactions&logoColor=white" alt="58 pull requests in review"/></a>
+  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43+is%3Aopen"><img src="https://img.shields.io/badge/in%20review-57%20PRs-16A34A?style=for-the-badge&logo=githubactions&logoColor=white" alt="57 pull requests in review"/></a>
   <img src="https://img.shields.io/badge/since-Oct%202026-334155?style=for-the-badge" alt="since Oct 2026"/>
 </p>
 <p align="center">
