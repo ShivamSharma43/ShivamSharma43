@@ -38,7 +38,7 @@ ORGS = {
     "elastic": ("Elastic", "005571", "elastic"),
     "nvidia": ("NVIDIA", "76B900", "nvidia"),
     "nvidia-nemo": ("NVIDIA", "76B900", "nvidia"),
-    "a2aproject": ("A2A · Linux Foundation", "6E56CF", "linuxfoundation"),
+    "a2aproject": ("A2A · Linux Foundation", "4B6A9B", "linuxfoundation"),
     "livekit": ("LiveKit", "FF6352", ""),
     "open-telemetry": ("OpenTelemetry", "425CC7", "opentelemetry"),
     "k8sgpt-ai": ("k8sgpt", "326CE5", "kubernetes"),
@@ -161,9 +161,9 @@ def render_stats(merged: list[dict], open_total: int) -> str:
     first = min(i["pull_request"]["merged_at"] or i["closed_at"] for i in merged)[:10]
     since = dt.date.fromisoformat(first).strftime("%b %Y")
     top = [
-        f'<a href="{pulls_link([])}"><img src="{badge("merged upstream", f"{len(merged)} PRs", "8B5CF6", "git")}" alt="{len(merged)} merged pull requests"/></a>',
-        f'<img src="{badge("projects", str(len(repos)), "0891B2", "github")}" alt="{len(repos)} projects"/>',
-        f'<a href="{pulls_link([], merged=False)}+is%3Aopen"><img src="{badge("in review", f"{open_total} PRs", "16A34A", "githubactions")}" alt="{open_total} pull requests in review"/></a>',
+        f'<a href="{pulls_link([])}"><img src="{badge("merged upstream", f"{len(merged)} PRs", "C4904A", "git")}" alt="{len(merged)} merged pull requests"/></a>',
+        f'<img src="{badge("projects", str(len(repos)), "2F6B58", "github")}" alt="{len(repos)} projects"/>',
+        f'<a href="{pulls_link([], merged=False)}+is%3Aopen"><img src="{badge("in review", f"{open_total} PRs", "5E8C5A", "githubactions")}" alt="{open_total} pull requests in review"/></a>',
         f'<img src="{badge("since", since, "334155", "")}" alt="since {since}"/>',
     ]
     org_badges = [
@@ -197,9 +197,9 @@ def render_latest(recent: list[dict]) -> str:
         if item["state"] == "closed" and not merged:
             continue  # closed without merging
         status = (
-            '<img src="https://img.shields.io/badge/merged-8957E5?style=flat-square&logo=git&logoColor=white" alt="merged"/>'
+            '<img src="https://img.shields.io/badge/merged-A0703C?style=flat-square&logo=git&logoColor=white" alt="merged"/>'
             if merged else
-            '<img src="https://img.shields.io/badge/in%20review-1F883D?style=flat-square&logo=github&logoColor=white" alt="in review"/>'
+            '<img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/>'
         )
         repo = repo_of(item)
         rows.append(f"| [{repo}](https://github.com/{repo}) | [{title(item)}]({item['html_url']}) | {status} |")

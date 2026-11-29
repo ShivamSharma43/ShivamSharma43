@@ -13,14 +13,14 @@
 </picture>
 
 <a href="https://github.com/ShivamSharma43">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=1000&height=50&lines=350%2B+PRs+merged+into+Microsoft%2C+Google+Cloud%2C+Apache+%26+NVIDIA+%F0%9F%8C%8D;Go+%C2%B7+Python+%C2%B7+TypeScript+%E2%80%94+every+fix+ships+with+a+failing+test+%F0%9F%A7%AA;AI+agents+%C2%B7+agent+protocols+%C2%B7+data+infra+%C2%B7+Kubernetes+%E2%9A%99%EF%B8%8F;Building+GenAI+apps+with+LangGraph%2C+RAG+%26+local+LLMs+%F0%9F%A4%96;B.Tech+CSE+(AI+%26+ML)+%40+BIT+Mesra+%F0%9F%8E%93" alt="Typing animation: what I work on" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=E0AD66&center=true&vCenter=true&width=1000&height=50&lines=350%2B+PRs+merged+into+Microsoft%2C+Google+Cloud%2C+Apache+%26+NVIDIA+%F0%9F%8C%8D;Go+%C2%B7+Python+%C2%B7+TypeScript+%E2%80%94+every+fix+ships+with+a+failing+test+%F0%9F%A7%AA;AI+agents+%C2%B7+agent+protocols+%C2%B7+data+infra+%C2%B7+Kubernetes+%E2%9A%99%EF%B8%8F;Building+GenAI+apps+with+LangGraph%2C+RAG+%26+local+LLMs+%F0%9F%A4%96;B.Tech+CSE+(AI+%26+ML)+%40+BIT+Mesra+%F0%9F%8E%93" alt="Typing animation: what I work on" />
 </a>
 
 <p>
-  <a href="https://portfolio-website-shivamsharma43s-projects.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://portfolio-website-shivamsharma43s-projects.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-2F6B58?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/shivam-sharma-1ss/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:shivamsharmaxd43@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://shivamsharma43.github.io/oss-contributions/"><img src="https://img.shields.io/badge/OSS%20dashboard-Live-22D3EE?style=for-the-badge&logo=githubpages&logoColor=white" alt="Open-source dashboard" /></a>
+  <a href="https://shivamsharma43.github.io/oss-contributions/"><img src="https://img.shields.io/badge/OSS%20dashboard-Live-C4904A?style=for-the-badge&logo=githubpages&logoColor=white" alt="Open-source dashboard" /></a>
   <a href="https://leetcode.com/u/shivam_sharma10230/"><img src="https://img.shields.io/badge/LeetCode-shivam__sharma10230-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
   <a href="https://www.instagram.com/sharmashivam43/"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
@@ -104,14 +104,14 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 ## 🌍 Open source
 
 <p align="center">
-  <a href="https://shivamsharma43.github.io/oss-contributions/"><img src="https://img.shields.io/badge/📈%20Open%20the%20live%20dashboard-every%20PR%2C%20charts%20%26%20streaks-7C3AED?style=for-the-badge" alt="Open the live open-source dashboard" /></a>
+  <a href="https://shivamsharma43.github.io/oss-contributions/"><img src="https://img.shields.io/badge/📈%20Open%20the%20live%20dashboard-every%20PR%2C%20charts%20%26%20streaks-C4904A?style=for-the-badge" alt="Open the live open-source dashboard" /></a>
 </p>
 
 <!-- STATS:START -->
 <p align="center">
-  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged"><img src="https://img.shields.io/badge/merged%20upstream-354%20PRs-8B5CF6?style=for-the-badge&logo=git&logoColor=white" alt="354 merged pull requests"/></a>
-  <img src="https://img.shields.io/badge/projects-20-0891B2?style=for-the-badge&logo=github&logoColor=white" alt="20 projects"/>
-  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43+is%3Aopen"><img src="https://img.shields.io/badge/in%20review-57%20PRs-16A34A?style=for-the-badge&logo=githubactions&logoColor=white" alt="57 pull requests in review"/></a>
+  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged"><img src="https://img.shields.io/badge/merged%20upstream-354%20PRs-C4904A?style=for-the-badge&logo=git&logoColor=white" alt="354 merged pull requests"/></a>
+  <img src="https://img.shields.io/badge/projects-20-2F6B58?style=for-the-badge&logo=github&logoColor=white" alt="20 projects"/>
+  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43+is%3Aopen"><img src="https://img.shields.io/badge/in%20review-59%20PRs-5E8C5A?style=for-the-badge&logo=githubactions&logoColor=white" alt="59 pull requests in review"/></a>
   <img src="https://img.shields.io/badge/since-Oct%202026-334155?style=for-the-badge" alt="since Oct 2026"/>
 </p>
 <p align="center">
@@ -120,7 +120,7 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
   <img src="https://img.shields.io/badge/Elastic-51-005571?style=flat-square&logo=elastic&logoColor=white" alt="Elastic: 51 merged"/>
   <img src="https://img.shields.io/badge/Apache-46-D22128?style=flat-square&logo=apache&logoColor=white" alt="Apache: 46 merged"/>
   <img src="https://img.shields.io/badge/NVIDIA-16-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="NVIDIA: 16 merged"/>
-  <img src="https://img.shields.io/badge/A2A%20%C2%B7%20Linux%20Foundation-15-6E56CF?style=flat-square&logo=linuxfoundation&logoColor=white" alt="A2A · Linux Foundation: 15 merged"/>
+  <img src="https://img.shields.io/badge/A2A%20%C2%B7%20Linux%20Foundation-15-4B6A9B?style=flat-square&logo=linuxfoundation&logoColor=white" alt="A2A · Linux Foundation: 15 merged"/>
   <img src="https://img.shields.io/badge/LiveKit-6-FF6352?style=flat-square" alt="LiveKit: 6 merged"/>
   <img src="https://img.shields.io/badge/OpenTelemetry-4-425CC7?style=flat-square&logo=opentelemetry&logoColor=white" alt="OpenTelemetry: 4 merged"/>
   <img src="https://img.shields.io/badge/k8sgpt-3-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="k8sgpt: 3 merged"/>
@@ -159,14 +159,14 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 <!-- LATEST:START -->
 | Repository | Pull request | Status |
 |:--|:--|:--:|
-| [k8sgpt-ai/k8sgpt](https://github.com/k8sgpt-ai/k8sgpt) | [fix: report privileged init containers in the security analyzer](https://github.com/k8sgpt-ai/k8sgpt/pull/1974) | <img src="https://img.shields.io/badge/in%20review-1F883D?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
-| [k8sgpt-ai/k8sgpt](https://github.com/k8sgpt-ai/k8sgpt) | [fix: consider eventTime and series when picking the latest event](https://github.com/k8sgpt-ai/k8sgpt/pull/1973) | <img src="https://img.shields.io/badge/in%20review-1F883D?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
-| [a2aproject/a2a-python](https://github.com/a2aproject/a2a-python) | [fix(server): write v0.3-format rows to a custom table_name](https://github.com/a2aproject/a2a-python/pull/1544) | <img src="https://img.shields.io/badge/in%20review-1F883D?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
-| [apache/iceberg-go](https://github.com/apache/iceberg-go) | [fix(table): allow re-adding a removed partition field name on v1 tables](https://github.com/apache/iceberg-go/pull/2753) | <img src="https://img.shields.io/badge/merged-8957E5?style=flat-square&logo=git&logoColor=white" alt="merged"/> |
-| [k8sgpt-ai/k8sgpt](https://github.com/k8sgpt-ai/k8sgpt) | [fix: only require requests on hpa targets scaled by utilization](https://github.com/k8sgpt-ai/k8sgpt/pull/1971) | <img src="https://img.shields.io/badge/merged-8957E5?style=flat-square&logo=git&logoColor=white" alt="merged"/> |
-| [GoogleCloudPlatform/k8s-aibom](https://github.com/GoogleCloudPlatform/k8s-aibom) | [scraper: end the agent and training image patterns at the image name](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/439) | <img src="https://img.shields.io/badge/merged-8957E5?style=flat-square&logo=git&logoColor=white" alt="merged"/> |
-| [microsoft/agent-governance-toolkit](https://github.com/microsoft/agent-governance-toolkit) | [fix(agent-sre): bound the tool-call sequence buffer when sequential detection is off](https://github.com/microsoft/agent-governance-toolkit/pull/4664) | <img src="https://img.shields.io/badge/in%20review-1F883D?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
-| [microsoft/agent-governance-toolkit](https://github.com/microsoft/agent-governance-toolkit) | [fix(agent-mesh): block every call under a zero policy rate limit](https://github.com/microsoft/agent-governance-toolkit/pull/4663) | <img src="https://img.shields.io/badge/in%20review-1F883D?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
+| [a2aproject/a2a-python](https://github.com/a2aproject/a2a-python) | [fix(client): map invalid gRPC status details trailers to A2AClientError](https://github.com/a2aproject/a2a-python/pull/1551) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
+| [k8sgpt-ai/k8sgpt](https://github.com/k8sgpt-ai/k8sgpt) | [fix: report privileged init containers in the security analyzer](https://github.com/k8sgpt-ai/k8sgpt/pull/1974) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
+| [k8sgpt-ai/k8sgpt](https://github.com/k8sgpt-ai/k8sgpt) | [fix: consider eventTime and series when picking the latest event](https://github.com/k8sgpt-ai/k8sgpt/pull/1973) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
+| [a2aproject/a2a-python](https://github.com/a2aproject/a2a-python) | [fix(server): write v0.3-format rows to a custom table_name](https://github.com/a2aproject/a2a-python/pull/1544) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
+| [apache/iceberg-go](https://github.com/apache/iceberg-go) | [fix(table): allow re-adding a removed partition field name on v1 tables](https://github.com/apache/iceberg-go/pull/2753) | <img src="https://img.shields.io/badge/merged-A0703C?style=flat-square&logo=git&logoColor=white" alt="merged"/> |
+| [k8sgpt-ai/k8sgpt](https://github.com/k8sgpt-ai/k8sgpt) | [fix: only require requests on hpa targets scaled by utilization](https://github.com/k8sgpt-ai/k8sgpt/pull/1971) | <img src="https://img.shields.io/badge/merged-A0703C?style=flat-square&logo=git&logoColor=white" alt="merged"/> |
+| [GoogleCloudPlatform/k8s-aibom](https://github.com/GoogleCloudPlatform/k8s-aibom) | [scraper: end the agent and training image patterns at the image name](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/439) | <img src="https://img.shields.io/badge/merged-A0703C?style=flat-square&logo=git&logoColor=white" alt="merged"/> |
+| [microsoft/agent-governance-toolkit](https://github.com/microsoft/agent-governance-toolkit) | [fix(agent-sre): bound the tool-call sequence buffer when sequential detection is off](https://github.com/microsoft/agent-governance-toolkit/pull/4664) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
 <!-- LATEST:END -->
 
 <!-- ALL:START -->
@@ -623,7 +623,7 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
         <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.IO" />
         <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white" alt="Zod" />
       </p>
-      <a href="https://veda-ai-khaki.vercel.app"><img src="https://img.shields.io/badge/▶%20Live%20demo-22D3EE?style=for-the-badge" alt="Live demo" /></a>
+      <a href="https://veda-ai-khaki.vercel.app"><img src="https://img.shields.io/badge/▶%20Live%20demo-C4904A?style=for-the-badge" alt="Live demo" /></a>
       <a href="https://github.com/ShivamSharma43/VedaAI"><img src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github" alt="Source" /></a>
     </td>
   </tr>
@@ -638,7 +638,7 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
         <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
         <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
       </p>
-      <a href="https://numis-nest-hppf.vercel.app/"><img src="https://img.shields.io/badge/▶%20Live%20demo-22D3EE?style=for-the-badge" alt="Live demo" /></a>
+      <a href="https://numis-nest-hppf.vercel.app/"><img src="https://img.shields.io/badge/▶%20Live%20demo-C4904A?style=for-the-badge" alt="Live demo" /></a>
       <a href="https://github.com/ShivamSharma43/NumisNest"><img src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github" alt="Source" /></a>
     </td>
     <td width="50%" valign="top">
@@ -663,10 +663,10 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 | Project | What it is | Built with | Links |
 |:--|:--|:--|:--:|
 | 🧠 **Amazon ML Challenge 2026** | Team entry for business entity resolution: matching noisy business records across three sources with blocking plus an ML matcher, scored on F0.5 | Python · scikit-learn · pandas | [![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/Amazon-ML-Challenge-2026/business-entity-resolution) |
-| 🛒 **QuickMart** | E-commerce store with cart, JWT auth, an admin dashboard and Razorpay + Stripe checkout | React · Node · Express · MongoDB · Tailwind | [![Demo](https://img.shields.io/badge/Demo-22D3EE?style=flat-square)](https://quickmart-nine.vercel.app) [![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/ShivamSharma43/QuickMart) |
-| 📊 **CSV Dashboard** | Upload a CSV, then filter by column type, search, sort, paginate and export | React · TypeScript · PapaParse | [![Demo](https://img.shields.io/badge/Demo-22D3EE?style=flat-square)](https://constems-ai-csv-dashboard.vercel.app) [![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/ShivamSharma43/Constems-AI---CSV-Dashboard) |
+| 🛒 **QuickMart** | E-commerce store with cart, JWT auth, an admin dashboard and Razorpay + Stripe checkout | React · Node · Express · MongoDB · Tailwind | [![Demo](https://img.shields.io/badge/Demo-C4904A?style=flat-square)](https://quickmart-nine.vercel.app) [![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/ShivamSharma43/QuickMart) |
+| 📊 **CSV Dashboard** | Upload a CSV, then filter by column type, search, sort, paginate and export | React · TypeScript · PapaParse | [![Demo](https://img.shields.io/badge/Demo-C4904A?style=flat-square)](https://constems-ai-csv-dashboard.vercel.app) [![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/ShivamSharma43/Constems-AI---CSV-Dashboard) |
 | ⚡ **Electricity Pattern Discovery** | Unsupervised learning on 2M+ minute-level readings to find household consumption profiles | Python · scikit-learn · Jupyter | [![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/ShivamSharma43/Smart-Electricity-Consumption-Pattern-Discovery) |
-| 👥 **Armatrix Team Page** | Team-member CRUD with a minimal FastAPI + SQLite backend and a React front end | FastAPI · SQLite · React | [![Demo](https://img.shields.io/badge/Demo-22D3EE?style=flat-square)](https://armatrix-team-page-gamma.vercel.app/) [![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/ShivamSharma43/Armatrix) |
+| 👥 **Armatrix Team Page** | Team-member CRUD with a minimal FastAPI + SQLite backend and a React front end | FastAPI · SQLite · React | [![Demo](https://img.shields.io/badge/Demo-C4904A?style=flat-square)](https://armatrix-team-page-gamma.vercel.app/) [![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/ShivamSharma43/Armatrix) |
 
 </details>
 
@@ -689,7 +689,7 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
       <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
       <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
       <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
-      <img src="https://img.shields.io/badge/RAG%20·%20Vector%20Search-0E7490?style=for-the-badge" alt="RAG and vector search" />
+      <img src="https://img.shields.io/badge/RAG%20·%20Vector%20Search-2F6B58?style=for-the-badge" alt="RAG and vector search" />
     </td>
   </tr>
   <tr>
@@ -730,10 +730,10 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ShivamSharma43&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true&count_private=true&custom_title=GitHub%20stats" height="165" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShivamSharma43&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&hide=jupyter%20notebook,html,css" height="165" alt="Top languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=ShivamSharma43&show_icons=true&bg_color=13201c&title_color=e0ad66&text_color=efe9dc&icon_color=c4904a&ring_color=c4904a&hide_border=true&rank_icon=github&include_all_commits=true&count_private=true&custom_title=GitHub%20stats" height="165" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShivamSharma43&layout=compact&bg_color=13201c&title_color=e0ad66&text_color=efe9dc&icon_color=c4904a&ring_color=c4904a&hide_border=true&langs_count=8&hide=jupyter%20notebook,html,css" height="165" alt="Top languages" />
 
-<img src="https://streak-stats.demolab.com?user=ShivamSharma43&theme=tokyonight&hide_border=true&ring=A78BFA&fire=F472B6&currStreakLabel=A78BFA" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=ShivamSharma43&hide_border=true&background=13201C&stroke=2A3A33&ring=C4904A&fire=E07F5F&currStreakNum=EFE9DC&sideNums=EFE9DC&currStreakLabel=E0AD66&sideLabels=A9B3A6&dates=78867C" alt="GitHub streak" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShivamSharma43/ShivamSharma43/output/snake-dark.svg" />
@@ -755,11 +755,11 @@ I'd love to hear about it.
 
 <a href="mailto:shivamsharmaxd43@gmail.com"><img src="https://img.shields.io/badge/Email-Let's%20talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://www.linkedin.com/in/shivam-sharma-1ss/"><img src="https://img.shields.io/badge/LinkedIn-Shivam%20Sharma-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://portfolio-website-shivamsharma43s-projects.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://portfolio-website-shivamsharma43s-projects.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-2F6B58?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 
 <br/><br/>
 
-<img src="https://visitor-badge.laobi.icu/badge?page_id=ShivamSharma43.ShivamSharma43&left_color=%237c3aed&right_color=%2322d3ee&left_text=profile%20views" alt="Profile views" />
+<img src="https://visitor-badge.laobi.icu/badge?page_id=ShivamSharma43.ShivamSharma43&left_color=%232f6b58&right_color=%23c4904a&left_text=profile%20views" alt="Profile views" />
 
 <img width="100%" src="assets/footer.svg" alt="" />
 
