@@ -109,9 +109,9 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 
 <!-- STATS:START -->
 <p align="center">
-  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged"><img src="https://img.shields.io/badge/merged%20upstream-354%20PRs-C4904A?style=for-the-badge&logo=git&logoColor=white" alt="354 merged pull requests"/></a>
+  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged"><img src="https://img.shields.io/badge/merged%20upstream-358%20PRs-C4904A?style=for-the-badge&logo=git&logoColor=white" alt="358 merged pull requests"/></a>
   <img src="https://img.shields.io/badge/projects-20-2F6B58?style=for-the-badge&logo=github&logoColor=white" alt="20 projects"/>
-  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43+is%3Aopen"><img src="https://img.shields.io/badge/in%20review-61%20PRs-5E8C5A?style=for-the-badge&logo=githubactions&logoColor=white" alt="61 pull requests in review"/></a>
+  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43+is%3Aopen"><img src="https://img.shields.io/badge/in%20review-57%20PRs-5E8C5A?style=for-the-badge&logo=githubactions&logoColor=white" alt="57 pull requests in review"/></a>
   <img src="https://img.shields.io/badge/since-Oct%202026-334155?style=for-the-badge" alt="since Oct 2026"/>
 </p>
 <p align="center">
@@ -121,9 +121,9 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
   <img src="https://img.shields.io/badge/Apache-46-D22128?style=flat-square&logo=apache&logoColor=white" alt="Apache: 46 merged"/>
   <img src="https://img.shields.io/badge/NVIDIA-16-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="NVIDIA: 16 merged"/>
   <img src="https://img.shields.io/badge/A2A%20%C2%B7%20Linux%20Foundation-15-4B6A9B?style=flat-square&logo=linuxfoundation&logoColor=white" alt="A2A · Linux Foundation: 15 merged"/>
+  <img src="https://img.shields.io/badge/k8sgpt-7-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="k8sgpt: 7 merged"/>
   <img src="https://img.shields.io/badge/LiveKit-6-FF6352?style=flat-square" alt="LiveKit: 6 merged"/>
   <img src="https://img.shields.io/badge/OpenTelemetry-4-425CC7?style=flat-square&logo=opentelemetry&logoColor=white" alt="OpenTelemetry: 4 merged"/>
-  <img src="https://img.shields.io/badge/k8sgpt-3-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="k8sgpt: 3 merged"/>
   <img src="https://img.shields.io/badge/Feast-3-E0533B?style=flat-square" alt="Feast: 3 merged"/>
   <img src="https://img.shields.io/badge/Docling-3-5B3FD1?style=flat-square" alt="Docling: 3 merged"/>
 </p>
@@ -142,7 +142,7 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 | **[Apache Arrow & Iceberg](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aapache/iceberg-python%20repo%3Aapache/arrow-go%20repo%3Aapache/iceberg-go)** | <img src="https://img.shields.io/github/stars/apache/iceberg-python?style=flat-square&label=&color=1f2937" alt="apache/iceberg-python stars"/> | **23** | Decimals between -1 and 1 round the right way ([arrow-go#1589](https://github.com/apache/arrow-go/pull/1589)); string-to-decimal casts that would round are rejected ([iceberg-go#2458](https://github.com/apache/iceberg-go/pull/2458)) |
 | **[NVIDIA NeMo](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3ANVIDIA/NeMo-Agent-Toolkit%20repo%3ANVIDIA-NeMo/Speech)** | <img src="https://img.shields.io/github/stars/NVIDIA/NeMo-Agent-Toolkit?style=flat-square&label=&color=1f2937" alt="NVIDIA/NeMo-Agent-Toolkit stars"/> | **16** | Semantic Kernel streaming keeps working under the profiler and records total tokens ([#2572](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2572)) |
 | **[A2A Protocol SDKs](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aa2aproject/a2a-python%20repo%3Aa2aproject/a2a-go)** | <img src="https://img.shields.io/github/stars/a2aproject/a2a-python?style=flat-square&label=&color=1f2937" alt="a2aproject/a2a-python stars"/> | **15** | Canceler panics are reported during concurrent cancellation ([a2a-go#535](https://github.com/a2aproject/a2a-go/pull/535)); malformed v0.3 JSON-RPC responses raise A2A errors ([a2a-python#1435](https://github.com/a2aproject/a2a-python/pull/1435)) |
-| **[Docling · Feast · k8sgpt](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Adocling-project/docling%20repo%3Afeast-dev/feast%20repo%3Ak8sgpt-ai/k8sgpt)** | <img src="https://img.shields.io/github/stars/docling-project/docling?style=flat-square&label=&color=1f2937" alt="docling-project/docling stars"/> | **9** | Patent tables keep sub- and superscripts in rich cells ([docling#5236](https://github.com/docling-project/docling/pull/5236)); ClickHouse point-in-time join fix ([feast#7152](https://github.com/feast-dev/feast/pull/7152)); HPA analyzer only requires requests on utilization-scaled targets ([k8sgpt#1971](https://github.com/k8sgpt-ai/k8sgpt/pull/1971)) |
+| **[Docling · Feast · k8sgpt](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Adocling-project/docling%20repo%3Afeast-dev/feast%20repo%3Ak8sgpt-ai/k8sgpt)** | <img src="https://img.shields.io/github/stars/docling-project/docling?style=flat-square&label=&color=1f2937" alt="docling-project/docling stars"/> | **13** | Patent tables keep sub- and superscripts in rich cells ([docling#5236](https://github.com/docling-project/docling/pull/5236)); ClickHouse point-in-time join fix ([feast#7152](https://github.com/feast-dev/feast/pull/7152)); HPA analyzer only requires requests on utilization-scaled targets ([k8sgpt#1971](https://github.com/k8sgpt-ai/k8sgpt/pull/1971)) |
 | **[LiveKit Agents](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Alivekit/agents)** | <img src="https://img.shields.io/github/stars/livekit/agents?style=flat-square&label=&color=1f2937" alt="livekit/agents stars"/> | **6** | Per-call `language` passed to `recognize()` no longer leaks into later calls ([#8054](https://github.com/livekit/agents/pull/8054)) |
 | **[OpenTelemetry Operator](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aopen-telemetry/opentelemetry-operator)** | <img src="https://img.shields.io/github/stars/open-telemetry/opentelemetry-operator?style=flat-square&label=&color=1f2937" alt="open-telemetry/opentelemetry-operator stars"/> | **4** | Target allocator pod honours `dnsPolicy` and `hostPID` ([#5951](https://github.com/open-telemetry/opentelemetry-operator/pull/5951), [#5961](https://github.com/open-telemetry/opentelemetry-operator/pull/5961)) |
 <!-- HIGHLIGHTS:END -->
@@ -159,19 +159,19 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 <!-- LATEST:START -->
 | Repository | Pull request | Status |
 |:--|:--|:--:|
-| [k8sgpt-ai/k8sgpt](https://github.com/k8sgpt-ai/k8sgpt) | [fix: count beta-annotated default StorageClasses in the storage analyzer](https://github.com/k8sgpt-ai/k8sgpt/pull/1976) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
-| [k8sgpt-ai/k8sgpt](https://github.com/k8sgpt-ai/k8sgpt) | [fix: do not report kube-root-ca.crt as an unused ConfigMap](https://github.com/k8sgpt-ai/k8sgpt/pull/1975) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
+| [k8sgpt-ai/k8sgpt](https://github.com/k8sgpt-ai/k8sgpt) | [fix: count beta-annotated default StorageClasses in the storage analyzer](https://github.com/k8sgpt-ai/k8sgpt/pull/1976) | <img src="https://img.shields.io/badge/merged-A0703C?style=flat-square&logo=git&logoColor=white" alt="merged"/> |
+| [k8sgpt-ai/k8sgpt](https://github.com/k8sgpt-ai/k8sgpt) | [fix: do not report kube-root-ca.crt as an unused ConfigMap](https://github.com/k8sgpt-ai/k8sgpt/pull/1975) | <img src="https://img.shields.io/badge/merged-A0703C?style=flat-square&logo=git&logoColor=white" alt="merged"/> |
 | [microsoft/PyRIT](https://github.com/microsoft/PyRIT) | [FIX: Detect indented Perl and Raku module statements in PackageHallucinationScorer](https://github.com/microsoft/PyRIT/pull/4752) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
 | [a2aproject/a2a-python](https://github.com/a2aproject/a2a-python) | [fix(client): map invalid gRPC status details trailers to A2AClientError](https://github.com/a2aproject/a2a-python/pull/1551) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
-| [k8sgpt-ai/k8sgpt](https://github.com/k8sgpt-ai/k8sgpt) | [fix: report privileged init containers in the security analyzer](https://github.com/k8sgpt-ai/k8sgpt/pull/1974) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
-| [k8sgpt-ai/k8sgpt](https://github.com/k8sgpt-ai/k8sgpt) | [fix: consider eventTime and series when picking the latest event](https://github.com/k8sgpt-ai/k8sgpt/pull/1973) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
+| [k8sgpt-ai/k8sgpt](https://github.com/k8sgpt-ai/k8sgpt) | [fix: report privileged init containers in the security analyzer](https://github.com/k8sgpt-ai/k8sgpt/pull/1974) | <img src="https://img.shields.io/badge/merged-A0703C?style=flat-square&logo=git&logoColor=white" alt="merged"/> |
+| [k8sgpt-ai/k8sgpt](https://github.com/k8sgpt-ai/k8sgpt) | [fix: consider eventTime and series when picking the latest event](https://github.com/k8sgpt-ai/k8sgpt/pull/1973) | <img src="https://img.shields.io/badge/merged-A0703C?style=flat-square&logo=git&logoColor=white" alt="merged"/> |
 | [a2aproject/a2a-python](https://github.com/a2aproject/a2a-python) | [fix(server): write v0.3-format rows to a custom table_name](https://github.com/a2aproject/a2a-python/pull/1544) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
 | [apache/iceberg-go](https://github.com/apache/iceberg-go) | [fix(table): allow re-adding a removed partition field name on v1 tables](https://github.com/apache/iceberg-go/pull/2753) | <img src="https://img.shields.io/badge/merged-A0703C?style=flat-square&logo=git&logoColor=white" alt="merged"/> |
 <!-- LATEST:END -->
 
 <!-- ALL:START -->
 <details>
-<summary><b>📜 All 354 merged pull requests, grouped by project (click to expand)</b></summary>
+<summary><b>📜 All 358 merged pull requests, grouped by project (click to expand)</b></summary>
 <br/>
 
 **[GoogleCloudPlatform/k8s-aibom](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3AGoogleCloudPlatform/k8s-aibom)** · 86
@@ -519,6 +519,16 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 - [#2490](https://github.com/apache/iceberg-go/pull/2490) fix(table): omit snapshot totals the parent summary does not report
 - [#2458](https://github.com/apache/iceberg-go/pull/2458) fix(literals): reject string-to-decimal casts that would round
 
+**[k8sgpt-ai/k8sgpt](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Ak8sgpt-ai/k8sgpt)** · 7
+
+- [#1976](https://github.com/k8sgpt-ai/k8sgpt/pull/1976) fix: count beta-annotated default StorageClasses in the storage analyzer
+- [#1975](https://github.com/k8sgpt-ai/k8sgpt/pull/1975) fix: do not report kube-root-ca.crt as an unused ConfigMap
+- [#1974](https://github.com/k8sgpt-ai/k8sgpt/pull/1974) fix: report privileged init containers in the security analyzer
+- [#1973](https://github.com/k8sgpt-ai/k8sgpt/pull/1973) fix: consider eventTime and series when picking the latest event
+- [#1971](https://github.com/k8sgpt-ai/k8sgpt/pull/1971) fix: only require requests on hpa targets scaled by utilization
+- [#1926](https://github.com/k8sgpt-ai/k8sgpt/pull/1926) fix: do not require resource limits on hpa scale targets
+- [#1920](https://github.com/k8sgpt-ai/k8sgpt/pull/1920) fix: skip the Service lookup for StatefulSets without a serviceName
+
 **[microsoft/edge-ai](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Amicrosoft/edge-ai)** · 7
 
 - [#862](https://github.com/microsoft/edge-ai/pull/862) chore(terraform): move cross-variable validations to lifecycle preconditions
@@ -564,12 +574,6 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 - [#7172](https://github.com/feast-dev/feast/pull/7172) fix: Read DuckDB file sources without a file_format as Parquet
 - [#7152](https://github.com/feast-dev/feast/pull/7152) fix: Avoid ON TRUE and multiple USING joins in the ClickHouse point-in-time join
 
-**[k8sgpt-ai/k8sgpt](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Ak8sgpt-ai/k8sgpt)** · 3
-
-- [#1971](https://github.com/k8sgpt-ai/k8sgpt/pull/1971) fix: only require requests on hpa targets scaled by utilization
-- [#1926](https://github.com/k8sgpt-ai/k8sgpt/pull/1926) fix: do not require resource limits on hpa scale targets
-- [#1920](https://github.com/k8sgpt-ai/k8sgpt/pull/1920) fix: skip the Service lookup for StatefulSets without a serviceName
-
 **[apache/iceberg-python](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aapache/iceberg-python)** · 2
 
 - [#4470](https://github.com/apache/iceberg-python/pull/4470) Leave intermediate snapshots out of the snapshot log
@@ -591,7 +595,7 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 </details>
 <!-- ALL:END -->
 
-<p align="center"><sub>🤖 This section is refreshed automatically by a GitHub Action · last run <!-- UPDATED -->29 Nov 2026<!-- /UPDATED --></sub></p>
+<p align="center"><sub>🤖 This section is refreshed automatically by a GitHub Action · last run <!-- UPDATED -->30 Nov 2026<!-- /UPDATED --></sub></p>
 
 ---
 
