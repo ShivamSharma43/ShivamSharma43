@@ -109,22 +109,22 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 
 <!-- STATS:START -->
 <p align="center">
-  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged"><img src="https://img.shields.io/badge/merged%20upstream-358%20PRs-C4904A?style=for-the-badge&logo=git&logoColor=white" alt="358 merged pull requests"/></a>
-  <img src="https://img.shields.io/badge/projects-20-2F6B58?style=for-the-badge&logo=github&logoColor=white" alt="20 projects"/>
-  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43+is%3Aopen"><img src="https://img.shields.io/badge/in%20review-57%20PRs-5E8C5A?style=for-the-badge&logo=githubactions&logoColor=white" alt="57 pull requests in review"/></a>
+  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged"><img src="https://img.shields.io/badge/merged%20upstream-373%20PRs-C4904A?style=for-the-badge&logo=git&logoColor=white" alt="373 merged pull requests"/></a>
+  <img src="https://img.shields.io/badge/projects-21-2F6B58?style=for-the-badge&logo=github&logoColor=white" alt="21 projects"/>
+  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43+is%3Aopen"><img src="https://img.shields.io/badge/in%20review-48%20PRs-5E8C5A?style=for-the-badge&logo=githubactions&logoColor=white" alt="48 pull requests in review"/></a>
   <img src="https://img.shields.io/badge/since-Oct%202026-334155?style=for-the-badge" alt="since Oct 2026"/>
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/Microsoft-121-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Microsoft: 121 merged"/>
+  <img src="https://img.shields.io/badge/Microsoft-128-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Microsoft: 128 merged"/>
   <img src="https://img.shields.io/badge/Google%20Cloud-86-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud: 86 merged"/>
-  <img src="https://img.shields.io/badge/Elastic-51-005571?style=flat-square&logo=elastic&logoColor=white" alt="Elastic: 51 merged"/>
-  <img src="https://img.shields.io/badge/Apache-46-D22128?style=flat-square&logo=apache&logoColor=white" alt="Apache: 46 merged"/>
+  <img src="https://img.shields.io/badge/Elastic-54-005571?style=flat-square&logo=elastic&logoColor=white" alt="Elastic: 54 merged"/>
+  <img src="https://img.shields.io/badge/Apache-49-D22128?style=flat-square&logo=apache&logoColor=white" alt="Apache: 49 merged"/>
   <img src="https://img.shields.io/badge/NVIDIA-16-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="NVIDIA: 16 merged"/>
   <img src="https://img.shields.io/badge/A2A%20%C2%B7%20Linux%20Foundation-15-4B6A9B?style=flat-square&logo=linuxfoundation&logoColor=white" alt="A2A · Linux Foundation: 15 merged"/>
   <img src="https://img.shields.io/badge/k8sgpt-7-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="k8sgpt: 7 merged"/>
   <img src="https://img.shields.io/badge/LiveKit-6-FF6352?style=flat-square" alt="LiveKit: 6 merged"/>
+  <img src="https://img.shields.io/badge/Feast-5-E0533B?style=flat-square" alt="Feast: 5 merged"/>
   <img src="https://img.shields.io/badge/OpenTelemetry-4-425CC7?style=flat-square&logo=opentelemetry&logoColor=white" alt="OpenTelemetry: 4 merged"/>
-  <img src="https://img.shields.io/badge/Feast-3-E0533B?style=flat-square" alt="Feast: 3 merged"/>
   <img src="https://img.shields.io/badge/Docling-3-5B3FD1?style=flat-square" alt="Docling: 3 merged"/>
 </p>
 <!-- STATS:END -->
@@ -136,13 +136,13 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 |:--|:--:|:--:|:--|
 | **[Google Cloud k8s-aibom](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3AGoogleCloudPlatform/k8s-aibom)** | <img src="https://img.shields.io/github/stars/GoogleCloudPlatform/k8s-aibom?style=flat-square&label=&color=1f2937" alt="GoogleCloudPlatform/k8s-aibom stars"/> | **86** | AI-BOM scraper detects TF Serving, TorchServe, KServe, Xinference and Aphrodite ([#190](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/190), [#198](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/198)); controller emits `NamespaceObserved` events ([#187](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/187)) |
 | **[Microsoft Agent Governance Toolkit](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Amicrosoft/agent-governance-toolkit)** | <img src="https://img.shields.io/github/stars/microsoft/agent-governance-toolkit?style=flat-square&label=&color=1f2937" alt="microsoft/agent-governance-toolkit stars"/> | **57** | SLO burn rate computed against the allowed error ratio ([#4287](https://github.com/microsoft/agent-governance-toolkit/pull/4287)); circuit breaker frees its HALF_OPEN probe slot when the probe is cancelled ([#4278](https://github.com/microsoft/agent-governance-toolkit/pull/4278)) |
-| **[Microsoft PyRIT](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Amicrosoft/PyRIT)** | <img src="https://img.shields.io/github/stars/microsoft/PyRIT?style=flat-square&label=&color=1f2937" alt="microsoft/PyRIT stars"/> | **54** | Non-BMP characters written as surrogate pairs in `UnicodeReplacementConverter` ([#3132](https://github.com/microsoft/PyRIT/pull/3132)); converter identifiers now include every setting that changes output ([#3288](https://github.com/microsoft/PyRIT/pull/3288)) |
-| **[Elastic Connectors](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aelastic/connectors)** | <img src="https://img.shields.io/github/stars/elastic/connectors?style=flat-square&label=&color=1f2937" alt="elastic/connectors stars"/> | **51** | Syncs fail loudly when the index total-fields limit is hit instead of dropping documents ([#4578](https://github.com/elastic/connectors/pull/4578)); Box pagination stops after the last page ([#4623](https://github.com/elastic/connectors/pull/4623)) |
+| **[Microsoft PyRIT](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Amicrosoft/PyRIT)** | <img src="https://img.shields.io/github/stars/microsoft/PyRIT?style=flat-square&label=&color=1f2937" alt="microsoft/PyRIT stars"/> | **55** | Non-BMP characters written as surrogate pairs in `UnicodeReplacementConverter` ([#3132](https://github.com/microsoft/PyRIT/pull/3132)); converter identifiers now include every setting that changes output ([#3288](https://github.com/microsoft/PyRIT/pull/3288)) |
+| **[Elastic Connectors](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aelastic/connectors)** | <img src="https://img.shields.io/github/stars/elastic/connectors?style=flat-square&label=&color=1f2937" alt="elastic/connectors stars"/> | **54** | Syncs fail loudly when the index total-fields limit is hit instead of dropping documents ([#4578](https://github.com/elastic/connectors/pull/4578)); Box pagination stops after the last page ([#4623](https://github.com/elastic/connectors/pull/4623)) |
+| **[Apache Arrow & Iceberg](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aapache/iceberg-python%20repo%3Aapache/arrow-go%20repo%3Aapache/iceberg-go)** | <img src="https://img.shields.io/github/stars/apache/iceberg-python?style=flat-square&label=&color=1f2937" alt="apache/iceberg-python stars"/> | **26** | Decimals between -1 and 1 round the right way ([arrow-go#1589](https://github.com/apache/arrow-go/pull/1589)); string-to-decimal casts that would round are rejected ([iceberg-go#2458](https://github.com/apache/iceberg-go/pull/2458)) |
 | **[Apache DevLake](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aapache/devlake)** | <img src="https://img.shields.io/github/stars/apache/devlake?style=flat-square&label=&color=1f2937" alt="apache/devlake stars"/> | **23** | Tempo and Taiga collectors page through every result instead of silently stopping early ([#9321](https://github.com/apache/devlake/pull/9321), [#9341](https://github.com/apache/devlake/pull/9341)) |
-| **[Apache Arrow & Iceberg](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aapache/iceberg-python%20repo%3Aapache/arrow-go%20repo%3Aapache/iceberg-go)** | <img src="https://img.shields.io/github/stars/apache/iceberg-python?style=flat-square&label=&color=1f2937" alt="apache/iceberg-python stars"/> | **23** | Decimals between -1 and 1 round the right way ([arrow-go#1589](https://github.com/apache/arrow-go/pull/1589)); string-to-decimal casts that would round are rejected ([iceberg-go#2458](https://github.com/apache/iceberg-go/pull/2458)) |
 | **[NVIDIA NeMo](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3ANVIDIA/NeMo-Agent-Toolkit%20repo%3ANVIDIA-NeMo/Speech)** | <img src="https://img.shields.io/github/stars/NVIDIA/NeMo-Agent-Toolkit?style=flat-square&label=&color=1f2937" alt="NVIDIA/NeMo-Agent-Toolkit stars"/> | **16** | Semantic Kernel streaming keeps working under the profiler and records total tokens ([#2572](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2572)) |
 | **[A2A Protocol SDKs](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aa2aproject/a2a-python%20repo%3Aa2aproject/a2a-go)** | <img src="https://img.shields.io/github/stars/a2aproject/a2a-python?style=flat-square&label=&color=1f2937" alt="a2aproject/a2a-python stars"/> | **15** | Canceler panics are reported during concurrent cancellation ([a2a-go#535](https://github.com/a2aproject/a2a-go/pull/535)); malformed v0.3 JSON-RPC responses raise A2A errors ([a2a-python#1435](https://github.com/a2aproject/a2a-python/pull/1435)) |
-| **[Docling · Feast · k8sgpt](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Adocling-project/docling%20repo%3Afeast-dev/feast%20repo%3Ak8sgpt-ai/k8sgpt)** | <img src="https://img.shields.io/github/stars/docling-project/docling?style=flat-square&label=&color=1f2937" alt="docling-project/docling stars"/> | **13** | Patent tables keep sub- and superscripts in rich cells ([docling#5236](https://github.com/docling-project/docling/pull/5236)); ClickHouse point-in-time join fix ([feast#7152](https://github.com/feast-dev/feast/pull/7152)); HPA analyzer only requires requests on utilization-scaled targets ([k8sgpt#1971](https://github.com/k8sgpt-ai/k8sgpt/pull/1971)) |
+| **[Docling · Feast · k8sgpt](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Adocling-project/docling%20repo%3Afeast-dev/feast%20repo%3Ak8sgpt-ai/k8sgpt)** | <img src="https://img.shields.io/github/stars/docling-project/docling?style=flat-square&label=&color=1f2937" alt="docling-project/docling stars"/> | **15** | Patent tables keep sub- and superscripts in rich cells ([docling#5236](https://github.com/docling-project/docling/pull/5236)); ClickHouse point-in-time join fix ([feast#7152](https://github.com/feast-dev/feast/pull/7152)); HPA analyzer only requires requests on utilization-scaled targets ([k8sgpt#1971](https://github.com/k8sgpt-ai/k8sgpt/pull/1971)) |
 | **[LiveKit Agents](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Alivekit/agents)** | <img src="https://img.shields.io/github/stars/livekit/agents?style=flat-square&label=&color=1f2937" alt="livekit/agents stars"/> | **6** | Per-call `language` passed to `recognize()` no longer leaks into later calls ([#8054](https://github.com/livekit/agents/pull/8054)) |
 | **[OpenTelemetry Operator](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aopen-telemetry/opentelemetry-operator)** | <img src="https://img.shields.io/github/stars/open-telemetry/opentelemetry-operator?style=flat-square&label=&color=1f2937" alt="open-telemetry/opentelemetry-operator stars"/> | **4** | Target allocator pod honours `dnsPolicy` and `hostPID` ([#5951](https://github.com/open-telemetry/opentelemetry-operator/pull/5951), [#5961](https://github.com/open-telemetry/opentelemetry-operator/pull/5961)) |
 <!-- HIGHLIGHTS:END -->
@@ -171,7 +171,7 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 
 <!-- ALL:START -->
 <details>
-<summary><b>📜 All 358 merged pull requests, grouped by project (click to expand)</b></summary>
+<summary><b>📜 All 373 merged pull requests, grouped by project (click to expand)</b></summary>
 <br/>
 
 **[GoogleCloudPlatform/k8s-aibom](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3AGoogleCloudPlatform/k8s-aibom)** · 86
@@ -323,8 +323,9 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 - [#4278](https://github.com/microsoft/agent-governance-toolkit/pull/4278) fix(agent-sre): free the HALF_OPEN probe slot when the probe is cancelled
 - [#4227](https://github.com/microsoft/agent-governance-toolkit/pull/4227) fix(agent-mesh): don't count unassessed compliance controls as met
 
-**[microsoft/PyRIT](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Amicrosoft/PyRIT)** · 54
+**[microsoft/PyRIT](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Amicrosoft/PyRIT)** · 55
 
+- [#4728](https://github.com/microsoft/PyRIT/pull/4728) FIX: Accept a string correct_answer in QuestionAnsweringBenchmark validation
 - [#4198](https://github.com/microsoft/PyRIT/pull/4198) FIX Decode TokenBijectionConverter code words next to digits, underscores and non-ASCII letters
 - [#4261](https://github.com/microsoft/PyRIT/pull/4261) FIX Allow backslash-digit sequences such as regex backreferences in CodeChameleonConverter decrypt functions
 - [#4193](https://github.com/microsoft/PyRIT/pull/4193) FIX Collapse whitespace runs before matching in SystemPromptExtractionScorer
@@ -380,8 +381,11 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 - [#3133](https://github.com/microsoft/PyRIT/pull/3133) FIX Keep punctuation attached to swapped words in ColloquialWordswapConverter
 - [#2988](https://github.com/microsoft/PyRIT/pull/2988) MAINT Simplify OpenAI Realtime receive state handling
 
-**[elastic/connectors](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aelastic/connectors)** · 51
+**[elastic/connectors](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aelastic/connectors)** · 54
 
+- [#5056](https://github.com/elastic/connectors/pull/5056) fix(notion): wait for the Retry-After seconds on rate-limited file downloads
+- [#5055](https://github.com/elastic/connectors/pull/5055) fix(servicenow): order paged records by sys_id after sys_created_on
+- [#5054](https://github.com/elastic/connectors/pull/5054) fix(sharepoint_online): escape list titles in every GetByTitle URL
 - [#4902](https://github.com/elastic/connectors/pull/4902) fix(google_drive): sync a file shared between users only once
 - [#4922](https://github.com/elastic/connectors/pull/4922) fix(google_drive): apply the size limit to exported Google Workspace files
 - [#4921](https://github.com/elastic/connectors/pull/4921) fix(onedrive): retry throttled batch requests after their Retry-After
@@ -478,6 +482,22 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 - [#2559](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2559) fix(profiler): pass common prefixes to prefix span analysis
 - [#2548](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2548) fix(ttc): build llm_based_plan_selection with the workflow builder
 
+**[apache/arrow-go](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aapache/arrow-go)** · 13
+
+- [#1704](https://github.com/apache/arrow-go/pull/1704) fix(arrow/compute): release buffers in casts to string
+- [#1705](https://github.com/apache/arrow-go/pull/1705) fix(arrow/compute): support casting float16 to string
+- [#1697](https://github.com/apache/arrow-go/pull/1697) fix(arrow/compute): release the binary memo table after unique
+- [#1656](https://github.com/apache/arrow-go/pull/1656) fix(parquet/pqarrow): convert dictionary values that Parquet stores differently
+- [#1669](https://github.com/apache/arrow-go/pull/1669) fix(arrow/compute): take and filter month_day_nano intervals
+- [#1549](https://github.com/apache/arrow-go/pull/1549) fix(arrow/flight): skip metadata-only messages in the record reader
+- [#1657](https://github.com/apache/arrow-go/pull/1657) fix(arrow/array): handle zero-length dense union slices at an offset
+- [#1658](https://github.com/apache/arrow-go/pull/1658) fix(parquet/pqarrow): round-trip nested dictionaries without values
+- [#1641](https://github.com/apache/arrow-go/pull/1641) fix(arrow/cdata): preserve unsliced sparse union children on export
+- [#1620](https://github.com/apache/arrow-go/pull/1620) fix(arrow/compute): decode sliced run-end encoded arrays that end mid-run
+- [#1590](https://github.com/apache/arrow-go/pull/1590) fix(arrow/ipc): write sliced list view arrays
+- [#1612](https://github.com/apache/arrow-go/pull/1612) fix(arrow/ipc): account for the offset when truncating union buffers
+- [#1589](https://github.com/apache/arrow-go/pull/1589) fix(arrow/compute): round decimals between -1 and 1 in the right direction
+
 **[a2aproject/a2a-go](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aa2aproject/a2a-go)** · 11
 
 - [#575](https://github.com/a2aproject/a2a-go/pull/575) fix(taskexec): don't end remote subscriptions at the caller's message
@@ -492,22 +512,9 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 - [#536](https://github.com/a2aproject/a2a-go/pull/536) fix(taskexec): keep the error when broadcasting an event fails
 - [#513](https://github.com/a2aproject/a2a-go/pull/513) fix(a2a): round-trip null data and nil raw parts through JSON
 
-**[apache/arrow-go](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aapache/arrow-go)** · 11
+**[apache/iceberg-go](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aapache/iceberg-go)** · 11
 
-- [#1697](https://github.com/apache/arrow-go/pull/1697) fix(arrow/compute): release the binary memo table after unique
-- [#1656](https://github.com/apache/arrow-go/pull/1656) fix(parquet/pqarrow): convert dictionary values that Parquet stores differently
-- [#1669](https://github.com/apache/arrow-go/pull/1669) fix(arrow/compute): take and filter month_day_nano intervals
-- [#1549](https://github.com/apache/arrow-go/pull/1549) fix(arrow/flight): skip metadata-only messages in the record reader
-- [#1657](https://github.com/apache/arrow-go/pull/1657) fix(arrow/array): handle zero-length dense union slices at an offset
-- [#1658](https://github.com/apache/arrow-go/pull/1658) fix(parquet/pqarrow): round-trip nested dictionaries without values
-- [#1641](https://github.com/apache/arrow-go/pull/1641) fix(arrow/cdata): preserve unsliced sparse union children on export
-- [#1620](https://github.com/apache/arrow-go/pull/1620) fix(arrow/compute): decode sliced run-end encoded arrays that end mid-run
-- [#1590](https://github.com/apache/arrow-go/pull/1590) fix(arrow/ipc): write sliced list view arrays
-- [#1612](https://github.com/apache/arrow-go/pull/1612) fix(arrow/ipc): account for the offset when truncating union buffers
-- [#1589](https://github.com/apache/arrow-go/pull/1589) fix(arrow/compute): round decimals between -1 and 1 in the right direction
-
-**[apache/iceberg-go](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aapache/iceberg-go)** · 10
-
+- [#2726](https://github.com/apache/iceberg-go/pull/2726) fix(table): accept timestamp literal defaults for timestamptz columns
 - [#2753](https://github.com/apache/iceberg-go/pull/2753) fix(table): allow re-adding a removed partition field name on v1 tables
 - [#2630](https://github.com/apache/iceberg-go/pull/2630) fix(table): reject case-only duplicate names when renaming a column
 - [#2696](https://github.com/apache/iceberg-go/pull/2696) fix: write decimal column defaults as strings in metadata JSON
@@ -548,6 +555,23 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 - [#8009](https://github.com/livekit/agents/pull/8009) fix(minimax): validate options in update_options like the constructor
 - [#7945](https://github.com/livekit/agents/pull/7945) fix(cartesia): accept an integer speed for sonic-3 models
 
+**[microsoft/agent-framework](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Amicrosoft/agent-framework)** · 6
+
+- [#9294](https://github.com/microsoft/agent-framework/pull/9294) Python: Keep sessions pending when a consolidation pass did not cover them
+- [#9261](https://github.com/microsoft/agent-framework/pull/9261) Python: Resolve checkpoint get_latest timestamp ties through lineage
+- [#9260](https://github.com/microsoft/agent-framework/pull/9260) Python: Reject oversized MessagePack history records before writing
+- [#9472](https://github.com/microsoft/agent-framework/pull/9472) Python: Recommend include_detailed_errors in the tool-failure warning only when it is disabled
+- [#8851](https://github.com/microsoft/agent-framework/pull/8851) Python: Keep every queued approval result in the AG-UI thread snapshot
+- [#8850](https://github.com/microsoft/agent-framework/pull/8850) Python: Parse fenced JSON from the group chat orchestrator agent
+
+**[feast-dev/feast](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Afeast-dev/feast)** · 5
+
+- [#7213](https://github.com/feast-dev/feast/pull/7213) fix: Use the LabelView labeler field in majority vote resolution
+- [#7211](https://github.com/feast-dev/feast/pull/7211) fix: Update the LabelView source when it is re-applied
+- [#7210](https://github.com/feast-dev/feast/pull/7210) fix: Keep null values of the latest tile in tiled aggregations
+- [#7172](https://github.com/feast-dev/feast/pull/7172) fix: Read DuckDB file sources without a file_format as Parquet
+- [#7152](https://github.com/feast-dev/feast/pull/7152) fix: Avoid ON TRUE and multiple USING joins in the ClickHouse point-in-time join
+
 **[a2aproject/a2a-python](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aa2aproject/a2a-python)** · 4
 
 - [#1502](https://github.com/a2aproject/a2a-python/pull/1502) fix(compat): accept an empty body when deleting a v0.3 REST push config
@@ -567,12 +591,6 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 - [#5236](https://github.com/docling-project/docling/pull/5236) fix(uspto): put table cells with sub- or superscripts in rich cells
 - [#5233](https://github.com/docling-project/docling/pull/5233) fix(uspto): map italic h to the Planck constant sign
 - [#5202](https://github.com/docling-project/docling/pull/5202) fix(uspto): map ISO 8879 &amp;sgr; to sigma and keep &amp;sfgr;
-
-**[feast-dev/feast](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Afeast-dev/feast)** · 3
-
-- [#7210](https://github.com/feast-dev/feast/pull/7210) fix: Keep null values of the latest tile in tiled aggregations
-- [#7172](https://github.com/feast-dev/feast/pull/7172) fix: Read DuckDB file sources without a file_format as Parquet
-- [#7152](https://github.com/feast-dev/feast/pull/7152) fix: Avoid ON TRUE and multiple USING joins in the ClickHouse point-in-time join
 
 **[apache/iceberg-python](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aapache/iceberg-python)** · 2
 
@@ -595,7 +613,7 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 </details>
 <!-- ALL:END -->
 
-<p align="center"><sub>🤖 This section is refreshed automatically by a GitHub Action · last run <!-- UPDATED -->30 Nov 2026<!-- /UPDATED --></sub></p>
+<p align="center"><sub>🤖 This section is refreshed automatically by a GitHub Action · last run <!-- UPDATED -->01 Dec 2026<!-- /UPDATED --></sub></p>
 
 ---
 
