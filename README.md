@@ -109,16 +109,16 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 
 <!-- STATS:START -->
 <p align="center">
-  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged"><img src="https://img.shields.io/badge/merged%20upstream-399%20PRs-C4904A?style=for-the-badge&logo=git&logoColor=white" alt="399 merged pull requests"/></a>
-  <img src="https://img.shields.io/badge/projects-21-2F6B58?style=for-the-badge&logo=github&logoColor=white" alt="21 projects"/>
-  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43+is%3Aopen"><img src="https://img.shields.io/badge/in%20review-49%20PRs-5E8C5A?style=for-the-badge&logo=githubactions&logoColor=white" alt="49 pull requests in review"/></a>
+  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged"><img src="https://img.shields.io/badge/merged%20upstream-402%20PRs-C4904A?style=for-the-badge&logo=git&logoColor=white" alt="402 merged pull requests"/></a>
+  <img src="https://img.shields.io/badge/projects-22-2F6B58?style=for-the-badge&logo=github&logoColor=white" alt="22 projects"/>
+  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43+is%3Aopen"><img src="https://img.shields.io/badge/in%20review-46%20PRs-5E8C5A?style=for-the-badge&logo=githubactions&logoColor=white" alt="46 pull requests in review"/></a>
   <img src="https://img.shields.io/badge/since-Oct%202026-334155?style=for-the-badge" alt="since Oct 2026"/>
 </p>
 <p align="center">
   <img src="https://img.shields.io/badge/Microsoft-130-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Microsoft: 130 merged"/>
   <img src="https://img.shields.io/badge/Google%20Cloud-86-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud: 86 merged"/>
+  <img src="https://img.shields.io/badge/Apache-57-D22128?style=flat-square&logo=apache&logoColor=white" alt="Apache: 57 merged"/>
   <img src="https://img.shields.io/badge/Elastic-56-005571?style=flat-square&logo=elastic&logoColor=white" alt="Elastic: 56 merged"/>
-  <img src="https://img.shields.io/badge/Apache-54-D22128?style=flat-square&logo=apache&logoColor=white" alt="Apache: 54 merged"/>
   <img src="https://img.shields.io/badge/A2A%20%C2%B7%20Linux%20Foundation-19-4B6A9B?style=flat-square&logo=linuxfoundation&logoColor=white" alt="A2A · Linux Foundation: 19 merged"/>
   <img src="https://img.shields.io/badge/NVIDIA-17-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="NVIDIA: 17 merged"/>
   <img src="https://img.shields.io/badge/k8sgpt-14-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="k8sgpt: 14 merged"/>
@@ -159,10 +159,10 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 <!-- LATEST:START -->
 | Repository | Pull request | Status |
 |:--|:--|:--:|
-| [apache/superset](https://github.com/apache/superset) | [fix(ibmi): convert epoch columns to timestamps on IBM Db2 for i](https://github.com/apache/superset/pull/46900) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
+| [apache/superset](https://github.com/apache/superset) | [fix(ibmi): convert epoch columns to timestamps on IBM Db2 for i](https://github.com/apache/superset/pull/46900) | <img src="https://img.shields.io/badge/merged-A0703C?style=flat-square&logo=git&logoColor=white" alt="merged"/> |
 | [apache/superset](https://github.com/apache/superset) | [fix(export): write URL-like strings as text in Excel exports](https://github.com/apache/superset/pull/46899) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
-| [apache/superset](https://github.com/apache/superset) | [fix(hive): keep Sundays in their own week for the Sunday-Saturday grains](https://github.com/apache/superset/pull/46898) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
-| [apache/superset](https://github.com/apache/superset) | [fix(kusto): emit valid T-SQL for the KustoSQL second time grain](https://github.com/apache/superset/pull/46897) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
+| [apache/superset](https://github.com/apache/superset) | [fix(hive): keep Sundays in their own week for the Sunday-Saturday grains](https://github.com/apache/superset/pull/46898) | <img src="https://img.shields.io/badge/merged-A0703C?style=flat-square&logo=git&logoColor=white" alt="merged"/> |
+| [apache/superset](https://github.com/apache/superset) | [fix(kusto): emit valid T-SQL for the KustoSQL second time grain](https://github.com/apache/superset/pull/46897) | <img src="https://img.shields.io/badge/merged-A0703C?style=flat-square&logo=git&logoColor=white" alt="merged"/> |
 | [pytorch/rl](https://github.com/pytorch/rl) | [[BugFix] Accept ellipsis and integer scalars when indexing ensembles](https://github.com/pytorch/rl/pull/4818) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
 | [pytorch/rl](https://github.com/pytorch/rl) | [[BugFix] Write SignTransform and ClipTransform reward specs to their out_keys](https://github.com/pytorch/rl/pull/4816) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
 | [k8sgpt-ai/k8sgpt](https://github.com/k8sgpt-ai/k8sgpt) | [fix: check firstAvailable subrequest DeviceClasses in ResourceClaim analyzer](https://github.com/k8sgpt-ai/k8sgpt/pull/1987) | <img src="https://img.shields.io/badge/merged-A0703C?style=flat-square&logo=git&logoColor=white" alt="merged"/> |
@@ -171,7 +171,7 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 
 <!-- ALL:START -->
 <details>
-<summary><b>📜 All 399 merged pull requests, grouped by project (click to expand)</b></summary>
+<summary><b>📜 All 402 merged pull requests, grouped by project (click to expand)</b></summary>
 <br/>
 
 **[GoogleCloudPlatform/k8s-aibom](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3AGoogleCloudPlatform/k8s-aibom)** · 86
@@ -611,6 +611,12 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 - [#5961](https://github.com/open-telemetry/opentelemetry-operator/pull/5961) Apply spec.hostPID to the target allocator pod
 - [#5951](https://github.com/open-telemetry/opentelemetry-operator/pull/5951) Apply spec.dnsPolicy to the target allocator pod
 - [#5932](https://github.com/open-telemetry/opentelemetry-operator/pull/5932) Skip Python injection when the otel-python-platform annotation is not supported
+
+**[apache/superset](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aapache/superset)** · 3
+
+- [#46898](https://github.com/apache/superset/pull/46898) fix(hive): keep Sundays in their own week for the Sunday-Saturday grains
+- [#46900](https://github.com/apache/superset/pull/46900) fix(ibmi): convert epoch columns to timestamps on IBM Db2 for i
+- [#46897](https://github.com/apache/superset/pull/46897) fix(kusto): emit valid T-SQL for the KustoSQL second time grain
 
 **[docling-project/docling](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Adocling-project/docling)** · 3
 
