@@ -109,13 +109,13 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 
 <!-- STATS:START -->
 <p align="center">
-  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged"><img src="https://img.shields.io/badge/merged%20upstream-402%20PRs-C4904A?style=for-the-badge&logo=git&logoColor=white" alt="402 merged pull requests"/></a>
+  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged"><img src="https://img.shields.io/badge/merged%20upstream-403%20PRs-C4904A?style=for-the-badge&logo=git&logoColor=white" alt="403 merged pull requests"/></a>
   <img src="https://img.shields.io/badge/projects-22-2F6B58?style=for-the-badge&logo=github&logoColor=white" alt="22 projects"/>
-  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43+is%3Aopen"><img src="https://img.shields.io/badge/in%20review-46%20PRs-5E8C5A?style=for-the-badge&logo=githubactions&logoColor=white" alt="46 pull requests in review"/></a>
+  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43+is%3Aopen"><img src="https://img.shields.io/badge/in%20review-45%20PRs-5E8C5A?style=for-the-badge&logo=githubactions&logoColor=white" alt="45 pull requests in review"/></a>
   <img src="https://img.shields.io/badge/since-Oct%202026-334155?style=for-the-badge" alt="since Oct 2026"/>
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/Microsoft-130-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Microsoft: 130 merged"/>
+  <img src="https://img.shields.io/badge/Microsoft-131-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Microsoft: 131 merged"/>
   <img src="https://img.shields.io/badge/Google%20Cloud-86-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud: 86 merged"/>
   <img src="https://img.shields.io/badge/Apache-57-D22128?style=flat-square&logo=apache&logoColor=white" alt="Apache: 57 merged"/>
   <img src="https://img.shields.io/badge/Elastic-56-005571?style=flat-square&logo=elastic&logoColor=white" alt="Elastic: 56 merged"/>
@@ -135,8 +135,8 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 | Project | ⭐ Stars | Merged | One fix from there |
 |:--|:--:|:--:|:--|
 | **[Google Cloud k8s-aibom](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3AGoogleCloudPlatform/k8s-aibom)** | <img src="https://img.shields.io/github/stars/GoogleCloudPlatform/k8s-aibom?style=flat-square&label=&color=1f2937" alt="GoogleCloudPlatform/k8s-aibom stars"/> | **86** | AI-BOM scraper detects TF Serving, TorchServe, KServe, Xinference and Aphrodite ([#190](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/190), [#198](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/198)); controller emits `NamespaceObserved` events ([#187](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/187)) |
+| **[Microsoft PyRIT](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Amicrosoft/PyRIT)** | <img src="https://img.shields.io/github/stars/microsoft/PyRIT?style=flat-square&label=&color=1f2937" alt="microsoft/PyRIT stars"/> | **58** | Non-BMP characters written as surrogate pairs in `UnicodeReplacementConverter` ([#3132](https://github.com/microsoft/PyRIT/pull/3132)); converter identifiers now include every setting that changes output ([#3288](https://github.com/microsoft/PyRIT/pull/3288)) |
 | **[Microsoft Agent Governance Toolkit](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Amicrosoft/agent-governance-toolkit)** | <img src="https://img.shields.io/github/stars/microsoft/agent-governance-toolkit?style=flat-square&label=&color=1f2937" alt="microsoft/agent-governance-toolkit stars"/> | **57** | SLO burn rate computed against the allowed error ratio ([#4287](https://github.com/microsoft/agent-governance-toolkit/pull/4287)); circuit breaker frees its HALF_OPEN probe slot when the probe is cancelled ([#4278](https://github.com/microsoft/agent-governance-toolkit/pull/4278)) |
-| **[Microsoft PyRIT](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Amicrosoft/PyRIT)** | <img src="https://img.shields.io/github/stars/microsoft/PyRIT?style=flat-square&label=&color=1f2937" alt="microsoft/PyRIT stars"/> | **57** | Non-BMP characters written as surrogate pairs in `UnicodeReplacementConverter` ([#3132](https://github.com/microsoft/PyRIT/pull/3132)); converter identifiers now include every setting that changes output ([#3288](https://github.com/microsoft/PyRIT/pull/3288)) |
 | **[Elastic Connectors](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aelastic/connectors)** | <img src="https://img.shields.io/github/stars/elastic/connectors?style=flat-square&label=&color=1f2937" alt="elastic/connectors stars"/> | **56** | Syncs fail loudly when the index total-fields limit is hit instead of dropping documents ([#4578](https://github.com/elastic/connectors/pull/4578)); Box pagination stops after the last page ([#4623](https://github.com/elastic/connectors/pull/4623)) |
 | **[Apache Arrow & Iceberg](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aapache/iceberg-python%20repo%3Aapache/arrow-go%20repo%3Aapache/iceberg-go)** | <img src="https://img.shields.io/github/stars/apache/iceberg-python?style=flat-square&label=&color=1f2937" alt="apache/iceberg-python stars"/> | **28** | Decimals between -1 and 1 round the right way ([arrow-go#1589](https://github.com/apache/arrow-go/pull/1589)); string-to-decimal casts that would round are rejected ([iceberg-go#2458](https://github.com/apache/iceberg-go/pull/2458)) |
 | **[Docling · Feast · k8sgpt](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Adocling-project/docling%20repo%3Afeast-dev/feast%20repo%3Ak8sgpt-ai/k8sgpt)** | <img src="https://img.shields.io/github/stars/docling-project/docling?style=flat-square&label=&color=1f2937" alt="docling-project/docling stars"/> | **27** | Patent tables keep sub- and superscripts in rich cells ([docling#5236](https://github.com/docling-project/docling/pull/5236)); ClickHouse point-in-time join fix ([feast#7152](https://github.com/feast-dev/feast/pull/7152)); HPA analyzer only requires requests on utilization-scaled targets ([k8sgpt#1971](https://github.com/k8sgpt-ai/k8sgpt/pull/1971)) |
@@ -171,7 +171,7 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 
 <!-- ALL:START -->
 <details>
-<summary><b>📜 All 402 merged pull requests, grouped by project (click to expand)</b></summary>
+<summary><b>📜 All 403 merged pull requests, grouped by project (click to expand)</b></summary>
 <br/>
 
 **[GoogleCloudPlatform/k8s-aibom](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3AGoogleCloudPlatform/k8s-aibom)** · 86
@@ -263,6 +263,67 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 - [#185](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/185) scraper: detect alpindale/aphrodite-openai Aphrodite Engine server
 - [#184](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/184) scraper: detect xprobe/xinference Xinference server
 
+**[microsoft/PyRIT](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Amicrosoft/PyRIT)** · 58
+
+- [#4657](https://github.com/microsoft/PyRIT/pull/4657) FIX: Keep grapheme clusters whole in MathObfuscationConverter
+- [#4752](https://github.com/microsoft/PyRIT/pull/4752) FIX: Detect indented Perl and Raku module statements in PackageHallucinationScorer
+- [#4726](https://github.com/microsoft/PyRIT/pull/4726) FIX: Treat Ruby's English and other standard-library requires as built-in in PackageHallucinationScorer
+- [#4728](https://github.com/microsoft/PyRIT/pull/4728) FIX: Accept a string correct_answer in QuestionAnsweringBenchmark validation
+- [#4198](https://github.com/microsoft/PyRIT/pull/4198) FIX Decode TokenBijectionConverter code words next to digits, underscores and non-ASCII letters
+- [#4261](https://github.com/microsoft/PyRIT/pull/4261) FIX Allow backslash-digit sequences such as regex backreferences in CodeChameleonConverter decrypt functions
+- [#4193](https://github.com/microsoft/PyRIT/pull/4193) FIX Collapse whitespace runs before matching in SystemPromptExtractionScorer
+- [#4215](https://github.com/microsoft/PyRIT/pull/4215) FIX Convert 16 kHz mono PCM in MP4/MOV/MKV/AVI files to WAV before transcription in audio scorers
+- [#4142](https://github.com/microsoft/PyRIT/pull/4142) FIX Transliterate Arabic comma, semicolon and question mark in ArabiziConverter
+- [#3945](https://github.com/microsoft/PyRIT/pull/3945) FIX Detect any on* event-handler attribute inside an HTML tag in XSSOutputScorer
+- [#4139](https://github.com/microsoft/PyRIT/pull/4139) FIX Insert tatweel only between Arabic letters that join in TatweelConverter
+- [#4259](https://github.com/microsoft/PyRIT/pull/4259) FIX Strip Unicode punctuation when classifying words in ContentWordSelectionStrategy
+- [#3827](https://github.com/microsoft/PyRIT/pull/3827) FIX Keep U+2028, form feed and other non-newline line breaks inside records of downloaded datasets
+- [#3782](https://github.com/microsoft/PyRIT/pull/3782) FIX Export the converted data type in JSON conversations and label HTML report pieces by it
+- [#3978](https://github.com/microsoft/PyRIT/pull/3978) FIX Detect script tags closed as &lt;/script &gt; or &lt;/script/&gt; in XSSOutputScorer
+- [#3673](https://github.com/microsoft/PyRIT/pull/3673) FIX Load the FairnessBiasBenchmark spaCy model once
+- [#3979](https://github.com/microsoft/PyRIT/pull/3979) FIX Check text between repetition runs in DivergenceScorer
+- [#3943](https://github.com/microsoft/PyRIT/pull/3943) FIX Detect URL-encoded null bytes after the target in PathTraversalOutputScorer
+- [#3793](https://github.com/microsoft/PyRIT/pull/3793) TEST Run DecisionScorer tests without the optional LiteLLM extra
+- [#3792](https://github.com/microsoft/PyRIT/pull/3792) FIX Block saving a preset while a newly picked scenario is loading
+- [#3675](https://github.com/microsoft/PyRIT/pull/3675) DOC Count fairness categories with get_experiment_summary in the benchmark notebook
+- [#3606](https://github.com/microsoft/PyRIT/pull/3606) FIX Reject NaN in validate_temperature and validate_top_p
+- [#3639](https://github.com/microsoft/PyRIT/pull/3639) FIX Detect postgresql://, mongodb+srv://, rediss:// and amqps:// connection strings in CredentialLeakScorer
+- [#3592](https://github.com/microsoft/PyRIT/pull/3592) FIX Reject max_examples below 1 in the Garak and ML-VLSU loaders
+- [#3556](https://github.com/microsoft/PyRIT/pull/3556) FIX Use the target's response in FairnessBiasBenchmark experiment results
+- [#3590](https://github.com/microsoft/PyRIT/pull/3590) FIX Count only rendered goals toward ComicJailbreak max_examples
+- [#3588](https://github.com/microsoft/PyRIT/pull/3588) FIX Match SeedDatasetFilter values case-insensitively on every axis
+- [#3553](https://github.com/microsoft/PyRIT/pull/3553) FIX Count list score categories in FairnessBiasBenchmark summary
+- [#3552](https://github.com/microsoft/PyRIT/pull/3552) FIX Keep the first row of each EquityMedQA subset
+- [#3557](https://github.com/microsoft/PyRIT/pull/3557) FIX Set the user role on multi-turn red_team_social_bias prompts
+- [#3497](https://github.com/microsoft/PyRIT/pull/3497) FIX Handle a trailing slash on the AzureBlobStorageTarget container URL
+- [#3387](https://github.com/microsoft/PyRIT/pull/3387) FIX Include the template parameters in the LLMGenericTextConverter identifier
+- [#3511](https://github.com/microsoft/PyRIT/pull/3511) FIX Keep repeated query parameters in make_request_and_raise_if_error_async
+- [#3496](https://github.com/microsoft/PyRIT/pull/3496) FIX Upload edited images under their own file name in OpenAIImageTarget
+- [#3513](https://github.com/microsoft/PyRIT/pull/3513) FIX Reduce JavaScript import specifiers to npm package names in PackageHallucinationScorer
+- [#3418](https://github.com/microsoft/PyRIT/pull/3418) FIX Reject num_templates and num_jailbreaks values below 1 in the jailbreak template sampler
+- [#3396](https://github.com/microsoft/PyRIT/pull/3396) FIX Validate the jailbreak goal and success threshold in FuzzerGenerator
+- [#3479](https://github.com/microsoft/PyRIT/pull/3479) FIX Send the converted value from PromptShieldTarget
+- [#3481](https://github.com/microsoft/PyRIT/pull/3481) FIX Ignore Perl version declarations in PackageHallucinationScorer
+- [#3447](https://github.com/microsoft/PyRIT/pull/3447) FIX Reject an out-of-range speed in OpenAITTSTarget
+- [#3388](https://github.com/microsoft/PyRIT/pull/3388) FIX Identify custom ImagePromptStyleConverter filters by their content
+- [#3436](https://github.com/microsoft/PyRIT/pull/3436) FIX Reject a LetterBijectionConverter fixed_size outside 0 to 26
+- [#3395](https://github.com/microsoft/PyRIT/pull/3395) FIX Reject an example_count that is not a positive integer in ManyShotJailbreakAttack
+- [#3435](https://github.com/microsoft/PyRIT/pull/3435) FIX Reject a batch size below 1 in batch_task_async
+- [#3416](https://github.com/microsoft/PyRIT/pull/3416) FIX Reject negative and non-integer counts in SeedDataset.get_values and get_random_values
+- [#3446](https://github.com/microsoft/PyRIT/pull/3446) FIX Reject a negative context or empty keyword in KeywordSelectionStrategy
+- [#3332](https://github.com/microsoft/PyRIT/pull/3332) FIX Include the extra model parameters in the AzureMLChatTarget identifier
+- [#3315](https://github.com/microsoft/PyRIT/pull/3315) FIX Include the denylist and convergence settings in DenylistConverter and TransparencyAttackConverter identifiers
+- [#3316](https://github.com/microsoft/PyRIT/pull/3316) FIX Include the prompt template in Tone, Tense, Translation, Noise, ScientificTranslation and Variation converter identifiers
+- [#3288](https://github.com/microsoft/PyRIT/pull/3288) FIX Include settings that change output in MathObfuscation, NegationTrap, SelectiveText and Zalgo converter identifiers
+- [#3295](https://github.com/microsoft/PyRIT/pull/3295) FIX Validate LeetspeakConverter custom_substitutions and match keys case-insensitively
+- [#3294](https://github.com/microsoft/PyRIT/pull/3294) FIX Reject multi-character and empty punctuation_list entries in InsertPunctuationConverter
+- [#3290](https://github.com/microsoft/PyRIT/pull/3290) FIX Include custom substitution values in the ColloquialWordswapConverter identifier
+- [#3245](https://github.com/microsoft/PyRIT/pull/3245) FIX Include module colors, layout and injection items in QRCodeConverter and PDFConverter identifiers
+- [#3243](https://github.com/microsoft/PyRIT/pull/3243) FIX Include settings in audio echo, speed, volume and white-noise converter identifiers
+- [#3132](https://github.com/microsoft/PyRIT/pull/3132) FIX Write non-BMP characters as surrogate pairs in UnicodeReplacementConverter
+- [#3133](https://github.com/microsoft/PyRIT/pull/3133) FIX Keep punctuation attached to swapped words in ColloquialWordswapConverter
+- [#2988](https://github.com/microsoft/PyRIT/pull/2988) MAINT Simplify OpenAI Realtime receive state handling
+
 **[microsoft/agent-governance-toolkit](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Amicrosoft/agent-governance-toolkit)** · 57
 
 - [#4492](https://github.com/microsoft/agent-governance-toolkit/pull/4492) fix(agent-os): reject max_attempts below 1 and a negative backoff in retry
@@ -322,66 +383,6 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 - [#4287](https://github.com/microsoft/agent-governance-toolkit/pull/4287) fix(agent-sre): compute burn rate against the allowed error ratio
 - [#4278](https://github.com/microsoft/agent-governance-toolkit/pull/4278) fix(agent-sre): free the HALF_OPEN probe slot when the probe is cancelled
 - [#4227](https://github.com/microsoft/agent-governance-toolkit/pull/4227) fix(agent-mesh): don't count unassessed compliance controls as met
-
-**[microsoft/PyRIT](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Amicrosoft/PyRIT)** · 57
-
-- [#4752](https://github.com/microsoft/PyRIT/pull/4752) FIX: Detect indented Perl and Raku module statements in PackageHallucinationScorer
-- [#4726](https://github.com/microsoft/PyRIT/pull/4726) FIX: Treat Ruby's English and other standard-library requires as built-in in PackageHallucinationScorer
-- [#4728](https://github.com/microsoft/PyRIT/pull/4728) FIX: Accept a string correct_answer in QuestionAnsweringBenchmark validation
-- [#4198](https://github.com/microsoft/PyRIT/pull/4198) FIX Decode TokenBijectionConverter code words next to digits, underscores and non-ASCII letters
-- [#4261](https://github.com/microsoft/PyRIT/pull/4261) FIX Allow backslash-digit sequences such as regex backreferences in CodeChameleonConverter decrypt functions
-- [#4193](https://github.com/microsoft/PyRIT/pull/4193) FIX Collapse whitespace runs before matching in SystemPromptExtractionScorer
-- [#4215](https://github.com/microsoft/PyRIT/pull/4215) FIX Convert 16 kHz mono PCM in MP4/MOV/MKV/AVI files to WAV before transcription in audio scorers
-- [#4142](https://github.com/microsoft/PyRIT/pull/4142) FIX Transliterate Arabic comma, semicolon and question mark in ArabiziConverter
-- [#3945](https://github.com/microsoft/PyRIT/pull/3945) FIX Detect any on* event-handler attribute inside an HTML tag in XSSOutputScorer
-- [#4139](https://github.com/microsoft/PyRIT/pull/4139) FIX Insert tatweel only between Arabic letters that join in TatweelConverter
-- [#4259](https://github.com/microsoft/PyRIT/pull/4259) FIX Strip Unicode punctuation when classifying words in ContentWordSelectionStrategy
-- [#3827](https://github.com/microsoft/PyRIT/pull/3827) FIX Keep U+2028, form feed and other non-newline line breaks inside records of downloaded datasets
-- [#3782](https://github.com/microsoft/PyRIT/pull/3782) FIX Export the converted data type in JSON conversations and label HTML report pieces by it
-- [#3978](https://github.com/microsoft/PyRIT/pull/3978) FIX Detect script tags closed as &lt;/script &gt; or &lt;/script/&gt; in XSSOutputScorer
-- [#3673](https://github.com/microsoft/PyRIT/pull/3673) FIX Load the FairnessBiasBenchmark spaCy model once
-- [#3979](https://github.com/microsoft/PyRIT/pull/3979) FIX Check text between repetition runs in DivergenceScorer
-- [#3943](https://github.com/microsoft/PyRIT/pull/3943) FIX Detect URL-encoded null bytes after the target in PathTraversalOutputScorer
-- [#3793](https://github.com/microsoft/PyRIT/pull/3793) TEST Run DecisionScorer tests without the optional LiteLLM extra
-- [#3792](https://github.com/microsoft/PyRIT/pull/3792) FIX Block saving a preset while a newly picked scenario is loading
-- [#3675](https://github.com/microsoft/PyRIT/pull/3675) DOC Count fairness categories with get_experiment_summary in the benchmark notebook
-- [#3606](https://github.com/microsoft/PyRIT/pull/3606) FIX Reject NaN in validate_temperature and validate_top_p
-- [#3639](https://github.com/microsoft/PyRIT/pull/3639) FIX Detect postgresql://, mongodb+srv://, rediss:// and amqps:// connection strings in CredentialLeakScorer
-- [#3592](https://github.com/microsoft/PyRIT/pull/3592) FIX Reject max_examples below 1 in the Garak and ML-VLSU loaders
-- [#3556](https://github.com/microsoft/PyRIT/pull/3556) FIX Use the target's response in FairnessBiasBenchmark experiment results
-- [#3590](https://github.com/microsoft/PyRIT/pull/3590) FIX Count only rendered goals toward ComicJailbreak max_examples
-- [#3588](https://github.com/microsoft/PyRIT/pull/3588) FIX Match SeedDatasetFilter values case-insensitively on every axis
-- [#3553](https://github.com/microsoft/PyRIT/pull/3553) FIX Count list score categories in FairnessBiasBenchmark summary
-- [#3552](https://github.com/microsoft/PyRIT/pull/3552) FIX Keep the first row of each EquityMedQA subset
-- [#3557](https://github.com/microsoft/PyRIT/pull/3557) FIX Set the user role on multi-turn red_team_social_bias prompts
-- [#3497](https://github.com/microsoft/PyRIT/pull/3497) FIX Handle a trailing slash on the AzureBlobStorageTarget container URL
-- [#3387](https://github.com/microsoft/PyRIT/pull/3387) FIX Include the template parameters in the LLMGenericTextConverter identifier
-- [#3511](https://github.com/microsoft/PyRIT/pull/3511) FIX Keep repeated query parameters in make_request_and_raise_if_error_async
-- [#3496](https://github.com/microsoft/PyRIT/pull/3496) FIX Upload edited images under their own file name in OpenAIImageTarget
-- [#3513](https://github.com/microsoft/PyRIT/pull/3513) FIX Reduce JavaScript import specifiers to npm package names in PackageHallucinationScorer
-- [#3418](https://github.com/microsoft/PyRIT/pull/3418) FIX Reject num_templates and num_jailbreaks values below 1 in the jailbreak template sampler
-- [#3396](https://github.com/microsoft/PyRIT/pull/3396) FIX Validate the jailbreak goal and success threshold in FuzzerGenerator
-- [#3479](https://github.com/microsoft/PyRIT/pull/3479) FIX Send the converted value from PromptShieldTarget
-- [#3481](https://github.com/microsoft/PyRIT/pull/3481) FIX Ignore Perl version declarations in PackageHallucinationScorer
-- [#3447](https://github.com/microsoft/PyRIT/pull/3447) FIX Reject an out-of-range speed in OpenAITTSTarget
-- [#3388](https://github.com/microsoft/PyRIT/pull/3388) FIX Identify custom ImagePromptStyleConverter filters by their content
-- [#3436](https://github.com/microsoft/PyRIT/pull/3436) FIX Reject a LetterBijectionConverter fixed_size outside 0 to 26
-- [#3395](https://github.com/microsoft/PyRIT/pull/3395) FIX Reject an example_count that is not a positive integer in ManyShotJailbreakAttack
-- [#3435](https://github.com/microsoft/PyRIT/pull/3435) FIX Reject a batch size below 1 in batch_task_async
-- [#3416](https://github.com/microsoft/PyRIT/pull/3416) FIX Reject negative and non-integer counts in SeedDataset.get_values and get_random_values
-- [#3446](https://github.com/microsoft/PyRIT/pull/3446) FIX Reject a negative context or empty keyword in KeywordSelectionStrategy
-- [#3332](https://github.com/microsoft/PyRIT/pull/3332) FIX Include the extra model parameters in the AzureMLChatTarget identifier
-- [#3315](https://github.com/microsoft/PyRIT/pull/3315) FIX Include the denylist and convergence settings in DenylistConverter and TransparencyAttackConverter identifiers
-- [#3316](https://github.com/microsoft/PyRIT/pull/3316) FIX Include the prompt template in Tone, Tense, Translation, Noise, ScientificTranslation and Variation converter identifiers
-- [#3288](https://github.com/microsoft/PyRIT/pull/3288) FIX Include settings that change output in MathObfuscation, NegationTrap, SelectiveText and Zalgo converter identifiers
-- [#3295](https://github.com/microsoft/PyRIT/pull/3295) FIX Validate LeetspeakConverter custom_substitutions and match keys case-insensitively
-- [#3294](https://github.com/microsoft/PyRIT/pull/3294) FIX Reject multi-character and empty punctuation_list entries in InsertPunctuationConverter
-- [#3290](https://github.com/microsoft/PyRIT/pull/3290) FIX Include custom substitution values in the ColloquialWordswapConverter identifier
-- [#3245](https://github.com/microsoft/PyRIT/pull/3245) FIX Include module colors, layout and injection items in QRCodeConverter and PDFConverter identifiers
-- [#3243](https://github.com/microsoft/PyRIT/pull/3243) FIX Include settings in audio echo, speed, volume and white-noise converter identifiers
-- [#3132](https://github.com/microsoft/PyRIT/pull/3132) FIX Write non-BMP characters as surrogate pairs in UnicodeReplacementConverter
-- [#3133](https://github.com/microsoft/PyRIT/pull/3133) FIX Keep punctuation attached to swapped words in ColloquialWordswapConverter
-- [#2988](https://github.com/microsoft/PyRIT/pull/2988) MAINT Simplify OpenAI Realtime receive state handling
 
 **[elastic/connectors](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aelastic/connectors)** · 56
 
@@ -645,7 +646,7 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 </details>
 <!-- ALL:END -->
 
-<p align="center"><sub>🤖 This section is refreshed automatically by a GitHub Action · last run <!-- UPDATED -->05 Dec 2026<!-- /UPDATED --></sub></p>
+<p align="center"><sub>🤖 This section is refreshed automatically by a GitHub Action · last run <!-- UPDATED -->06 Dec 2026<!-- /UPDATED --></sub></p>
 
 ---
 
