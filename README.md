@@ -111,7 +111,7 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 <p align="center">
   <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged"><img src="https://img.shields.io/badge/merged%20upstream-403%20PRs-C4904A?style=for-the-badge&logo=git&logoColor=white" alt="403 merged pull requests"/></a>
   <img src="https://img.shields.io/badge/projects-22-2F6B58?style=for-the-badge&logo=github&logoColor=white" alt="22 projects"/>
-  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43+is%3Aopen"><img src="https://img.shields.io/badge/in%20review-45%20PRs-5E8C5A?style=for-the-badge&logo=githubactions&logoColor=white" alt="45 pull requests in review"/></a>
+  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43+is%3Aopen"><img src="https://img.shields.io/badge/in%20review-49%20PRs-5E8C5A?style=for-the-badge&logo=githubactions&logoColor=white" alt="49 pull requests in review"/></a>
   <img src="https://img.shields.io/badge/since-Oct%202026-334155?style=for-the-badge" alt="since Oct 2026"/>
 </p>
 <p align="center">
@@ -159,14 +159,14 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 <!-- LATEST:START -->
 | Repository | Pull request | Status |
 |:--|:--|:--:|
+| [apache/superset](https://github.com/apache/superset) | [fix(denodo): pass milliseconds to GETTIMEFROMMILLIS for epoch columns](https://github.com/apache/superset/pull/47030) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
+| [feast-dev/feast](https://github.com/feast-dev/feast) | [fix: Compare logging_config in FeatureService equality](https://github.com/feast-dev/feast/pull/7317) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
+| [elastic/connectors](https://github.com/elastic/connectors) | [fix(onedrive): page a user's groups when $expand returns 20 of them](https://github.com/elastic/connectors/pull/5101) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
+| [k8sgpt-ai/k8sgpt](https://github.com/k8sgpt-ai/k8sgpt) | [fix: don't look up non-Gateway HTTPRoute parentRefs as Gateways](https://github.com/k8sgpt-ai/k8sgpt/pull/1993) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
 | [apache/superset](https://github.com/apache/superset) | [fix(ibmi): convert epoch columns to timestamps on IBM Db2 for i](https://github.com/apache/superset/pull/46900) | <img src="https://img.shields.io/badge/merged-A0703C?style=flat-square&logo=git&logoColor=white" alt="merged"/> |
 | [apache/superset](https://github.com/apache/superset) | [fix(export): write URL-like strings as text in Excel exports](https://github.com/apache/superset/pull/46899) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
 | [apache/superset](https://github.com/apache/superset) | [fix(hive): keep Sundays in their own week for the Sunday-Saturday grains](https://github.com/apache/superset/pull/46898) | <img src="https://img.shields.io/badge/merged-A0703C?style=flat-square&logo=git&logoColor=white" alt="merged"/> |
 | [apache/superset](https://github.com/apache/superset) | [fix(kusto): emit valid T-SQL for the KustoSQL second time grain](https://github.com/apache/superset/pull/46897) | <img src="https://img.shields.io/badge/merged-A0703C?style=flat-square&logo=git&logoColor=white" alt="merged"/> |
-| [pytorch/rl](https://github.com/pytorch/rl) | [[BugFix] Accept ellipsis and integer scalars when indexing ensembles](https://github.com/pytorch/rl/pull/4818) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
-| [pytorch/rl](https://github.com/pytorch/rl) | [[BugFix] Write SignTransform and ClipTransform reward specs to their out_keys](https://github.com/pytorch/rl/pull/4816) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
-| [k8sgpt-ai/k8sgpt](https://github.com/k8sgpt-ai/k8sgpt) | [fix: check firstAvailable subrequest DeviceClasses in ResourceClaim analyzer](https://github.com/k8sgpt-ai/k8sgpt/pull/1987) | <img src="https://img.shields.io/badge/merged-A0703C?style=flat-square&logo=git&logoColor=white" alt="merged"/> |
-| [elastic/connectors](https://github.com/elastic/connectors) | [fix(outlook): retry a failed users page without starting over](https://github.com/elastic/connectors/pull/5093) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
 <!-- LATEST:END -->
 
 <!-- ALL:START -->
