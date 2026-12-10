@@ -109,13 +109,13 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 
 <!-- STATS:START -->
 <p align="center">
-  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged"><img src="https://img.shields.io/badge/merged%20upstream-424%20PRs-C4904A?style=for-the-badge&logo=git&logoColor=white" alt="424 merged pull requests"/></a>
+  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged"><img src="https://img.shields.io/badge/merged%20upstream-425%20PRs-C4904A?style=for-the-badge&logo=git&logoColor=white" alt="425 merged pull requests"/></a>
   <img src="https://img.shields.io/badge/projects-22-2F6B58?style=for-the-badge&logo=github&logoColor=white" alt="22 projects"/>
-  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43+is%3Aopen"><img src="https://img.shields.io/badge/in%20review-45%20PRs-5E8C5A?style=for-the-badge&logo=githubactions&logoColor=white" alt="45 pull requests in review"/></a>
+  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43+is%3Aopen"><img src="https://img.shields.io/badge/in%20review-50%20PRs-5E8C5A?style=for-the-badge&logo=githubactions&logoColor=white" alt="50 pull requests in review"/></a>
   <img src="https://img.shields.io/badge/since-Oct%202026-334155?style=for-the-badge" alt="since Oct 2026"/>
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/Microsoft-132-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Microsoft: 132 merged"/>
+  <img src="https://img.shields.io/badge/Microsoft-133-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Microsoft: 133 merged"/>
   <img src="https://img.shields.io/badge/Google%20Cloud-86-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud: 86 merged"/>
   <img src="https://img.shields.io/badge/Apache-68-D22128?style=flat-square&logo=apache&logoColor=white" alt="Apache: 68 merged"/>
   <img src="https://img.shields.io/badge/Elastic-60-005571?style=flat-square&logo=elastic&logoColor=white" alt="Elastic: 60 merged"/>
@@ -135,8 +135,8 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 | Project | ⭐ Stars | Merged | One fix from there |
 |:--|:--:|:--:|:--|
 | **[Google Cloud k8s-aibom](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3AGoogleCloudPlatform/k8s-aibom)** | <img src="https://img.shields.io/github/stars/GoogleCloudPlatform/k8s-aibom?style=flat-square&label=&color=1f2937" alt="GoogleCloudPlatform/k8s-aibom stars"/> | **86** | AI-BOM scraper detects TF Serving, TorchServe, KServe, Xinference and Aphrodite ([#190](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/190), [#198](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/198)); controller emits `NamespaceObserved` events ([#187](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/187)) |
+| **[Microsoft PyRIT](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Amicrosoft/PyRIT)** | <img src="https://img.shields.io/github/stars/microsoft/PyRIT?style=flat-square&label=&color=1f2937" alt="microsoft/PyRIT stars"/> | **60** | Non-BMP characters written as surrogate pairs in `UnicodeReplacementConverter` ([#3132](https://github.com/microsoft/PyRIT/pull/3132)); converter identifiers now include every setting that changes output ([#3288](https://github.com/microsoft/PyRIT/pull/3288)) |
 | **[Elastic Connectors](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aelastic/connectors)** | <img src="https://img.shields.io/github/stars/elastic/connectors?style=flat-square&label=&color=1f2937" alt="elastic/connectors stars"/> | **60** | Syncs fail loudly when the index total-fields limit is hit instead of dropping documents ([#4578](https://github.com/elastic/connectors/pull/4578)); Box pagination stops after the last page ([#4623](https://github.com/elastic/connectors/pull/4623)) |
-| **[Microsoft PyRIT](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Amicrosoft/PyRIT)** | <img src="https://img.shields.io/github/stars/microsoft/PyRIT?style=flat-square&label=&color=1f2937" alt="microsoft/PyRIT stars"/> | **59** | Non-BMP characters written as surrogate pairs in `UnicodeReplacementConverter` ([#3132](https://github.com/microsoft/PyRIT/pull/3132)); converter identifiers now include every setting that changes output ([#3288](https://github.com/microsoft/PyRIT/pull/3288)) |
 | **[Microsoft Agent Governance Toolkit](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Amicrosoft/agent-governance-toolkit)** | <img src="https://img.shields.io/github/stars/microsoft/agent-governance-toolkit?style=flat-square&label=&color=1f2937" alt="microsoft/agent-governance-toolkit stars"/> | **57** | SLO burn rate computed against the allowed error ratio ([#4287](https://github.com/microsoft/agent-governance-toolkit/pull/4287)); circuit breaker frees its HALF_OPEN probe slot when the probe is cancelled ([#4278](https://github.com/microsoft/agent-governance-toolkit/pull/4278)) |
 | **[Docling · Feast · k8sgpt](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Adocling-project/docling%20repo%3Afeast-dev/feast%20repo%3Ak8sgpt-ai/k8sgpt)** | <img src="https://img.shields.io/github/stars/docling-project/docling?style=flat-square&label=&color=1f2937" alt="docling-project/docling stars"/> | **31** | Patent tables keep sub- and superscripts in rich cells ([docling#5236](https://github.com/docling-project/docling/pull/5236)); ClickHouse point-in-time join fix ([feast#7152](https://github.com/feast-dev/feast/pull/7152)); HPA analyzer only requires requests on utilization-scaled targets ([k8sgpt#1971](https://github.com/k8sgpt-ai/k8sgpt/pull/1971)) |
 | **[Apache DevLake](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aapache/devlake)** | <img src="https://img.shields.io/github/stars/apache/devlake?style=flat-square&label=&color=1f2937" alt="apache/devlake stars"/> | **30** | Tempo and Taiga collectors page through every result instead of silently stopping early ([#9321](https://github.com/apache/devlake/pull/9321), [#9341](https://github.com/apache/devlake/pull/9341)) |
@@ -159,19 +159,19 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 <!-- LATEST:START -->
 | Repository | Pull request | Status |
 |:--|:--|:--:|
+| [feast-dev/feast](https://github.com/feast-dev/feast) | [fix: Read back permissions that use the default AllowAll policy](https://github.com/feast-dev/feast/pull/7334) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
+| [elastic/connectors](https://github.com/elastic/connectors) | [fix(salesforce): page FIELDS() sync rules by the query's own LIMIT](https://github.com/elastic/connectors/pull/5135) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
+| [apache/superset](https://github.com/apache/superset) | [fix(drill): keep the time of day when converting epoch columns](https://github.com/apache/superset/pull/47225) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
+| [apache/devlake](https://github.com/apache/devlake) | [fix(bitbucket_server): keep the author name of PR commits from unlinked authors](https://github.com/apache/devlake/pull/9497) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
+| [apache/devlake](https://github.com/apache/devlake) | [fix(azuredevops): don't panic converting a build canceled while queued](https://github.com/apache/devlake/pull/9496) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
+| [microsoft/PyRIT](https://github.com/microsoft/PyRIT) | [FIX: Don't report local Rust modules as crates in PackageHallucinationScorer](https://github.com/microsoft/PyRIT/pull/5090) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
 | [microsoft/PyRIT](https://github.com/microsoft/PyRIT) | [TEST: Pause garbage collection while the markdown injection scans are timed](https://github.com/microsoft/PyRIT/pull/5051) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
 | [feast-dev/feast](https://github.com/feast-dev/feast) | [fix: Keep description, tags and owner on Athena and Oracle sources](https://github.com/feast-dev/feast/pull/7329) | <img src="https://img.shields.io/badge/merged-A0703C?style=flat-square&logo=git&logoColor=white" alt="merged"/> |
-| [apache/superset](https://github.com/apache/superset) | [fix(ydb): convert epoch columns with DateTime::FromSeconds](https://github.com/apache/superset/pull/47152) | <img src="https://img.shields.io/badge/merged-A0703C?style=flat-square&logo=git&logoColor=white" alt="merged"/> |
-| [apache/devlake](https://github.com/apache/devlake) | [fix(azuredevops): remove stale pipelines and tasks on re-conversion](https://github.com/apache/devlake/pull/9489) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
-| [k8sgpt-ai/k8sgpt](https://github.com/k8sgpt-ai/k8sgpt) | [fix: don't report HTTPRoutes that a selected Gateway listener accepts](https://github.com/k8sgpt-ai/k8sgpt/pull/2000) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
-| [apache/devlake](https://github.com/apache/devlake) | [fix(azuredevops): join PR commits, labels and timeline records per connection](https://github.com/apache/devlake/pull/9488) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
-| [apache/superset](https://github.com/apache/superset) | [fix(firebird): use a full timestamp as the base for epoch columns](https://github.com/apache/superset/pull/47150) | <img src="https://img.shields.io/badge/merged-A0703C?style=flat-square&logo=git&logoColor=white" alt="merged"/> |
-| [elastic/connectors](https://github.com/elastic/connectors) | [fix(salesforce): fetch every page of a subquery result](https://github.com/elastic/connectors/pull/5127) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
 <!-- LATEST:END -->
 
 <!-- ALL:START -->
 <details>
-<summary><b>📜 All 424 merged pull requests, grouped by project (click to expand)</b></summary>
+<summary><b>📜 All 425 merged pull requests, grouped by project (click to expand)</b></summary>
 <br/>
 
 **[GoogleCloudPlatform/k8s-aibom](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3AGoogleCloudPlatform/k8s-aibom)** · 86
@@ -326,8 +326,9 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 - [#4524](https://github.com/elastic/connectors/pull/4524) chore: remove unused native connector secrets code
 - [#4523](https://github.com/elastic/connectors/pull/4523) fix(es): key existing documents on _id instead of _source.id
 
-**[microsoft/PyRIT](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Amicrosoft/PyRIT)** · 59
+**[microsoft/PyRIT](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Amicrosoft/PyRIT)** · 60
 
+- [#4820](https://github.com/microsoft/PyRIT/pull/4820) FIX: Match a target shorter than n in ApproximateTextMatching
 - [#4803](https://github.com/microsoft/PyRIT/pull/4803) FIX: Handle Rust crate aliases in PackageHallucinationScorer
 - [#4657](https://github.com/microsoft/PyRIT/pull/4657) FIX: Keep grapheme clusters whole in MathObfuscationConverter
 - [#4752](https://github.com/microsoft/PyRIT/pull/4752) FIX: Detect indented Perl and Raku module statements in PackageHallucinationScorer
@@ -667,7 +668,7 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 </details>
 <!-- ALL:END -->
 
-<p align="center"><sub>🤖 This section is refreshed automatically by a GitHub Action · last run <!-- UPDATED -->09 Dec 2026<!-- /UPDATED --></sub></p>
+<p align="center"><sub>🤖 This section is refreshed automatically by a GitHub Action · last run <!-- UPDATED -->10 Dec 2026<!-- /UPDATED --></sub></p>
 
 ---
 
