@@ -109,16 +109,16 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 
 <!-- STATS:START -->
 <p align="center">
-  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged"><img src="https://img.shields.io/badge/merged%20upstream-429%20PRs-C4904A?style=for-the-badge&logo=git&logoColor=white" alt="429 merged pull requests"/></a>
+  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged"><img src="https://img.shields.io/badge/merged%20upstream-432%20PRs-C4904A?style=for-the-badge&logo=git&logoColor=white" alt="432 merged pull requests"/></a>
   <img src="https://img.shields.io/badge/projects-22-2F6B58?style=for-the-badge&logo=github&logoColor=white" alt="22 projects"/>
-  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43+is%3Aopen"><img src="https://img.shields.io/badge/in%20review-52%20PRs-5E8C5A?style=for-the-badge&logo=githubactions&logoColor=white" alt="52 pull requests in review"/></a>
+  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43+is%3Aopen"><img src="https://img.shields.io/badge/in%20review-54%20PRs-5E8C5A?style=for-the-badge&logo=githubactions&logoColor=white" alt="54 pull requests in review"/></a>
   <img src="https://img.shields.io/badge/since-Oct%202026-334155?style=for-the-badge" alt="since Oct 2026"/>
 </p>
 <p align="center">
   <img src="https://img.shields.io/badge/Microsoft-135-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Microsoft: 135 merged"/>
   <img src="https://img.shields.io/badge/Google%20Cloud-86-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud: 86 merged"/>
   <img src="https://img.shields.io/badge/Apache-69-D22128?style=flat-square&logo=apache&logoColor=white" alt="Apache: 69 merged"/>
-  <img src="https://img.shields.io/badge/Elastic-60-005571?style=flat-square&logo=elastic&logoColor=white" alt="Elastic: 60 merged"/>
+  <img src="https://img.shields.io/badge/Elastic-63-005571?style=flat-square&logo=elastic&logoColor=white" alt="Elastic: 63 merged"/>
   <img src="https://img.shields.io/badge/A2A%20%C2%B7%20Linux%20Foundation-20-4B6A9B?style=flat-square&logo=linuxfoundation&logoColor=white" alt="A2A · Linux Foundation: 20 merged"/>
   <img src="https://img.shields.io/badge/NVIDIA-17-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="NVIDIA: 17 merged"/>
   <img src="https://img.shields.io/badge/k8sgpt-16-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="k8sgpt: 16 merged"/>
@@ -135,8 +135,8 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 | Project | ⭐ Stars | Merged | One fix from there |
 |:--|:--:|:--:|:--|
 | **[Google Cloud k8s-aibom](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3AGoogleCloudPlatform/k8s-aibom)** | <img src="https://img.shields.io/github/stars/GoogleCloudPlatform/k8s-aibom?style=flat-square&label=&color=1f2937" alt="GoogleCloudPlatform/k8s-aibom stars"/> | **86** | AI-BOM scraper detects TF Serving, TorchServe, KServe, Xinference and Aphrodite ([#190](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/190), [#198](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/198)); controller emits `NamespaceObserved` events ([#187](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/187)) |
+| **[Elastic Connectors](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aelastic/connectors)** | <img src="https://img.shields.io/github/stars/elastic/connectors?style=flat-square&label=&color=1f2937" alt="elastic/connectors stars"/> | **63** | Syncs fail loudly when the index total-fields limit is hit instead of dropping documents ([#4578](https://github.com/elastic/connectors/pull/4578)); Box pagination stops after the last page ([#4623](https://github.com/elastic/connectors/pull/4623)) |
 | **[Microsoft PyRIT](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Amicrosoft/PyRIT)** | <img src="https://img.shields.io/github/stars/microsoft/PyRIT?style=flat-square&label=&color=1f2937" alt="microsoft/PyRIT stars"/> | **61** | Non-BMP characters written as surrogate pairs in `UnicodeReplacementConverter` ([#3132](https://github.com/microsoft/PyRIT/pull/3132)); converter identifiers now include every setting that changes output ([#3288](https://github.com/microsoft/PyRIT/pull/3288)) |
-| **[Elastic Connectors](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aelastic/connectors)** | <img src="https://img.shields.io/github/stars/elastic/connectors?style=flat-square&label=&color=1f2937" alt="elastic/connectors stars"/> | **60** | Syncs fail loudly when the index total-fields limit is hit instead of dropping documents ([#4578](https://github.com/elastic/connectors/pull/4578)); Box pagination stops after the last page ([#4623](https://github.com/elastic/connectors/pull/4623)) |
 | **[Microsoft Agent Governance Toolkit](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Amicrosoft/agent-governance-toolkit)** | <img src="https://img.shields.io/github/stars/microsoft/agent-governance-toolkit?style=flat-square&label=&color=1f2937" alt="microsoft/agent-governance-toolkit stars"/> | **58** | SLO burn rate computed against the allowed error ratio ([#4287](https://github.com/microsoft/agent-governance-toolkit/pull/4287)); circuit breaker frees its HALF_OPEN probe slot when the probe is cancelled ([#4278](https://github.com/microsoft/agent-governance-toolkit/pull/4278)) |
 | **[Docling · Feast · k8sgpt](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Adocling-project/docling%20repo%3Afeast-dev/feast%20repo%3Ak8sgpt-ai/k8sgpt)** | <img src="https://img.shields.io/github/stars/docling-project/docling?style=flat-square&label=&color=1f2937" alt="docling-project/docling stars"/> | **32** | Patent tables keep sub- and superscripts in rich cells ([docling#5236](https://github.com/docling-project/docling/pull/5236)); ClickHouse point-in-time join fix ([feast#7152](https://github.com/feast-dev/feast/pull/7152)); HPA analyzer only requires requests on utilization-scaled targets ([k8sgpt#1971](https://github.com/k8sgpt-ai/k8sgpt/pull/1971)) |
 | **[Apache DevLake](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aapache/devlake)** | <img src="https://img.shields.io/github/stars/apache/devlake?style=flat-square&label=&color=1f2937" alt="apache/devlake stars"/> | **31** | Tempo and Taiga collectors page through every result instead of silently stopping early ([#9321](https://github.com/apache/devlake/pull/9321), [#9341](https://github.com/apache/devlake/pull/9341)) |
@@ -159,19 +159,19 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 <!-- LATEST:START -->
 | Repository | Pull request | Status |
 |:--|:--|:--:|
+| [apache/arrow-go](https://github.com/apache/arrow-go) | [fix(arrow/compute): read bool values at the slice offset in casts](https://github.com/apache/arrow-go/pull/1776) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
+| [GoogleCloudPlatform/k8s-aibom](https://github.com/GoogleCloudPlatform/k8s-aibom) | [controller: deliver a truncated document once the configuration can](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/460) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
+| [microsoft/PyRIT](https://github.com/microsoft/PyRIT) | [FIX: Send every text piece of a history message in HuggingFaceChatTarget](https://github.com/microsoft/PyRIT/pull/5132) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
+| [microsoft/PyRIT](https://github.com/microsoft/PyRIT) | [FIX: Select keywords with attached punctuation in WordKeywordSelectionStrategy](https://github.com/microsoft/PyRIT/pull/5130) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
+| [elastic/connectors](https://github.com/elastic/connectors) | [fix(azure_blob_storage): fail the sync when listing containers or blobs fails](https://github.com/elastic/connectors/pull/5140) | <img src="https://img.shields.io/badge/merged-A0703C?style=flat-square&logo=git&logoColor=white" alt="merged"/> |
 | [apache/superset](https://github.com/apache/superset) | [fix(ibmi): drop the time of day in Week, Month, Quarter and Year grains](https://github.com/apache/superset/pull/47311) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
-| [elastic/connectors](https://github.com/elastic/connectors) | [fix(google_cloud_storage): fail the sync when listing a bucket's blobs fails](https://github.com/elastic/connectors/pull/5139) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
+| [elastic/connectors](https://github.com/elastic/connectors) | [fix(google_cloud_storage): fail the sync when listing a bucket's blobs fails](https://github.com/elastic/connectors/pull/5139) | <img src="https://img.shields.io/badge/merged-A0703C?style=flat-square&logo=git&logoColor=white" alt="merged"/> |
 | [apache/devlake](https://github.com/apache/devlake) | [fix(github): join child tool tables to issues and pull requests per connection](https://github.com/apache/devlake/pull/9503) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
-| [apache/superset](https://github.com/apache/superset) | [fix(teradata): start the Week time grain on Monday](https://github.com/apache/superset/pull/47279) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
-| [apache/devlake](https://github.com/apache/devlake) | [fix(jenkins): join stages to builds per connection](https://github.com/apache/devlake/pull/9500) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
-| [elastic/connectors](https://github.com/elastic/connectors) | [fix(dropbox): read every page of file and folder members for DLS](https://github.com/elastic/connectors/pull/5137) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
-| [feast-dev/feast](https://github.com/feast-dev/feast) | [fix: Read back permissions that use the default AllowAll policy](https://github.com/feast-dev/feast/pull/7334) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
-| [elastic/connectors](https://github.com/elastic/connectors) | [fix(salesforce): page FIELDS() sync rules by the query's own LIMIT](https://github.com/elastic/connectors/pull/5135) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
 <!-- LATEST:END -->
 
 <!-- ALL:START -->
 <details>
-<summary><b>📜 All 429 merged pull requests, grouped by project (click to expand)</b></summary>
+<summary><b>📜 All 432 merged pull requests, grouped by project (click to expand)</b></summary>
 <br/>
 
 **[GoogleCloudPlatform/k8s-aibom](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3AGoogleCloudPlatform/k8s-aibom)** · 86
@@ -263,6 +263,72 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 - [#185](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/185) scraper: detect alpindale/aphrodite-openai Aphrodite Engine server
 - [#184](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/184) scraper: detect xprobe/xinference Xinference server
 
+**[elastic/connectors](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aelastic/connectors)** · 63
+
+- [#5137](https://github.com/elastic/connectors/pull/5137) fix(dropbox): read every page of file and folder members for DLS
+- [#5140](https://github.com/elastic/connectors/pull/5140) fix(azure_blob_storage): fail the sync when listing containers or blobs fails
+- [#5139](https://github.com/elastic/connectors/pull/5139) fix(google_cloud_storage): fail the sync when listing a bucket's blobs fails
+- [#5124](https://github.com/elastic/connectors/pull/5124) fix(network_drive): retry a closed connection for one folder, not the whole share
+- [#5093](https://github.com/elastic/connectors/pull/5093) fix(outlook): retry a failed users page without starting over
+- [#5101](https://github.com/elastic/connectors/pull/5101) fix(onedrive): page a user's groups when $expand returns 20 of them
+- [#5111](https://github.com/elastic/connectors/pull/5111) fix(github): walk sub-trees when the recursive file tree is truncated
+- [#5092](https://github.com/elastic/connectors/pull/5092) fix(sandfly): follow more_results when listing hosts and SSH keys
+- [#5081](https://github.com/elastic/connectors/pull/5081) fix(exchange_server): page through Active Directory users
+- [#5056](https://github.com/elastic/connectors/pull/5056) fix(notion): wait for the Retry-After seconds on rate-limited file downloads
+- [#5055](https://github.com/elastic/connectors/pull/5055) fix(servicenow): order paged records by sys_id after sys_created_on
+- [#5054](https://github.com/elastic/connectors/pull/5054) fix(sharepoint_online): escape list titles in every GetByTitle URL
+- [#4902](https://github.com/elastic/connectors/pull/4902) fix(google_drive): sync a file shared between users only once
+- [#4922](https://github.com/elastic/connectors/pull/4922) fix(google_drive): apply the size limit to exported Google Workspace files
+- [#4921](https://github.com/elastic/connectors/pull/4921) fix(onedrive): retry throttled batch requests after their Retry-After
+- [#4882](https://github.com/elastic/connectors/pull/4882) fix(filtering): reject basic rules with an invalid regex
+- [#4880](https://github.com/elastic/connectors/pull/4880) fix(salesforce): add Id and LastModifiedDate to SOQL rules unless they are selected
+- [#4923](https://github.com/elastic/connectors/pull/4923) fix(sharepoint_online): keep a permissions batch when one drive item is gone
+- [#4918](https://github.com/elastic/connectors/pull/4918) fix(microsoft_teams): scope message ids to their channel or chat
+- [#4919](https://github.com/elastic/connectors/pull/4919) fix(gitlab): key group work items by their full group path
+- [#4920](https://github.com/elastic/connectors/pull/4920) fix(sharepoint_server): double apostrophes in list attachment URLs
+- [#4870](https://github.com/elastic/connectors/pull/4870) fix(box): page folder items and users by marker instead of offset
+- [#4901](https://github.com/elastic/connectors/pull/4901) fix(redis): URL-encode the username and password in the connection URL
+- [#4869](https://github.com/elastic/connectors/pull/4869) fix(salesforce): match FIELDS(), LIMIT and OFFSET in SOQL rules as keywords
+- [#4831](https://github.com/elastic/connectors/pull/4831) fix(mysql): page custom queries in a stable order when ORDER BY is only in a subquery or window
+- [#4883](https://github.com/elastic/connectors/pull/4883) fix(zoom): key recording documents by meeting instance uuid
+- [#4881](https://github.com/elastic/connectors/pull/4881) fix(onedrive): keep paging when a Graph page is empty
+- [#4845](https://github.com/elastic/connectors/pull/4845) fix(oracle): find the primary key of a table configured in lowercase
+- [#4855](https://github.com/elastic/connectors/pull/4855) fix(slack): URL-encode pagination cursors
+- [#4727](https://github.com/elastic/connectors/pull/4727) fix(graphql): validate queries that use fragments or aliases
+- [#4832](https://github.com/elastic/connectors/pull/4832) fix(mssql): read the table's last update time from the current database only
+- [#4805](https://github.com/elastic/connectors/pull/4805) fix(mysql): accept advanced sync rule queries that end with a semicolon
+- [#4784](https://github.com/elastic/connectors/pull/4784) fix(confluence): URL-encode the CQL of advanced sync rules
+- [#4775](https://github.com/elastic/connectors/pull/4775) fix(confluence): keep the context path when listing Server/Data Center users
+- [#4785](https://github.com/elastic/connectors/pull/4785) fix(network_drive): match sync rule patterns without wildcards
+- [#4774](https://github.com/elastic/connectors/pull/4774) fix(jira): URL-encode the JQL of issue searches
+- [#4715](https://github.com/elastic/connectors/pull/4715) fix(filtering): match boolean and date fields in basic sync rules
+- [#4714](https://github.com/elastic/connectors/pull/4714) fix(sharepoint_server): stop paginating when a page request fails
+- [#4668](https://github.com/elastic/connectors/pull/4668) fix(graphql): send query variables on GET requests
+- [#4716](https://github.com/elastic/connectors/pull/4716) fix(mssql): skip custom queries that do not select the id columns
+- [#4713](https://github.com/elastic/connectors/pull/4713) fix(mongodb): serialize binary data and BSON timestamps
+- [#4669](https://github.com/elastic/connectors/pull/4669) fix(gitlab): read every page of the repository tree when looking for READMEs
+- [#4666](https://github.com/elastic/connectors/pull/4666) fix(salesforce): index content documents that are too large to download
+- [#4667](https://github.com/elastic/connectors/pull/4667) fix(dropbox): build the Dropbox-API-Arg header with json.dumps
+- [#4670](https://github.com/elastic/connectors/pull/4670) fix(google_drive): request lastModifyingUser when listing files
+- [#4729](https://github.com/elastic/connectors/pull/4729) fix(s3): map legacy "EU" bucket location to eu-west-1
+- [#4701](https://github.com/elastic/connectors/pull/4701) fix(dropbox): validate max_results in advanced rules as an integer
+- [#4700](https://github.com/elastic/connectors/pull/4700) fix(servicenow): read every page of a record's attachments
+- [#4676](https://github.com/elastic/connectors/pull/4676) fix(oracle): keep primary-key values of 0 in the document _id
+- [#4677](https://github.com/elastic/connectors/pull/4677) fix(jira): stop offset pagination after the last page
+- [#4678](https://github.com/elastic/connectors/pull/4678) fix(zoom): download chat files as bytes instead of decoding them as text
+- [#4679](https://github.com/elastic/connectors/pull/4679) fix(postgresql): ignore tables without commit timestamps when timestamping custom query rows
+- [#4650](https://github.com/elastic/connectors/pull/4650) fix(azure_blob_storage): reject an account key that is not valid base64
+- [#4651](https://github.com/elastic/connectors/pull/4651) fix(azure_blob_storage): index blob metadata and lease data as JSON
+- [#4624](https://github.com/elastic/connectors/pull/4624) fix(notion): match configured titles against the whole Notion title
+- [#4623](https://github.com/elastic/connectors/pull/4623) fix(box): stop paginating after the last page
+- [#4609](https://github.com/elastic/connectors/pull/4609) fix(github): URL-encode file paths in the last-commit lookup
+- [#4596](https://github.com/elastic/connectors/pull/4596) fix: accept lowercase values for service.log_level
+- [#4597](https://github.com/elastic/connectors/pull/4597) fix(cli): apply the --filebeat format before the first log line
+- [#4577](https://github.com/elastic/connectors/pull/4577) fix(spo): don't index @microsoft.graph.downloadUrl on drive items
+- [#4578](https://github.com/elastic/connectors/pull/4578) fix(es): fail sync when the index total fields limit is exceeded
+- [#4524](https://github.com/elastic/connectors/pull/4524) chore: remove unused native connector secrets code
+- [#4523](https://github.com/elastic/connectors/pull/4523) fix(es): key existing documents on _id instead of _source.id
+
 **[microsoft/PyRIT](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Amicrosoft/PyRIT)** · 61
 
 - [#4991](https://github.com/microsoft/PyRIT/pull/4991) FIX: Keep characters without an emoji unchanged in EmojiConverter
@@ -326,69 +392,6 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 - [#3132](https://github.com/microsoft/PyRIT/pull/3132) FIX Write non-BMP characters as surrogate pairs in UnicodeReplacementConverter
 - [#3133](https://github.com/microsoft/PyRIT/pull/3133) FIX Keep punctuation attached to swapped words in ColloquialWordswapConverter
 - [#2988](https://github.com/microsoft/PyRIT/pull/2988) MAINT Simplify OpenAI Realtime receive state handling
-
-**[elastic/connectors](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aelastic/connectors)** · 60
-
-- [#5124](https://github.com/elastic/connectors/pull/5124) fix(network_drive): retry a closed connection for one folder, not the whole share
-- [#5093](https://github.com/elastic/connectors/pull/5093) fix(outlook): retry a failed users page without starting over
-- [#5101](https://github.com/elastic/connectors/pull/5101) fix(onedrive): page a user's groups when $expand returns 20 of them
-- [#5111](https://github.com/elastic/connectors/pull/5111) fix(github): walk sub-trees when the recursive file tree is truncated
-- [#5092](https://github.com/elastic/connectors/pull/5092) fix(sandfly): follow more_results when listing hosts and SSH keys
-- [#5081](https://github.com/elastic/connectors/pull/5081) fix(exchange_server): page through Active Directory users
-- [#5056](https://github.com/elastic/connectors/pull/5056) fix(notion): wait for the Retry-After seconds on rate-limited file downloads
-- [#5055](https://github.com/elastic/connectors/pull/5055) fix(servicenow): order paged records by sys_id after sys_created_on
-- [#5054](https://github.com/elastic/connectors/pull/5054) fix(sharepoint_online): escape list titles in every GetByTitle URL
-- [#4902](https://github.com/elastic/connectors/pull/4902) fix(google_drive): sync a file shared between users only once
-- [#4922](https://github.com/elastic/connectors/pull/4922) fix(google_drive): apply the size limit to exported Google Workspace files
-- [#4921](https://github.com/elastic/connectors/pull/4921) fix(onedrive): retry throttled batch requests after their Retry-After
-- [#4882](https://github.com/elastic/connectors/pull/4882) fix(filtering): reject basic rules with an invalid regex
-- [#4880](https://github.com/elastic/connectors/pull/4880) fix(salesforce): add Id and LastModifiedDate to SOQL rules unless they are selected
-- [#4923](https://github.com/elastic/connectors/pull/4923) fix(sharepoint_online): keep a permissions batch when one drive item is gone
-- [#4918](https://github.com/elastic/connectors/pull/4918) fix(microsoft_teams): scope message ids to their channel or chat
-- [#4919](https://github.com/elastic/connectors/pull/4919) fix(gitlab): key group work items by their full group path
-- [#4920](https://github.com/elastic/connectors/pull/4920) fix(sharepoint_server): double apostrophes in list attachment URLs
-- [#4870](https://github.com/elastic/connectors/pull/4870) fix(box): page folder items and users by marker instead of offset
-- [#4901](https://github.com/elastic/connectors/pull/4901) fix(redis): URL-encode the username and password in the connection URL
-- [#4869](https://github.com/elastic/connectors/pull/4869) fix(salesforce): match FIELDS(), LIMIT and OFFSET in SOQL rules as keywords
-- [#4831](https://github.com/elastic/connectors/pull/4831) fix(mysql): page custom queries in a stable order when ORDER BY is only in a subquery or window
-- [#4883](https://github.com/elastic/connectors/pull/4883) fix(zoom): key recording documents by meeting instance uuid
-- [#4881](https://github.com/elastic/connectors/pull/4881) fix(onedrive): keep paging when a Graph page is empty
-- [#4845](https://github.com/elastic/connectors/pull/4845) fix(oracle): find the primary key of a table configured in lowercase
-- [#4855](https://github.com/elastic/connectors/pull/4855) fix(slack): URL-encode pagination cursors
-- [#4727](https://github.com/elastic/connectors/pull/4727) fix(graphql): validate queries that use fragments or aliases
-- [#4832](https://github.com/elastic/connectors/pull/4832) fix(mssql): read the table's last update time from the current database only
-- [#4805](https://github.com/elastic/connectors/pull/4805) fix(mysql): accept advanced sync rule queries that end with a semicolon
-- [#4784](https://github.com/elastic/connectors/pull/4784) fix(confluence): URL-encode the CQL of advanced sync rules
-- [#4775](https://github.com/elastic/connectors/pull/4775) fix(confluence): keep the context path when listing Server/Data Center users
-- [#4785](https://github.com/elastic/connectors/pull/4785) fix(network_drive): match sync rule patterns without wildcards
-- [#4774](https://github.com/elastic/connectors/pull/4774) fix(jira): URL-encode the JQL of issue searches
-- [#4715](https://github.com/elastic/connectors/pull/4715) fix(filtering): match boolean and date fields in basic sync rules
-- [#4714](https://github.com/elastic/connectors/pull/4714) fix(sharepoint_server): stop paginating when a page request fails
-- [#4668](https://github.com/elastic/connectors/pull/4668) fix(graphql): send query variables on GET requests
-- [#4716](https://github.com/elastic/connectors/pull/4716) fix(mssql): skip custom queries that do not select the id columns
-- [#4713](https://github.com/elastic/connectors/pull/4713) fix(mongodb): serialize binary data and BSON timestamps
-- [#4669](https://github.com/elastic/connectors/pull/4669) fix(gitlab): read every page of the repository tree when looking for READMEs
-- [#4666](https://github.com/elastic/connectors/pull/4666) fix(salesforce): index content documents that are too large to download
-- [#4667](https://github.com/elastic/connectors/pull/4667) fix(dropbox): build the Dropbox-API-Arg header with json.dumps
-- [#4670](https://github.com/elastic/connectors/pull/4670) fix(google_drive): request lastModifyingUser when listing files
-- [#4729](https://github.com/elastic/connectors/pull/4729) fix(s3): map legacy "EU" bucket location to eu-west-1
-- [#4701](https://github.com/elastic/connectors/pull/4701) fix(dropbox): validate max_results in advanced rules as an integer
-- [#4700](https://github.com/elastic/connectors/pull/4700) fix(servicenow): read every page of a record's attachments
-- [#4676](https://github.com/elastic/connectors/pull/4676) fix(oracle): keep primary-key values of 0 in the document _id
-- [#4677](https://github.com/elastic/connectors/pull/4677) fix(jira): stop offset pagination after the last page
-- [#4678](https://github.com/elastic/connectors/pull/4678) fix(zoom): download chat files as bytes instead of decoding them as text
-- [#4679](https://github.com/elastic/connectors/pull/4679) fix(postgresql): ignore tables without commit timestamps when timestamping custom query rows
-- [#4650](https://github.com/elastic/connectors/pull/4650) fix(azure_blob_storage): reject an account key that is not valid base64
-- [#4651](https://github.com/elastic/connectors/pull/4651) fix(azure_blob_storage): index blob metadata and lease data as JSON
-- [#4624](https://github.com/elastic/connectors/pull/4624) fix(notion): match configured titles against the whole Notion title
-- [#4623](https://github.com/elastic/connectors/pull/4623) fix(box): stop paginating after the last page
-- [#4609](https://github.com/elastic/connectors/pull/4609) fix(github): URL-encode file paths in the last-commit lookup
-- [#4596](https://github.com/elastic/connectors/pull/4596) fix: accept lowercase values for service.log_level
-- [#4597](https://github.com/elastic/connectors/pull/4597) fix(cli): apply the --filebeat format before the first log line
-- [#4577](https://github.com/elastic/connectors/pull/4577) fix(spo): don't index @microsoft.graph.downloadUrl on drive items
-- [#4578](https://github.com/elastic/connectors/pull/4578) fix(es): fail sync when the index total fields limit is exceeded
-- [#4524](https://github.com/elastic/connectors/pull/4524) chore: remove unused native connector secrets code
-- [#4523](https://github.com/elastic/connectors/pull/4523) fix(es): key existing documents on _id instead of _source.id
 
 **[microsoft/agent-governance-toolkit](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Amicrosoft/agent-governance-toolkit)** · 58
 
@@ -672,7 +675,7 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 </details>
 <!-- ALL:END -->
 
-<p align="center"><sub>🤖 This section is refreshed automatically by a GitHub Action · last run <!-- UPDATED -->10 Dec 2026<!-- /UPDATED --></sub></p>
+<p align="center"><sub>🤖 This section is refreshed automatically by a GitHub Action · last run <!-- UPDATED -->11 Dec 2026<!-- /UPDATED --></sub></p>
 
 ---
 
