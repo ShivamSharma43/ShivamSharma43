@@ -109,7 +109,7 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 
 <!-- STATS:START -->
 <p align="center">
-  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged"><img src="https://img.shields.io/badge/merged%20upstream-439%20PRs-C4904A?style=for-the-badge&logo=git&logoColor=white" alt="439 merged pull requests"/></a>
+  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged"><img src="https://img.shields.io/badge/merged%20upstream-442%20PRs-C4904A?style=for-the-badge&logo=git&logoColor=white" alt="442 merged pull requests"/></a>
   <img src="https://img.shields.io/badge/projects-22-2F6B58?style=for-the-badge&logo=github&logoColor=white" alt="22 projects"/>
   <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43+is%3Aopen"><img src="https://img.shields.io/badge/in%20review-47%20PRs-5E8C5A?style=for-the-badge&logo=githubactions&logoColor=white" alt="47 pull requests in review"/></a>
   <img src="https://img.shields.io/badge/since-Oct%202026-334155?style=for-the-badge" alt="since Oct 2026"/>
@@ -117,7 +117,7 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 <p align="center">
   <img src="https://img.shields.io/badge/Microsoft-136-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Microsoft: 136 merged"/>
   <img src="https://img.shields.io/badge/Google%20Cloud-86-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud: 86 merged"/>
-  <img src="https://img.shields.io/badge/Apache-74-D22128?style=flat-square&logo=apache&logoColor=white" alt="Apache: 74 merged"/>
+  <img src="https://img.shields.io/badge/Apache-77-D22128?style=flat-square&logo=apache&logoColor=white" alt="Apache: 77 merged"/>
   <img src="https://img.shields.io/badge/Elastic-64-005571?style=flat-square&logo=elastic&logoColor=white" alt="Elastic: 64 merged"/>
   <img src="https://img.shields.io/badge/A2A%20%C2%B7%20Linux%20Foundation-20-4B6A9B?style=flat-square&logo=linuxfoundation&logoColor=white" alt="A2A · Linux Foundation: 20 merged"/>
   <img src="https://img.shields.io/badge/NVIDIA-17-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="NVIDIA: 17 merged"/>
@@ -138,7 +138,7 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 | **[Elastic Connectors](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aelastic/connectors)** | <img src="https://img.shields.io/github/stars/elastic/connectors?style=flat-square&label=&color=1f2937" alt="elastic/connectors stars"/> | **64** | Syncs fail loudly when the index total-fields limit is hit instead of dropping documents ([#4578](https://github.com/elastic/connectors/pull/4578)); Box pagination stops after the last page ([#4623](https://github.com/elastic/connectors/pull/4623)) |
 | **[Microsoft PyRIT](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Amicrosoft/PyRIT)** | <img src="https://img.shields.io/github/stars/microsoft/PyRIT?style=flat-square&label=&color=1f2937" alt="microsoft/PyRIT stars"/> | **62** | Non-BMP characters written as surrogate pairs in `UnicodeReplacementConverter` ([#3132](https://github.com/microsoft/PyRIT/pull/3132)); converter identifiers now include every setting that changes output ([#3288](https://github.com/microsoft/PyRIT/pull/3288)) |
 | **[Microsoft Agent Governance Toolkit](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Amicrosoft/agent-governance-toolkit)** | <img src="https://img.shields.io/github/stars/microsoft/agent-governance-toolkit?style=flat-square&label=&color=1f2937" alt="microsoft/agent-governance-toolkit stars"/> | **58** | SLO burn rate computed against the allowed error ratio ([#4287](https://github.com/microsoft/agent-governance-toolkit/pull/4287)); circuit breaker frees its HALF_OPEN probe slot when the probe is cancelled ([#4278](https://github.com/microsoft/agent-governance-toolkit/pull/4278)) |
-| **[Apache DevLake](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aapache/devlake)** | <img src="https://img.shields.io/github/stars/apache/devlake?style=flat-square&label=&color=1f2937" alt="apache/devlake stars"/> | **32** | Tempo and Taiga collectors page through every result instead of silently stopping early ([#9321](https://github.com/apache/devlake/pull/9321), [#9341](https://github.com/apache/devlake/pull/9341)) |
+| **[Apache DevLake](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aapache/devlake)** | <img src="https://img.shields.io/github/stars/apache/devlake?style=flat-square&label=&color=1f2937" alt="apache/devlake stars"/> | **35** | Tempo and Taiga collectors page through every result instead of silently stopping early ([#9321](https://github.com/apache/devlake/pull/9321), [#9341](https://github.com/apache/devlake/pull/9341)) |
 | **[Docling · Feast · k8sgpt](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Adocling-project/docling%20repo%3Afeast-dev/feast%20repo%3Ak8sgpt-ai/k8sgpt)** | <img src="https://img.shields.io/github/stars/docling-project/docling?style=flat-square&label=&color=1f2937" alt="docling-project/docling stars"/> | **32** | Patent tables keep sub- and superscripts in rich cells ([docling#5236](https://github.com/docling-project/docling/pull/5236)); ClickHouse point-in-time join fix ([feast#7152](https://github.com/feast-dev/feast/pull/7152)); HPA analyzer only requires requests on utilization-scaled targets ([k8sgpt#1971](https://github.com/k8sgpt-ai/k8sgpt/pull/1971)) |
 | **[Apache Arrow & Iceberg](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aapache/iceberg-python%20repo%3Aapache/arrow-go%20repo%3Aapache/iceberg-go)** | <img src="https://img.shields.io/github/stars/apache/iceberg-python?style=flat-square&label=&color=1f2937" alt="apache/iceberg-python stars"/> | **30** | Decimals between -1 and 1 round the right way ([arrow-go#1589](https://github.com/apache/arrow-go/pull/1589)); string-to-decimal casts that would round are rejected ([iceberg-go#2458](https://github.com/apache/iceberg-go/pull/2458)) |
 | **[A2A Protocol SDKs](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aa2aproject/a2a-python%20repo%3Aa2aproject/a2a-go)** | <img src="https://img.shields.io/github/stars/a2aproject/a2a-python?style=flat-square&label=&color=1f2937" alt="a2aproject/a2a-python stars"/> | **20** | Canceler panics are reported during concurrent cancellation ([a2a-go#535](https://github.com/a2aproject/a2a-go/pull/535)); malformed v0.3 JSON-RPC responses raise A2A errors ([a2a-python#1435](https://github.com/a2aproject/a2a-python/pull/1435)) |
@@ -159,19 +159,19 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 <!-- LATEST:START -->
 | Repository | Pull request | Status |
 |:--|:--|:--:|
+| [microsoft/PyRIT](https://github.com/microsoft/PyRIT) | [FIX: Ignore reasoning pieces in TargetObjectiveGenerator and GCG completion replies](https://github.com/microsoft/PyRIT/pull/5179) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
+| [elastic/connectors](https://github.com/elastic/connectors) | [fix(zoom): fail the sync when a listing page fails](https://github.com/elastic/connectors/pull/5163) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
+| [apache/arrow-go](https://github.com/apache/arrow-go) | [fix(arrow/array): map NaN and Inf to strings in Float16.GetOneForMarshal](https://github.com/apache/arrow-go/pull/1795) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
 | [apache/arrow-go](https://github.com/apache/arrow-go) | [fix(arrow/compute): read bool values at the slice offset in casts](https://github.com/apache/arrow-go/pull/1776) | <img src="https://img.shields.io/badge/merged-A0703C?style=flat-square&logo=git&logoColor=white" alt="merged"/> |
 | [GoogleCloudPlatform/k8s-aibom](https://github.com/GoogleCloudPlatform/k8s-aibom) | [controller: deliver a truncated document once the configuration can](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/460) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
 | [microsoft/PyRIT](https://github.com/microsoft/PyRIT) | [FIX: Send every text piece of a history message in HuggingFaceChatTarget](https://github.com/microsoft/PyRIT/pull/5132) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
 | [microsoft/PyRIT](https://github.com/microsoft/PyRIT) | [FIX: Select keywords with attached punctuation in WordKeywordSelectionStrategy](https://github.com/microsoft/PyRIT/pull/5130) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
 | [elastic/connectors](https://github.com/elastic/connectors) | [fix(azure_blob_storage): fail the sync when listing containers or blobs fails](https://github.com/elastic/connectors/pull/5140) | <img src="https://img.shields.io/badge/merged-A0703C?style=flat-square&logo=git&logoColor=white" alt="merged"/> |
-| [apache/superset](https://github.com/apache/superset) | [fix(ibmi): drop the time of day in Week, Month, Quarter and Year grains](https://github.com/apache/superset/pull/47311) | <img src="https://img.shields.io/badge/merged-A0703C?style=flat-square&logo=git&logoColor=white" alt="merged"/> |
-| [elastic/connectors](https://github.com/elastic/connectors) | [fix(google_cloud_storage): fail the sync when listing a bucket's blobs fails](https://github.com/elastic/connectors/pull/5139) | <img src="https://img.shields.io/badge/merged-A0703C?style=flat-square&logo=git&logoColor=white" alt="merged"/> |
-| [apache/devlake](https://github.com/apache/devlake) | [fix(github): join child tool tables to issues and pull requests per connection](https://github.com/apache/devlake/pull/9503) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
 <!-- LATEST:END -->
 
 <!-- ALL:START -->
 <details>
-<summary><b>📜 All 439 merged pull requests, grouped by project (click to expand)</b></summary>
+<summary><b>📜 All 442 merged pull requests, grouped by project (click to expand)</b></summary>
 <br/>
 
 **[GoogleCloudPlatform/k8s-aibom](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3AGoogleCloudPlatform/k8s-aibom)** · 86
@@ -456,8 +456,11 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 - [#4278](https://github.com/microsoft/agent-governance-toolkit/pull/4278) fix(agent-sre): free the HALF_OPEN probe slot when the probe is cancelled
 - [#4227](https://github.com/microsoft/agent-governance-toolkit/pull/4227) fix(agent-mesh): don't count unassessed compliance controls as met
 
-**[apache/devlake](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aapache/devlake)** · 32
+**[apache/devlake](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aapache/devlake)** · 35
 
+- [#9500](https://github.com/apache/devlake/pull/9500) fix(jenkins): join stages to builds per connection
+- [#9497](https://github.com/apache/devlake/pull/9497) fix(bitbucket_server): keep the author name of PR commits from unlinked authors
+- [#9496](https://github.com/apache/devlake/pull/9496) fix(azuredevops): don't panic converting a build canceled while queued
 - [#9489](https://github.com/apache/devlake/pull/9489) fix(azuredevops): remove stale pipelines and tasks on re-conversion
 - [#9488](https://github.com/apache/devlake/pull/9488) fix(azuredevops): join PR commits, labels and timeline records per connection
 - [#9485](https://github.com/apache/devlake/pull/9485) fix(circleci): use the project slug for cicd_tasks.cicd_scope_id
