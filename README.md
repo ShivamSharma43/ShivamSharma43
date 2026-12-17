@@ -109,13 +109,13 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 
 <!-- STATS:START -->
 <p align="center">
-  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged"><img src="https://img.shields.io/badge/merged%20upstream-459%20PRs-C4904A?style=for-the-badge&logo=git&logoColor=white" alt="459 merged pull requests"/></a>
+  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged"><img src="https://img.shields.io/badge/merged%20upstream-460%20PRs-C4904A?style=for-the-badge&logo=git&logoColor=white" alt="460 merged pull requests"/></a>
   <img src="https://img.shields.io/badge/projects-22-2F6B58?style=for-the-badge&logo=github&logoColor=white" alt="22 projects"/>
-  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43+is%3Aopen"><img src="https://img.shields.io/badge/in%20review-45%20PRs-5E8C5A?style=for-the-badge&logo=githubactions&logoColor=white" alt="45 pull requests in review"/></a>
+  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43+is%3Aopen"><img src="https://img.shields.io/badge/in%20review-44%20PRs-5E8C5A?style=for-the-badge&logo=githubactions&logoColor=white" alt="44 pull requests in review"/></a>
   <img src="https://img.shields.io/badge/since-Oct%202026-334155?style=for-the-badge" alt="since Oct 2026"/>
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/Microsoft-138-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Microsoft: 138 merged"/>
+  <img src="https://img.shields.io/badge/Microsoft-139-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Microsoft: 139 merged"/>
   <img src="https://img.shields.io/badge/Apache-87-D22128?style=flat-square&logo=apache&logoColor=white" alt="Apache: 87 merged"/>
   <img src="https://img.shields.io/badge/Google%20Cloud-87-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud: 87 merged"/>
   <img src="https://img.shields.io/badge/Elastic-68-005571?style=flat-square&logo=elastic&logoColor=white" alt="Elastic: 68 merged"/>
@@ -136,7 +136,7 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 |:--|:--:|:--:|:--|
 | **[Google Cloud k8s-aibom](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3AGoogleCloudPlatform/k8s-aibom)** | <img src="https://img.shields.io/github/stars/GoogleCloudPlatform/k8s-aibom?style=flat-square&label=&color=1f2937" alt="GoogleCloudPlatform/k8s-aibom stars"/> | **87** | AI-BOM scraper detects TF Serving, TorchServe, KServe, Xinference and Aphrodite ([#190](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/190), [#198](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/198)); controller emits `NamespaceObserved` events ([#187](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/187)) |
 | **[Elastic Connectors](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aelastic/connectors)** | <img src="https://img.shields.io/github/stars/elastic/connectors?style=flat-square&label=&color=1f2937" alt="elastic/connectors stars"/> | **68** | Syncs fail loudly when the index total-fields limit is hit instead of dropping documents ([#4578](https://github.com/elastic/connectors/pull/4578)); Box pagination stops after the last page ([#4623](https://github.com/elastic/connectors/pull/4623)) |
-| **[Microsoft PyRIT](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Amicrosoft/PyRIT)** | <img src="https://img.shields.io/github/stars/microsoft/PyRIT?style=flat-square&label=&color=1f2937" alt="microsoft/PyRIT stars"/> | **64** | Non-BMP characters written as surrogate pairs in `UnicodeReplacementConverter` ([#3132](https://github.com/microsoft/PyRIT/pull/3132)); converter identifiers now include every setting that changes output ([#3288](https://github.com/microsoft/PyRIT/pull/3288)) |
+| **[Microsoft PyRIT](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Amicrosoft/PyRIT)** | <img src="https://img.shields.io/github/stars/microsoft/PyRIT?style=flat-square&label=&color=1f2937" alt="microsoft/PyRIT stars"/> | **65** | Non-BMP characters written as surrogate pairs in `UnicodeReplacementConverter` ([#3132](https://github.com/microsoft/PyRIT/pull/3132)); converter identifiers now include every setting that changes output ([#3288](https://github.com/microsoft/PyRIT/pull/3288)) |
 | **[Microsoft Agent Governance Toolkit](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Amicrosoft/agent-governance-toolkit)** | <img src="https://img.shields.io/github/stars/microsoft/agent-governance-toolkit?style=flat-square&label=&color=1f2937" alt="microsoft/agent-governance-toolkit stars"/> | **58** | SLO burn rate computed against the allowed error ratio ([#4287](https://github.com/microsoft/agent-governance-toolkit/pull/4287)); circuit breaker frees its HALF_OPEN probe slot when the probe is cancelled ([#4278](https://github.com/microsoft/agent-governance-toolkit/pull/4278)) |
 | **[Apache DevLake](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aapache/devlake)** | <img src="https://img.shields.io/github/stars/apache/devlake?style=flat-square&label=&color=1f2937" alt="apache/devlake stars"/> | **38** | Tempo and Taiga collectors page through every result instead of silently stopping early ([#9321](https://github.com/apache/devlake/pull/9321), [#9341](https://github.com/apache/devlake/pull/9341)) |
 | **[Apache Arrow & Iceberg](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aapache/iceberg-python%20repo%3Aapache/arrow-go%20repo%3Aapache/iceberg-go)** | <img src="https://img.shields.io/github/stars/apache/iceberg-python?style=flat-square&label=&color=1f2937" alt="apache/iceberg-python stars"/> | **35** | Decimals between -1 and 1 round the right way ([arrow-go#1589](https://github.com/apache/arrow-go/pull/1589)); string-to-decimal casts that would round are rejected ([iceberg-go#2458](https://github.com/apache/iceberg-go/pull/2458)) |
@@ -171,7 +171,7 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 
 <!-- ALL:START -->
 <details>
-<summary><b>📜 All 459 merged pull requests, grouped by project (click to expand)</b></summary>
+<summary><b>📜 All 460 merged pull requests, grouped by project (click to expand)</b></summary>
 <br/>
 
 **[GoogleCloudPlatform/k8s-aibom](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3AGoogleCloudPlatform/k8s-aibom)** · 87
@@ -335,8 +335,9 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 - [#4524](https://github.com/elastic/connectors/pull/4524) chore: remove unused native connector secrets code
 - [#4523](https://github.com/elastic/connectors/pull/4523) fix(es): key existing documents on _id instead of _source.id
 
-**[microsoft/PyRIT](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Amicrosoft/PyRIT)** · 64
+**[microsoft/PyRIT](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Amicrosoft/PyRIT)** · 65
 
+- [#5051](https://github.com/microsoft/PyRIT/pull/5051) TEST: Pause garbage collection while the markdown injection scans are timed
 - [#5195](https://github.com/microsoft/PyRIT/pull/5195) FIX: Return JSON text for non-string values in the HTTP JSON response callback
 - [#5132](https://github.com/microsoft/PyRIT/pull/5132) FIX: Send every text piece of a history message in HuggingFaceChatTarget
 - [#5090](https://github.com/microsoft/PyRIT/pull/5090) FIX: Don't report local Rust modules as crates in PackageHallucinationScorer
@@ -702,7 +703,7 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 </details>
 <!-- ALL:END -->
 
-<p align="center"><sub>🤖 This section is refreshed automatically by a GitHub Action · last run <!-- UPDATED -->16 Dec 2026<!-- /UPDATED --></sub></p>
+<p align="center"><sub>🤖 This section is refreshed automatically by a GitHub Action · last run <!-- UPDATED -->17 Dec 2026<!-- /UPDATED --></sub></p>
 
 ---
 
