@@ -109,14 +109,14 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 
 <!-- STATS:START -->
 <p align="center">
-  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged"><img src="https://img.shields.io/badge/merged%20upstream-462%20PRs-C4904A?style=for-the-badge&logo=git&logoColor=white" alt="462 merged pull requests"/></a>
+  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged"><img src="https://img.shields.io/badge/merged%20upstream-463%20PRs-C4904A?style=for-the-badge&logo=git&logoColor=white" alt="463 merged pull requests"/></a>
   <img src="https://img.shields.io/badge/projects-22-2F6B58?style=for-the-badge&logo=github&logoColor=white" alt="22 projects"/>
-  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43+is%3Aopen"><img src="https://img.shields.io/badge/in%20review-42%20PRs-5E8C5A?style=for-the-badge&logo=githubactions&logoColor=white" alt="42 pull requests in review"/></a>
+  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43+is%3Aopen"><img src="https://img.shields.io/badge/in%20review-41%20PRs-5E8C5A?style=for-the-badge&logo=githubactions&logoColor=white" alt="41 pull requests in review"/></a>
   <img src="https://img.shields.io/badge/since-Oct%202026-334155?style=for-the-badge" alt="since Oct 2026"/>
 </p>
 <p align="center">
   <img src="https://img.shields.io/badge/Microsoft-141-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Microsoft: 141 merged"/>
-  <img src="https://img.shields.io/badge/Apache-87-D22128?style=flat-square&logo=apache&logoColor=white" alt="Apache: 87 merged"/>
+  <img src="https://img.shields.io/badge/Apache-88-D22128?style=flat-square&logo=apache&logoColor=white" alt="Apache: 88 merged"/>
   <img src="https://img.shields.io/badge/Google%20Cloud-87-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud: 87 merged"/>
   <img src="https://img.shields.io/badge/Elastic-68-005571?style=flat-square&logo=elastic&logoColor=white" alt="Elastic: 68 merged"/>
   <img src="https://img.shields.io/badge/A2A%20%C2%B7%20Linux%20Foundation-20-4B6A9B?style=flat-square&logo=linuxfoundation&logoColor=white" alt="A2A · Linux Foundation: 20 merged"/>
@@ -171,7 +171,7 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 
 <!-- ALL:START -->
 <details>
-<summary><b>📜 All 462 merged pull requests, grouped by project (click to expand)</b></summary>
+<summary><b>📜 All 463 merged pull requests, grouped by project (click to expand)</b></summary>
 <br/>
 
 **[GoogleCloudPlatform/k8s-aibom](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3AGoogleCloudPlatform/k8s-aibom)** · 87
@@ -569,6 +569,24 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 - [#2559](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2559) fix(profiler): pass common prefixes to prefix span analysis
 - [#2548](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2548) fix(ttc): build llm_based_plan_selection with the workflow builder
 
+**[apache/superset](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aapache/superset)** · 15
+
+- [#47602](https://github.com/apache/superset/pull/47602) fix(denodo): start the Week time grain on Monday
+- [#47620](https://github.com/apache/superset/pull/47620) fix(phoenix): build the Quarter time grain without TRUNC(..., 'QUARTER')
+- [#47573](https://github.com/apache/superset/pull/47573) fix(dynamodb,mongodb): keep the first day of a week in its own week
+- [#47225](https://github.com/apache/superset/pull/47225) fix(drill): keep the time of day when converting epoch columns
+- [#47311](https://github.com/apache/superset/pull/47311) fix(ibmi): drop the time of day in Week, Month, Quarter and Year grains
+- [#47279](https://github.com/apache/superset/pull/47279) fix(teradata): start the Week time grain on Monday
+- [#47152](https://github.com/apache/superset/pull/47152) fix(ydb): convert epoch columns with DateTime::FromSeconds
+- [#47150](https://github.com/apache/superset/pull/47150) fix(firebird): use a full timestamp as the base for epoch columns
+- [#47076](https://github.com/apache/superset/pull/47076) fix(dremio): keep the time of day when converting epoch columns
+- [#47075](https://github.com/apache/superset/pull/47075) fix(hana): use valid HANA SQL to convert epoch columns
+- [#47030](https://github.com/apache/superset/pull/47030) fix(denodo): pass milliseconds to GETTIMEFROMMILLIS for epoch columns
+- [#46899](https://github.com/apache/superset/pull/46899) fix(export): write URL-like strings as text in Excel exports
+- [#46898](https://github.com/apache/superset/pull/46898) fix(hive): keep Sundays in their own week for the Sunday-Saturday grains
+- [#46900](https://github.com/apache/superset/pull/46900) fix(ibmi): convert epoch columns to timestamps on IBM Db2 for i
+- [#46897](https://github.com/apache/superset/pull/46897) fix(kusto): emit valid T-SQL for the KustoSQL second time grain
+
 **[a2aproject/a2a-go](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aa2aproject/a2a-go)** · 14
 
 - [#607](https://github.com/a2aproject/a2a-go/pull/607) fix(a2av0): send v0.3 results for push config list and delete over JSON-RPC
@@ -585,23 +603,6 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 - [#543](https://github.com/a2aproject/a2a-go/pull/543) fix(taskexec): skip heartbeats for non-positive intervals
 - [#536](https://github.com/a2aproject/a2a-go/pull/536) fix(taskexec): keep the error when broadcasting an event fails
 - [#513](https://github.com/a2aproject/a2a-go/pull/513) fix(a2a): round-trip null data and nil raw parts through JSON
-
-**[apache/superset](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aapache/superset)** · 14
-
-- [#47620](https://github.com/apache/superset/pull/47620) fix(phoenix): build the Quarter time grain without TRUNC(..., 'QUARTER')
-- [#47573](https://github.com/apache/superset/pull/47573) fix(dynamodb,mongodb): keep the first day of a week in its own week
-- [#47225](https://github.com/apache/superset/pull/47225) fix(drill): keep the time of day when converting epoch columns
-- [#47311](https://github.com/apache/superset/pull/47311) fix(ibmi): drop the time of day in Week, Month, Quarter and Year grains
-- [#47279](https://github.com/apache/superset/pull/47279) fix(teradata): start the Week time grain on Monday
-- [#47152](https://github.com/apache/superset/pull/47152) fix(ydb): convert epoch columns with DateTime::FromSeconds
-- [#47150](https://github.com/apache/superset/pull/47150) fix(firebird): use a full timestamp as the base for epoch columns
-- [#47076](https://github.com/apache/superset/pull/47076) fix(dremio): keep the time of day when converting epoch columns
-- [#47075](https://github.com/apache/superset/pull/47075) fix(hana): use valid HANA SQL to convert epoch columns
-- [#47030](https://github.com/apache/superset/pull/47030) fix(denodo): pass milliseconds to GETTIMEFROMMILLIS for epoch columns
-- [#46899](https://github.com/apache/superset/pull/46899) fix(export): write URL-like strings as text in Excel exports
-- [#46898](https://github.com/apache/superset/pull/46898) fix(hive): keep Sundays in their own week for the Sunday-Saturday grains
-- [#46900](https://github.com/apache/superset/pull/46900) fix(ibmi): convert epoch columns to timestamps on IBM Db2 for i
-- [#46897](https://github.com/apache/superset/pull/46897) fix(kusto): emit valid T-SQL for the KustoSQL second time grain
 
 **[feast-dev/feast](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Afeast-dev/feast)** · 13
 
@@ -705,7 +706,7 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 </details>
 <!-- ALL:END -->
 
-<p align="center"><sub>🤖 This section is refreshed automatically by a GitHub Action · last run <!-- UPDATED -->18 Dec 2026<!-- /UPDATED --></sub></p>
+<p align="center"><sub>🤖 This section is refreshed automatically by a GitHub Action · last run <!-- UPDATED -->22 Dec 2026<!-- /UPDATED --></sub></p>
 
 ---
 
