@@ -109,9 +109,9 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 
 <!-- STATS:START -->
 <p align="center">
-  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged"><img src="https://img.shields.io/badge/merged%20upstream-463%20PRs-C4904A?style=for-the-badge&logo=git&logoColor=white" alt="463 merged pull requests"/></a>
+  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged"><img src="https://img.shields.io/badge/merged%20upstream-464%20PRs-C4904A?style=for-the-badge&logo=git&logoColor=white" alt="464 merged pull requests"/></a>
   <img src="https://img.shields.io/badge/projects-22-2F6B58?style=for-the-badge&logo=github&logoColor=white" alt="22 projects"/>
-  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43+is%3Aopen"><img src="https://img.shields.io/badge/in%20review-41%20PRs-5E8C5A?style=for-the-badge&logo=githubactions&logoColor=white" alt="41 pull requests in review"/></a>
+  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43+is%3Aopen"><img src="https://img.shields.io/badge/in%20review-40%20PRs-5E8C5A?style=for-the-badge&logo=githubactions&logoColor=white" alt="40 pull requests in review"/></a>
   <img src="https://img.shields.io/badge/since-Oct%202026-334155?style=for-the-badge" alt="since Oct 2026"/>
 </p>
 <p align="center">
@@ -119,7 +119,7 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
   <img src="https://img.shields.io/badge/Apache-88-D22128?style=flat-square&logo=apache&logoColor=white" alt="Apache: 88 merged"/>
   <img src="https://img.shields.io/badge/Google%20Cloud-87-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud: 87 merged"/>
   <img src="https://img.shields.io/badge/Elastic-68-005571?style=flat-square&logo=elastic&logoColor=white" alt="Elastic: 68 merged"/>
-  <img src="https://img.shields.io/badge/A2A%20%C2%B7%20Linux%20Foundation-20-4B6A9B?style=flat-square&logo=linuxfoundation&logoColor=white" alt="A2A · Linux Foundation: 20 merged"/>
+  <img src="https://img.shields.io/badge/A2A%20%C2%B7%20Linux%20Foundation-21-4B6A9B?style=flat-square&logo=linuxfoundation&logoColor=white" alt="A2A · Linux Foundation: 21 merged"/>
   <img src="https://img.shields.io/badge/NVIDIA-17-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="NVIDIA: 17 merged"/>
   <img src="https://img.shields.io/badge/k8sgpt-16-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="k8sgpt: 16 merged"/>
   <img src="https://img.shields.io/badge/Feast-13-E0533B?style=flat-square" alt="Feast: 13 merged"/>
@@ -141,7 +141,7 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 | **[Apache DevLake](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aapache/devlake)** | <img src="https://img.shields.io/github/stars/apache/devlake?style=flat-square&label=&color=1f2937" alt="apache/devlake stars"/> | **38** | Tempo and Taiga collectors page through every result instead of silently stopping early ([#9321](https://github.com/apache/devlake/pull/9321), [#9341](https://github.com/apache/devlake/pull/9341)) |
 | **[Apache Arrow & Iceberg](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aapache/iceberg-python%20repo%3Aapache/arrow-go%20repo%3Aapache/iceberg-go)** | <img src="https://img.shields.io/github/stars/apache/iceberg-python?style=flat-square&label=&color=1f2937" alt="apache/iceberg-python stars"/> | **35** | Decimals between -1 and 1 round the right way ([arrow-go#1589](https://github.com/apache/arrow-go/pull/1589)); string-to-decimal casts that would round are rejected ([iceberg-go#2458](https://github.com/apache/iceberg-go/pull/2458)) |
 | **[Docling · Feast · k8sgpt](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Adocling-project/docling%20repo%3Afeast-dev/feast%20repo%3Ak8sgpt-ai/k8sgpt)** | <img src="https://img.shields.io/github/stars/docling-project/docling?style=flat-square&label=&color=1f2937" alt="docling-project/docling stars"/> | **32** | Patent tables keep sub- and superscripts in rich cells ([docling#5236](https://github.com/docling-project/docling/pull/5236)); ClickHouse point-in-time join fix ([feast#7152](https://github.com/feast-dev/feast/pull/7152)); HPA analyzer only requires requests on utilization-scaled targets ([k8sgpt#1971](https://github.com/k8sgpt-ai/k8sgpt/pull/1971)) |
-| **[A2A Protocol SDKs](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aa2aproject/a2a-python%20repo%3Aa2aproject/a2a-go)** | <img src="https://img.shields.io/github/stars/a2aproject/a2a-python?style=flat-square&label=&color=1f2937" alt="a2aproject/a2a-python stars"/> | **20** | Canceler panics are reported during concurrent cancellation ([a2a-go#535](https://github.com/a2aproject/a2a-go/pull/535)); malformed v0.3 JSON-RPC responses raise A2A errors ([a2a-python#1435](https://github.com/a2aproject/a2a-python/pull/1435)) |
+| **[A2A Protocol SDKs](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aa2aproject/a2a-python%20repo%3Aa2aproject/a2a-go)** | <img src="https://img.shields.io/github/stars/a2aproject/a2a-python?style=flat-square&label=&color=1f2937" alt="a2aproject/a2a-python stars"/> | **21** | Canceler panics are reported during concurrent cancellation ([a2a-go#535](https://github.com/a2aproject/a2a-go/pull/535)); malformed v0.3 JSON-RPC responses raise A2A errors ([a2a-python#1435](https://github.com/a2aproject/a2a-python/pull/1435)) |
 | **[NVIDIA NeMo](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3ANVIDIA/NeMo-Agent-Toolkit%20repo%3ANVIDIA-NeMo/Speech)** | <img src="https://img.shields.io/github/stars/NVIDIA/NeMo-Agent-Toolkit?style=flat-square&label=&color=1f2937" alt="NVIDIA/NeMo-Agent-Toolkit stars"/> | **17** | Semantic Kernel streaming keeps working under the profiler and records total tokens ([#2572](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2572)) |
 | **[LiveKit Agents](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Alivekit/agents)** | <img src="https://img.shields.io/github/stars/livekit/agents?style=flat-square&label=&color=1f2937" alt="livekit/agents stars"/> | **6** | Per-call `language` passed to `recognize()` no longer leaks into later calls ([#8054](https://github.com/livekit/agents/pull/8054)) |
 | **[OpenTelemetry Operator](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aopen-telemetry/opentelemetry-operator)** | <img src="https://img.shields.io/github/stars/open-telemetry/opentelemetry-operator?style=flat-square&label=&color=1f2937" alt="open-telemetry/opentelemetry-operator stars"/> | **4** | Target allocator pod honours `dnsPolicy` and `hostPID` ([#5951](https://github.com/open-telemetry/opentelemetry-operator/pull/5951), [#5961](https://github.com/open-telemetry/opentelemetry-operator/pull/5961)) |
@@ -171,7 +171,7 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 
 <!-- ALL:START -->
 <details>
-<summary><b>📜 All 463 merged pull requests, grouped by project (click to expand)</b></summary>
+<summary><b>📜 All 464 merged pull requests, grouped by project (click to expand)</b></summary>
 <br/>
 
 **[GoogleCloudPlatform/k8s-aibom](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3AGoogleCloudPlatform/k8s-aibom)** · 87
@@ -635,6 +635,16 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 - [#2490](https://github.com/apache/iceberg-go/pull/2490) fix(table): omit snapshot totals the parent summary does not report
 - [#2458](https://github.com/apache/iceberg-go/pull/2458) fix(literals): reject string-to-decimal casts that would round
 
+**[a2aproject/a2a-python](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aa2aproject/a2a-python)** · 7
+
+- [#1606](https://github.com/a2aproject/a2a-python/pull/1606) fix(compat): raise A2A errors for malformed v0.3 JSON-RPC stream events
+- [#1573](https://github.com/a2aproject/a2a-python/pull/1573) fix(plugins): don't fail calls on interface URLs without a valid port
+- [#1544](https://github.com/a2aproject/a2a-python/pull/1544) fix(server): write v0.3-format rows to a custom table_name
+- [#1502](https://github.com/a2aproject/a2a-python/pull/1502) fix(compat): accept an empty body when deleting a v0.3 REST push config
+- [#1435](https://github.com/a2aproject/a2a-python/pull/1435) fix(compat): raise A2A errors for malformed v0.3 JSON-RPC responses
+- [#1434](https://github.com/a2aproject/a2a-python/pull/1434) fix(compat): serve v0.3 gRPC agent cards with a device code OAuth flow
+- [#1431](https://github.com/a2aproject/a2a-python/pull/1431) fix: reject decoded values that are not objects in parse_lenient
+
 **[microsoft/edge-ai](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Amicrosoft/edge-ai)** · 7
 
 - [#862](https://github.com/microsoft/edge-ai/pull/862) chore(terraform): move cross-variable validations to lifecycle preconditions
@@ -644,15 +654,6 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 - [#874](https://github.com/microsoft/edge-ai/pull/874) test(terraform): add plan-level tests for 032-fabric-rti and 072-azure-local-host
 - [#875](https://github.com/microsoft/edge-ai/pull/875) test(terraform): add plan-level tests for 080-azureml and 140-azureml
 - [#821](https://github.com/microsoft/edge-ai/pull/821) test(terraform): add plan-level tests for 031-fabric and 111-assets
-
-**[a2aproject/a2a-python](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aa2aproject/a2a-python)** · 6
-
-- [#1573](https://github.com/a2aproject/a2a-python/pull/1573) fix(plugins): don't fail calls on interface URLs without a valid port
-- [#1544](https://github.com/a2aproject/a2a-python/pull/1544) fix(server): write v0.3-format rows to a custom table_name
-- [#1502](https://github.com/a2aproject/a2a-python/pull/1502) fix(compat): accept an empty body when deleting a v0.3 REST push config
-- [#1435](https://github.com/a2aproject/a2a-python/pull/1435) fix(compat): raise A2A errors for malformed v0.3 JSON-RPC responses
-- [#1434](https://github.com/a2aproject/a2a-python/pull/1434) fix(compat): serve v0.3 gRPC agent cards with a device code OAuth flow
-- [#1431](https://github.com/a2aproject/a2a-python/pull/1431) fix: reject decoded values that are not objects in parse_lenient
 
 **[livekit/agents](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Alivekit/agents)** · 6
 
@@ -706,7 +707,7 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 </details>
 <!-- ALL:END -->
 
-<p align="center"><sub>🤖 This section is refreshed automatically by a GitHub Action · last run <!-- UPDATED -->22 Dec 2026<!-- /UPDATED --></sub></p>
+<p align="center"><sub>🤖 This section is refreshed automatically by a GitHub Action · last run <!-- UPDATED -->23 Dec 2026<!-- /UPDATED --></sub></p>
 
 ---
 
