@@ -109,16 +109,16 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 
 <!-- STATS:START -->
 <p align="center">
-  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged"><img src="https://img.shields.io/badge/merged%20upstream-470%20PRs-C4904A?style=for-the-badge&logo=git&logoColor=white" alt="470 merged pull requests"/></a>
+  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged"><img src="https://img.shields.io/badge/merged%20upstream-474%20PRs-C4904A?style=for-the-badge&logo=git&logoColor=white" alt="474 merged pull requests"/></a>
   <img src="https://img.shields.io/badge/projects-23-2F6B58?style=for-the-badge&logo=github&logoColor=white" alt="23 projects"/>
-  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43+is%3Aopen"><img src="https://img.shields.io/badge/in%20review-52%20PRs-5E8C5A?style=for-the-badge&logo=githubactions&logoColor=white" alt="52 pull requests in review"/></a>
+  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43+is%3Aopen"><img src="https://img.shields.io/badge/in%20review-51%20PRs-5E8C5A?style=for-the-badge&logo=githubactions&logoColor=white" alt="51 pull requests in review"/></a>
   <img src="https://img.shields.io/badge/since-Oct%202026-334155?style=for-the-badge" alt="since Oct 2026"/>
 </p>
 <p align="center">
   <img src="https://img.shields.io/badge/Microsoft-141-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Microsoft: 141 merged"/>
   <img src="https://img.shields.io/badge/Apache-94-D22128?style=flat-square&logo=apache&logoColor=white" alt="Apache: 94 merged"/>
   <img src="https://img.shields.io/badge/Google%20Cloud-87-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud: 87 merged"/>
-  <img src="https://img.shields.io/badge/Elastic-68-005571?style=flat-square&logo=elastic&logoColor=white" alt="Elastic: 68 merged"/>
+  <img src="https://img.shields.io/badge/Elastic-72-005571?style=flat-square&logo=elastic&logoColor=white" alt="Elastic: 72 merged"/>
   <img src="https://img.shields.io/badge/A2A%20%C2%B7%20Linux%20Foundation-21-4B6A9B?style=flat-square&logo=linuxfoundation&logoColor=white" alt="A2A · Linux Foundation: 21 merged"/>
   <img src="https://img.shields.io/badge/NVIDIA-17-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="NVIDIA: 17 merged"/>
   <img src="https://img.shields.io/badge/k8sgpt-16-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="k8sgpt: 16 merged"/>
@@ -135,7 +135,7 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 | Project | ⭐ Stars | Merged | One fix from there |
 |:--|:--:|:--:|:--|
 | **[Google Cloud k8s-aibom](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3AGoogleCloudPlatform/k8s-aibom)** | <img src="https://img.shields.io/github/stars/GoogleCloudPlatform/k8s-aibom?style=flat-square&label=&color=1f2937" alt="GoogleCloudPlatform/k8s-aibom stars"/> | **87** | AI-BOM scraper detects TF Serving, TorchServe, KServe, Xinference and Aphrodite ([#190](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/190), [#198](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/198)); controller emits `NamespaceObserved` events ([#187](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/187)) |
-| **[Elastic Connectors](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aelastic/connectors)** | <img src="https://img.shields.io/github/stars/elastic/connectors?style=flat-square&label=&color=1f2937" alt="elastic/connectors stars"/> | **68** | Syncs fail loudly when the index total-fields limit is hit instead of dropping documents ([#4578](https://github.com/elastic/connectors/pull/4578)); Box pagination stops after the last page ([#4623](https://github.com/elastic/connectors/pull/4623)) |
+| **[Elastic Connectors](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aelastic/connectors)** | <img src="https://img.shields.io/github/stars/elastic/connectors?style=flat-square&label=&color=1f2937" alt="elastic/connectors stars"/> | **72** | Syncs fail loudly when the index total-fields limit is hit instead of dropping documents ([#4578](https://github.com/elastic/connectors/pull/4578)); Box pagination stops after the last page ([#4623](https://github.com/elastic/connectors/pull/4623)) |
 | **[Microsoft PyRIT](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Amicrosoft/PyRIT)** | <img src="https://img.shields.io/github/stars/microsoft/PyRIT?style=flat-square&label=&color=1f2937" alt="microsoft/PyRIT stars"/> | **67** | Non-BMP characters written as surrogate pairs in `UnicodeReplacementConverter` ([#3132](https://github.com/microsoft/PyRIT/pull/3132)); converter identifiers now include every setting that changes output ([#3288](https://github.com/microsoft/PyRIT/pull/3288)) |
 | **[Microsoft Agent Governance Toolkit](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Amicrosoft/agent-governance-toolkit)** | <img src="https://img.shields.io/github/stars/microsoft/agent-governance-toolkit?style=flat-square&label=&color=1f2937" alt="microsoft/agent-governance-toolkit stars"/> | **58** | SLO burn rate computed against the allowed error ratio ([#4287](https://github.com/microsoft/agent-governance-toolkit/pull/4287)); circuit breaker frees its HALF_OPEN probe slot when the probe is cancelled ([#4278](https://github.com/microsoft/agent-governance-toolkit/pull/4278)) |
 | **[Apache DevLake](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aapache/devlake)** | <img src="https://img.shields.io/github/stars/apache/devlake?style=flat-square&label=&color=1f2937" alt="apache/devlake stars"/> | **40** | Tempo and Taiga collectors page through every result instead of silently stopping early ([#9321](https://github.com/apache/devlake/pull/9321), [#9341](https://github.com/apache/devlake/pull/9341)) |
@@ -159,19 +159,19 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 <!-- LATEST:START -->
 | Repository | Pull request | Status |
 |:--|:--|:--:|
+| [apache/arrow-go](https://github.com/apache/arrow-go) | [fix(arrow/array): append through AppendWithSize on fixed-size list builders](https://github.com/apache/arrow-go/pull/2043) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
+| [microsoft/PyRIT](https://github.com/microsoft/PyRIT) | [FIX: Apply with_value_source to both children of the fallback scorers](https://github.com/microsoft/PyRIT/pull/5735) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
+| [apache/devlake](https://github.com/apache/devlake) | [fix(jenkins): count NOT_BUILT builds as failed](https://github.com/apache/devlake/pull/9592) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
+| [elastic/connectors](https://github.com/elastic/connectors) | [fix(dropbox): fail the sync when a listing page fails](https://github.com/elastic/connectors/pull/5329) | <img src="https://img.shields.io/badge/merged-A0703C?style=flat-square&logo=git&logoColor=white" alt="merged"/> |
 | [apache/superset](https://github.com/apache/superset) | [fix(netezza): keep milliseconds and microseconds in epoch_ms/epoch_us columns](https://github.com/apache/superset/pull/48809) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
 | [apache/devlake](https://github.com/apache/devlake) | [fix(circleci): mark timed-out, infrastructure-failed and canceled jobs as failures](https://github.com/apache/devlake/pull/9590) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
-| [elastic/connectors](https://github.com/elastic/connectors) | [fix(confluence): fail the sync when a listing page fails](https://github.com/elastic/connectors/pull/5327) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
+| [elastic/connectors](https://github.com/elastic/connectors) | [fix(confluence): fail the sync when a listing page fails](https://github.com/elastic/connectors/pull/5327) | <img src="https://img.shields.io/badge/merged-A0703C?style=flat-square&logo=git&logoColor=white" alt="merged"/> |
 | [apache/superset](https://github.com/apache/superset) | [fix(redshift): keep milliseconds and microseconds in epoch_ms/epoch_us columns](https://github.com/apache/superset/pull/48762) | <img src="https://img.shields.io/badge/merged-A0703C?style=flat-square&logo=git&logoColor=white" alt="merged"/> |
-| [elastic/connectors](https://github.com/elastic/connectors) | [fix(jira): fail the sync when an issue search page fails](https://github.com/elastic/connectors/pull/5324) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
-| [apache/devlake](https://github.com/apache/devlake) | [fix(circleci): mark running, on-hold and failing workflows and jobs as in progress](https://github.com/apache/devlake/pull/9583) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
-| [microsoft/PyRIT](https://github.com/microsoft/PyRIT) | [FIX: Accept an integral float grade from an ASSERT judge as the declared integer grade](https://github.com/microsoft/PyRIT/pull/5723) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
-| [microsoft/PyRIT](https://github.com/microsoft/PyRIT) | [FIX: Keep GLOBAL_MEMORY_LABELS on BargeInAttack, SequentialAttack and DecompositionAttack results](https://github.com/microsoft/PyRIT/pull/5721) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
 <!-- LATEST:END -->
 
 <!-- ALL:START -->
 <details>
-<summary><b>📜 All 470 merged pull requests, grouped by project (click to expand)</b></summary>
+<summary><b>📜 All 474 merged pull requests, grouped by project (click to expand)</b></summary>
 <br/>
 
 **[GoogleCloudPlatform/k8s-aibom](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3AGoogleCloudPlatform/k8s-aibom)** · 87
@@ -264,8 +264,12 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 - [#185](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/185) scraper: detect alpindale/aphrodite-openai Aphrodite Engine server
 - [#184](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/184) scraper: detect xprobe/xinference Xinference server
 
-**[elastic/connectors](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aelastic/connectors)** · 68
+**[elastic/connectors](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aelastic/connectors)** · 72
 
+- [#5329](https://github.com/elastic/connectors/pull/5329) fix(dropbox): fail the sync when a listing page fails
+- [#5327](https://github.com/elastic/connectors/pull/5327) fix(confluence): fail the sync when a listing page fails
+- [#5324](https://github.com/elastic/connectors/pull/5324) fix(jira): fail the sync when an issue search page fails
+- [#5323](https://github.com/elastic/connectors/pull/5323) fix(gitlab): fail the sync when a listing page fails
 - [#5186](https://github.com/elastic/connectors/pull/5186) fix(confluence): fail the sync when a results page can't be read
 - [#5185](https://github.com/elastic/connectors/pull/5185) fix(onedrive): fail the sync when a listing page fails
 - [#5163](https://github.com/elastic/connectors/pull/5163) fix(zoom): fail the sync when a listing page fails
