@@ -111,7 +111,7 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 <p align="center">
   <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged"><img src="https://img.shields.io/badge/merged%20upstream-474%20PRs-C4904A?style=for-the-badge&logo=git&logoColor=white" alt="474 merged pull requests"/></a>
   <img src="https://img.shields.io/badge/projects-23-2F6B58?style=for-the-badge&logo=github&logoColor=white" alt="23 projects"/>
-  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43+is%3Aopen"><img src="https://img.shields.io/badge/in%20review-51%20PRs-5E8C5A?style=for-the-badge&logo=githubactions&logoColor=white" alt="51 pull requests in review"/></a>
+  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43+is%3Aopen"><img src="https://img.shields.io/badge/in%20review-55%20PRs-5E8C5A?style=for-the-badge&logo=githubactions&logoColor=white" alt="55 pull requests in review"/></a>
   <img src="https://img.shields.io/badge/since-Oct%202026-334155?style=for-the-badge" alt="since Oct 2026"/>
 </p>
 <p align="center">
@@ -159,14 +159,14 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 <!-- LATEST:START -->
 | Repository | Pull request | Status |
 |:--|:--|:--:|
+| [apache/superset](https://github.com/apache/superset) | [fix(impala): convert epoch_ms/epoch_us columns without a DOUBLE argument](https://github.com/apache/superset/pull/48917) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
+| [k8sgpt-ai/k8sgpt](https://github.com/k8sgpt-ai/k8sgpt) | [fix: report a failed pod create behind running StatefulSet pods](https://github.com/k8sgpt-ai/k8sgpt/pull/2085) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
+| [elastic/connectors](https://github.com/elastic/connectors) | [fix(jira): fail the sync when a project or issue request fails](https://github.com/elastic/connectors/pull/5350) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
+| [elastic/connectors](https://github.com/elastic/connectors) | [fix(sharepoint_server): fail the sync when a listing page fails](https://github.com/elastic/connectors/pull/5349) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
 | [apache/arrow-go](https://github.com/apache/arrow-go) | [fix(arrow/array): append through AppendWithSize on fixed-size list builders](https://github.com/apache/arrow-go/pull/2043) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
 | [microsoft/PyRIT](https://github.com/microsoft/PyRIT) | [FIX: Apply with_value_source to both children of the fallback scorers](https://github.com/microsoft/PyRIT/pull/5735) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
 | [apache/devlake](https://github.com/apache/devlake) | [fix(jenkins): count NOT_BUILT builds as failed](https://github.com/apache/devlake/pull/9592) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
 | [elastic/connectors](https://github.com/elastic/connectors) | [fix(dropbox): fail the sync when a listing page fails](https://github.com/elastic/connectors/pull/5329) | <img src="https://img.shields.io/badge/merged-A0703C?style=flat-square&logo=git&logoColor=white" alt="merged"/> |
-| [apache/superset](https://github.com/apache/superset) | [fix(netezza): keep milliseconds and microseconds in epoch_ms/epoch_us columns](https://github.com/apache/superset/pull/48809) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
-| [apache/devlake](https://github.com/apache/devlake) | [fix(circleci): mark timed-out, infrastructure-failed and canceled jobs as failures](https://github.com/apache/devlake/pull/9590) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
-| [elastic/connectors](https://github.com/elastic/connectors) | [fix(confluence): fail the sync when a listing page fails](https://github.com/elastic/connectors/pull/5327) | <img src="https://img.shields.io/badge/merged-A0703C?style=flat-square&logo=git&logoColor=white" alt="merged"/> |
-| [apache/superset](https://github.com/apache/superset) | [fix(redshift): keep milliseconds and microseconds in epoch_ms/epoch_us columns](https://github.com/apache/superset/pull/48762) | <img src="https://img.shields.io/badge/merged-A0703C?style=flat-square&logo=git&logoColor=white" alt="merged"/> |
 <!-- LATEST:END -->
 
 <!-- ALL:START -->
@@ -720,7 +720,7 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 </details>
 <!-- ALL:END -->
 
-<p align="center"><sub>🤖 This section is refreshed automatically by a GitHub Action · last run <!-- UPDATED -->28 Dec 2026<!-- /UPDATED --></sub></p>
+<p align="center"><sub>🤖 This section is refreshed automatically by a GitHub Action · last run <!-- UPDATED -->29 Dec 2026<!-- /UPDATED --></sub></p>
 
 ---
 
