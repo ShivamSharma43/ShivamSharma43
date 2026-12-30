@@ -109,14 +109,14 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 
 <!-- STATS:START -->
 <p align="center">
-  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged"><img src="https://img.shields.io/badge/merged%20upstream-479%20PRs-C4904A?style=for-the-badge&logo=git&logoColor=white" alt="479 merged pull requests"/></a>
+  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged"><img src="https://img.shields.io/badge/merged%20upstream-480%20PRs-C4904A?style=for-the-badge&logo=git&logoColor=white" alt="480 merged pull requests"/></a>
   <img src="https://img.shields.io/badge/projects-23-2F6B58?style=for-the-badge&logo=github&logoColor=white" alt="23 projects"/>
-  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43+is%3Aopen"><img src="https://img.shields.io/badge/in%20review-54%20PRs-5E8C5A?style=for-the-badge&logo=githubactions&logoColor=white" alt="54 pull requests in review"/></a>
+  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43+is%3Aopen"><img src="https://img.shields.io/badge/in%20review-53%20PRs-5E8C5A?style=for-the-badge&logo=githubactions&logoColor=white" alt="53 pull requests in review"/></a>
   <img src="https://img.shields.io/badge/since-Oct%202026-334155?style=for-the-badge" alt="since Oct 2026"/>
 </p>
 <p align="center">
   <img src="https://img.shields.io/badge/Microsoft-141-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Microsoft: 141 merged"/>
-  <img src="https://img.shields.io/badge/Apache-94-D22128?style=flat-square&logo=apache&logoColor=white" alt="Apache: 94 merged"/>
+  <img src="https://img.shields.io/badge/Apache-95-D22128?style=flat-square&logo=apache&logoColor=white" alt="Apache: 95 merged"/>
   <img src="https://img.shields.io/badge/Google%20Cloud-87-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud: 87 merged"/>
   <img src="https://img.shields.io/badge/Elastic-75-005571?style=flat-square&logo=elastic&logoColor=white" alt="Elastic: 75 merged"/>
   <img src="https://img.shields.io/badge/A2A%20%C2%B7%20Linux%20Foundation-21-4B6A9B?style=flat-square&logo=linuxfoundation&logoColor=white" alt="A2A · Linux Foundation: 21 merged"/>
@@ -161,7 +161,7 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 |:--|:--|:--:|
 | [k8sgpt-ai/k8sgpt](https://github.com/k8sgpt-ai/k8sgpt) | [fix: accept scale targets that set limits without requests](https://github.com/k8sgpt-ai/k8sgpt/pull/2091) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
 | [k8sgpt-ai/k8sgpt](https://github.com/k8sgpt-ai/k8sgpt) | [fix: do not report claims that wait for their first pod in the Storage analyzer](https://github.com/k8sgpt-ai/k8sgpt/pull/2089) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
-| [apache/superset](https://github.com/apache/superset) | [fix(hive): pass whole seconds to from_unixtime for epoch_ms/epoch_us columns](https://github.com/apache/superset/pull/48929) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
+| [apache/superset](https://github.com/apache/superset) | [fix(hive): pass whole seconds to from_unixtime for epoch_ms/epoch_us columns](https://github.com/apache/superset/pull/48929) | <img src="https://img.shields.io/badge/merged-A0703C?style=flat-square&logo=git&logoColor=white" alt="merged"/> |
 | [elastic/connectors](https://github.com/elastic/connectors) | [fix(confluence): fail the sync when space permissions cannot be read](https://github.com/elastic/connectors/pull/5352) | <img src="https://img.shields.io/badge/merged-A0703C?style=flat-square&logo=git&logoColor=white" alt="merged"/> |
 | [apache/superset](https://github.com/apache/superset) | [fix(impala): convert epoch_ms/epoch_us columns without a DOUBLE argument](https://github.com/apache/superset/pull/48917) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
 | [k8sgpt-ai/k8sgpt](https://github.com/k8sgpt-ai/k8sgpt) | [fix: report a failed pod create behind running StatefulSet pods](https://github.com/k8sgpt-ai/k8sgpt/pull/2085) | <img src="https://img.shields.io/badge/merged-A0703C?style=flat-square&logo=git&logoColor=white" alt="merged"/> |
@@ -171,7 +171,7 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 
 <!-- ALL:START -->
 <details>
-<summary><b>📜 All 479 merged pull requests, grouped by project (click to expand)</b></summary>
+<summary><b>📜 All 480 merged pull requests, grouped by project (click to expand)</b></summary>
 <br/>
 
 **[GoogleCloudPlatform/k8s-aibom](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3AGoogleCloudPlatform/k8s-aibom)** · 87
@@ -540,8 +540,9 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 - [#1612](https://github.com/apache/arrow-go/pull/1612) fix(arrow/ipc): account for the offset when truncating union buffers
 - [#1589](https://github.com/apache/arrow-go/pull/1589) fix(arrow/compute): round decimals between -1 and 1 in the right direction
 
-**[apache/superset](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aapache/superset)** · 18
+**[apache/superset](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aapache/superset)** · 19
 
+- [#48929](https://github.com/apache/superset/pull/48929) fix(hive): pass whole seconds to from_unixtime for epoch_ms/epoch_us columns
 - [#48762](https://github.com/apache/superset/pull/48762) fix(redshift): keep milliseconds and microseconds in epoch_ms/epoch_us columns
 - [#48705](https://github.com/apache/superset/pull/48705) fix(yugabytedb): keep sub-second and pre-1970 values in epoch_ms/epoch_us columns
 - [#47608](https://github.com/apache/superset/pull/47608) fix(teradata): keep the time of day in the Minute and Hour time grains
@@ -725,7 +726,7 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 </details>
 <!-- ALL:END -->
 
-<p align="center"><sub>🤖 This section is refreshed automatically by a GitHub Action · last run <!-- UPDATED -->29 Dec 2026<!-- /UPDATED --></sub></p>
+<p align="center"><sub>🤖 This section is refreshed automatically by a GitHub Action · last run <!-- UPDATED -->30 Dec 2026<!-- /UPDATED --></sub></p>
 
 ---
 
