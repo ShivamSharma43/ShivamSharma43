@@ -109,16 +109,16 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 
 <!-- STATS:START -->
 <p align="center">
-  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged"><img src="https://img.shields.io/badge/merged%20upstream-487%20PRs-C4904A?style=for-the-badge&logo=git&logoColor=white" alt="487 merged pull requests"/></a>
+  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged"><img src="https://img.shields.io/badge/merged%20upstream-496%20PRs-C4904A?style=for-the-badge&logo=git&logoColor=white" alt="496 merged pull requests"/></a>
   <img src="https://img.shields.io/badge/projects-23-2F6B58?style=for-the-badge&logo=github&logoColor=white" alt="23 projects"/>
-  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43+is%3Aopen"><img src="https://img.shields.io/badge/in%20review-56%20PRs-5E8C5A?style=for-the-badge&logo=githubactions&logoColor=white" alt="56 pull requests in review"/></a>
+  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43+is%3Aopen"><img src="https://img.shields.io/badge/in%20review-51%20PRs-5E8C5A?style=for-the-badge&logo=githubactions&logoColor=white" alt="51 pull requests in review"/></a>
   <img src="https://img.shields.io/badge/since-Oct%202026-334155?style=for-the-badge" alt="since Oct 2026"/>
 </p>
 <p align="center">
   <img src="https://img.shields.io/badge/Microsoft-142-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Microsoft: 142 merged"/>
-  <img src="https://img.shields.io/badge/Apache-98-D22128?style=flat-square&logo=apache&logoColor=white" alt="Apache: 98 merged"/>
+  <img src="https://img.shields.io/badge/Apache-101-D22128?style=flat-square&logo=apache&logoColor=white" alt="Apache: 101 merged"/>
   <img src="https://img.shields.io/badge/Google%20Cloud-87-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud: 87 merged"/>
-  <img src="https://img.shields.io/badge/Elastic-77-005571?style=flat-square&logo=elastic&logoColor=white" alt="Elastic: 77 merged"/>
+  <img src="https://img.shields.io/badge/Elastic-83-005571?style=flat-square&logo=elastic&logoColor=white" alt="Elastic: 83 merged"/>
   <img src="https://img.shields.io/badge/A2A%20%C2%B7%20Linux%20Foundation-21-4B6A9B?style=flat-square&logo=linuxfoundation&logoColor=white" alt="A2A · Linux Foundation: 21 merged"/>
   <img src="https://img.shields.io/badge/k8sgpt-19-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="k8sgpt: 19 merged"/>
   <img src="https://img.shields.io/badge/NVIDIA-17-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="NVIDIA: 17 merged"/>
@@ -135,7 +135,7 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 | Project | ⭐ Stars | Merged | One fix from there |
 |:--|:--:|:--:|:--|
 | **[Google Cloud k8s-aibom](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3AGoogleCloudPlatform/k8s-aibom)** | <img src="https://img.shields.io/github/stars/GoogleCloudPlatform/k8s-aibom?style=flat-square&label=&color=1f2937" alt="GoogleCloudPlatform/k8s-aibom stars"/> | **87** | AI-BOM scraper detects TF Serving, TorchServe, KServe, Xinference and Aphrodite ([#190](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/190), [#198](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/198)); controller emits `NamespaceObserved` events ([#187](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/187)) |
-| **[Elastic Connectors](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aelastic/connectors)** | <img src="https://img.shields.io/github/stars/elastic/connectors?style=flat-square&label=&color=1f2937" alt="elastic/connectors stars"/> | **77** | Syncs fail loudly when the index total-fields limit is hit instead of dropping documents ([#4578](https://github.com/elastic/connectors/pull/4578)); Box pagination stops after the last page ([#4623](https://github.com/elastic/connectors/pull/4623)) |
+| **[Elastic Connectors](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aelastic/connectors)** | <img src="https://img.shields.io/github/stars/elastic/connectors?style=flat-square&label=&color=1f2937" alt="elastic/connectors stars"/> | **83** | Syncs fail loudly when the index total-fields limit is hit instead of dropping documents ([#4578](https://github.com/elastic/connectors/pull/4578)); Box pagination stops after the last page ([#4623](https://github.com/elastic/connectors/pull/4623)) |
 | **[Microsoft PyRIT](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Amicrosoft/PyRIT)** | <img src="https://img.shields.io/github/stars/microsoft/PyRIT?style=flat-square&label=&color=1f2937" alt="microsoft/PyRIT stars"/> | **68** | Non-BMP characters written as surrogate pairs in `UnicodeReplacementConverter` ([#3132](https://github.com/microsoft/PyRIT/pull/3132)); converter identifiers now include every setting that changes output ([#3288](https://github.com/microsoft/PyRIT/pull/3288)) |
 | **[Microsoft Agent Governance Toolkit](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Amicrosoft/agent-governance-toolkit)** | <img src="https://img.shields.io/github/stars/microsoft/agent-governance-toolkit?style=flat-square&label=&color=1f2937" alt="microsoft/agent-governance-toolkit stars"/> | **58** | SLO burn rate computed against the allowed error ratio ([#4287](https://github.com/microsoft/agent-governance-toolkit/pull/4287)); circuit breaker frees its HALF_OPEN probe slot when the probe is cancelled ([#4278](https://github.com/microsoft/agent-governance-toolkit/pull/4278)) |
 | **[Apache DevLake](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aapache/devlake)** | <img src="https://img.shields.io/github/stars/apache/devlake?style=flat-square&label=&color=1f2937" alt="apache/devlake stars"/> | **41** | Tempo and Taiga collectors page through every result instead of silently stopping early ([#9321](https://github.com/apache/devlake/pull/9321), [#9341](https://github.com/apache/devlake/pull/9341)) |
@@ -159,19 +159,19 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 <!-- LATEST:START -->
 | Repository | Pull request | Status |
 |:--|:--|:--:|
-| [elastic/connectors](https://github.com/elastic/connectors) | [fix(servicenow): send the unserviced requests of a batch again](https://github.com/elastic/connectors/pull/5372) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
-| [apache/superset](https://github.com/apache/superset) | [fix(datafusion): accept float epoch_ms/epoch_us columns on older versions](https://github.com/apache/superset/pull/49031) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
-| [elastic/connectors](https://github.com/elastic/connectors) | [fix(servicenow): fail the sync when a table or attachment request fails](https://github.com/elastic/connectors/pull/5371) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
+| [apache/superset](https://github.com/apache/superset) | [fix(databend): convert epoch columns to timestamps](https://github.com/apache/superset/pull/49043) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
+| [k8sgpt-ai/k8sgpt](https://github.com/k8sgpt-ai/k8sgpt) | [fix: look up the docs of a Service without endpoints in the Service schema](https://github.com/k8sgpt-ai/k8sgpt/pull/2113) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
+| [elastic/connectors](https://github.com/elastic/connectors) | [fix(s3): fail the sync when a bucket listing fails](https://github.com/elastic/connectors/pull/5374) | <img src="https://img.shields.io/badge/merged-A0703C?style=flat-square&logo=git&logoColor=white" alt="merged"/> |
+| [elastic/connectors](https://github.com/elastic/connectors) | [test(sandfly): do not use a license that expires on a fixed date](https://github.com/elastic/connectors/pull/5373) | <img src="https://img.shields.io/badge/merged-A0703C?style=flat-square&logo=git&logoColor=white" alt="merged"/> |
+| [elastic/connectors](https://github.com/elastic/connectors) | [fix(servicenow): send the unserviced requests of a batch again](https://github.com/elastic/connectors/pull/5372) | <img src="https://img.shields.io/badge/merged-A0703C?style=flat-square&logo=git&logoColor=white" alt="merged"/> |
+| [apache/superset](https://github.com/apache/superset) | [fix(datafusion): accept float epoch_ms/epoch_us columns on older versions](https://github.com/apache/superset/pull/49031) | <img src="https://img.shields.io/badge/merged-A0703C?style=flat-square&logo=git&logoColor=white" alt="merged"/> |
+| [elastic/connectors](https://github.com/elastic/connectors) | [fix(servicenow): fail the sync when a table or attachment request fails](https://github.com/elastic/connectors/pull/5371) | <img src="https://img.shields.io/badge/merged-A0703C?style=flat-square&logo=git&logoColor=white" alt="merged"/> |
 | [k8sgpt-ai/k8sgpt](https://github.com/k8sgpt-ai/k8sgpt) | [fix: count default StorageClasses that --resource or --selector leave out](https://github.com/k8sgpt-ai/k8sgpt/pull/2103) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
-| [apache/superset](https://github.com/apache/superset) | [fix(parseable): convert epoch_ms/epoch_us columns without a division](https://github.com/apache/superset/pull/48995) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
-| [elastic/connectors](https://github.com/elastic/connectors) | [fix(confluence): do not log credentials when space permissions cannot be read](https://github.com/elastic/connectors/pull/5365) | <img src="https://img.shields.io/badge/merged-A0703C?style=flat-square&logo=git&logoColor=white" alt="merged"/> |
-| [elastic/connectors](https://github.com/elastic/connectors) | [fix(servicenow): fail the sync when access control data cannot be read](https://github.com/elastic/connectors/pull/5364) | <img src="https://img.shields.io/badge/merged-A0703C?style=flat-square&logo=git&logoColor=white" alt="merged"/> |
-| [k8sgpt-ai/k8sgpt](https://github.com/k8sgpt-ai/k8sgpt) | [fix: do not report an HPA whose target is scaled to zero](https://github.com/k8sgpt-ai/k8sgpt/pull/2101) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
 <!-- LATEST:END -->
 
 <!-- ALL:START -->
 <details>
-<summary><b>📜 All 487 merged pull requests, grouped by project (click to expand)</b></summary>
+<summary><b>📜 All 496 merged pull requests, grouped by project (click to expand)</b></summary>
 <br/>
 
 **[GoogleCloudPlatform/k8s-aibom](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3AGoogleCloudPlatform/k8s-aibom)** · 87
@@ -264,8 +264,14 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 - [#185](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/185) scraper: detect alpindale/aphrodite-openai Aphrodite Engine server
 - [#184](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/184) scraper: detect xprobe/xinference Xinference server
 
-**[elastic/connectors](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aelastic/connectors)** · 77
+**[elastic/connectors](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aelastic/connectors)** · 83
 
+- [#5374](https://github.com/elastic/connectors/pull/5374) fix(s3): fail the sync when a bucket listing fails
+- [#5223](https://github.com/elastic/connectors/pull/5223) fix(onedrive): match advanced rule owners regardless of case
+- [#5371](https://github.com/elastic/connectors/pull/5371) fix(servicenow): fail the sync when a table or attachment request fails
+- [#5372](https://github.com/elastic/connectors/pull/5372) fix(servicenow): send the unserviced requests of a batch again
+- [#5363](https://github.com/elastic/connectors/pull/5363) fix(box): fail the sync when a folder listing fails
+- [#5373](https://github.com/elastic/connectors/pull/5373) test(sandfly): do not use a license that expires on a fixed date
 - [#5365](https://github.com/elastic/connectors/pull/5365) fix(confluence): do not log credentials when space permissions cannot be read
 - [#5364](https://github.com/elastic/connectors/pull/5364) fix(servicenow): fail the sync when access control data cannot be read
 - [#5350](https://github.com/elastic/connectors/pull/5350) fix(jira): fail the sync when a project or issue request fails
@@ -520,6 +526,33 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 - [#9321](https://github.com/apache/devlake/pull/9321) fix(tempo): page through all teams in the teams API and scope search
 - [#9307](https://github.com/apache/devlake/pull/9307) fix(tempo): paginate teams with metadata.next instead of a missing total
 
+**[apache/superset](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aapache/superset)** · 24
+
+- [#48995](https://github.com/apache/superset/pull/48995) fix(parseable): convert epoch_ms/epoch_us columns without a division
+- [#49031](https://github.com/apache/superset/pull/49031) fix(datafusion): accept float epoch_ms/epoch_us columns on older versions
+- [#48809](https://github.com/apache/superset/pull/48809) fix(netezza): keep milliseconds and microseconds in epoch_ms/epoch_us columns
+- [#48992](https://github.com/apache/superset/pull/48992) fix(datafusion): keep milliseconds and microseconds in epoch_ms/epoch_us columns
+- [#48917](https://github.com/apache/superset/pull/48917) fix(impala): convert epoch_ms/epoch_us columns without a DOUBLE argument
+- [#48929](https://github.com/apache/superset/pull/48929) fix(hive): pass whole seconds to from_unixtime for epoch_ms/epoch_us columns
+- [#48762](https://github.com/apache/superset/pull/48762) fix(redshift): keep milliseconds and microseconds in epoch_ms/epoch_us columns
+- [#48705](https://github.com/apache/superset/pull/48705) fix(yugabytedb): keep sub-second and pre-1970 values in epoch_ms/epoch_us columns
+- [#47608](https://github.com/apache/superset/pull/47608) fix(teradata): keep the time of day in the Minute and Hour time grains
+- [#47602](https://github.com/apache/superset/pull/47602) fix(denodo): start the Week time grain on Monday
+- [#47620](https://github.com/apache/superset/pull/47620) fix(phoenix): build the Quarter time grain without TRUNC(..., 'QUARTER')
+- [#47573](https://github.com/apache/superset/pull/47573) fix(dynamodb,mongodb): keep the first day of a week in its own week
+- [#47225](https://github.com/apache/superset/pull/47225) fix(drill): keep the time of day when converting epoch columns
+- [#47311](https://github.com/apache/superset/pull/47311) fix(ibmi): drop the time of day in Week, Month, Quarter and Year grains
+- [#47279](https://github.com/apache/superset/pull/47279) fix(teradata): start the Week time grain on Monday
+- [#47152](https://github.com/apache/superset/pull/47152) fix(ydb): convert epoch columns with DateTime::FromSeconds
+- [#47150](https://github.com/apache/superset/pull/47150) fix(firebird): use a full timestamp as the base for epoch columns
+- [#47076](https://github.com/apache/superset/pull/47076) fix(dremio): keep the time of day when converting epoch columns
+- [#47075](https://github.com/apache/superset/pull/47075) fix(hana): use valid HANA SQL to convert epoch columns
+- [#47030](https://github.com/apache/superset/pull/47030) fix(denodo): pass milliseconds to GETTIMEFROMMILLIS for epoch columns
+- [#46899](https://github.com/apache/superset/pull/46899) fix(export): write URL-like strings as text in Excel exports
+- [#46898](https://github.com/apache/superset/pull/46898) fix(hive): keep Sundays in their own week for the Sunday-Saturday grains
+- [#46900](https://github.com/apache/superset/pull/46900) fix(ibmi): convert epoch columns to timestamps on IBM Db2 for i
+- [#46897](https://github.com/apache/superset/pull/46897) fix(kusto): emit valid T-SQL for the KustoSQL second time grain
+
 **[apache/arrow-go](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aapache/arrow-go)** · 21
 
 - [#1813](https://github.com/apache/arrow-go/pull/1813) fix(arrow/compute): write numeric to bool casts at the output offset
@@ -543,30 +576,6 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 - [#1590](https://github.com/apache/arrow-go/pull/1590) fix(arrow/ipc): write sliced list view arrays
 - [#1612](https://github.com/apache/arrow-go/pull/1612) fix(arrow/ipc): account for the offset when truncating union buffers
 - [#1589](https://github.com/apache/arrow-go/pull/1589) fix(arrow/compute): round decimals between -1 and 1 in the right direction
-
-**[apache/superset](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Aapache/superset)** · 21
-
-- [#48992](https://github.com/apache/superset/pull/48992) fix(datafusion): keep milliseconds and microseconds in epoch_ms/epoch_us columns
-- [#48917](https://github.com/apache/superset/pull/48917) fix(impala): convert epoch_ms/epoch_us columns without a DOUBLE argument
-- [#48929](https://github.com/apache/superset/pull/48929) fix(hive): pass whole seconds to from_unixtime for epoch_ms/epoch_us columns
-- [#48762](https://github.com/apache/superset/pull/48762) fix(redshift): keep milliseconds and microseconds in epoch_ms/epoch_us columns
-- [#48705](https://github.com/apache/superset/pull/48705) fix(yugabytedb): keep sub-second and pre-1970 values in epoch_ms/epoch_us columns
-- [#47608](https://github.com/apache/superset/pull/47608) fix(teradata): keep the time of day in the Minute and Hour time grains
-- [#47602](https://github.com/apache/superset/pull/47602) fix(denodo): start the Week time grain on Monday
-- [#47620](https://github.com/apache/superset/pull/47620) fix(phoenix): build the Quarter time grain without TRUNC(..., 'QUARTER')
-- [#47573](https://github.com/apache/superset/pull/47573) fix(dynamodb,mongodb): keep the first day of a week in its own week
-- [#47225](https://github.com/apache/superset/pull/47225) fix(drill): keep the time of day when converting epoch columns
-- [#47311](https://github.com/apache/superset/pull/47311) fix(ibmi): drop the time of day in Week, Month, Quarter and Year grains
-- [#47279](https://github.com/apache/superset/pull/47279) fix(teradata): start the Week time grain on Monday
-- [#47152](https://github.com/apache/superset/pull/47152) fix(ydb): convert epoch columns with DateTime::FromSeconds
-- [#47150](https://github.com/apache/superset/pull/47150) fix(firebird): use a full timestamp as the base for epoch columns
-- [#47076](https://github.com/apache/superset/pull/47076) fix(dremio): keep the time of day when converting epoch columns
-- [#47075](https://github.com/apache/superset/pull/47075) fix(hana): use valid HANA SQL to convert epoch columns
-- [#47030](https://github.com/apache/superset/pull/47030) fix(denodo): pass milliseconds to GETTIMEFROMMILLIS for epoch columns
-- [#46899](https://github.com/apache/superset/pull/46899) fix(export): write URL-like strings as text in Excel exports
-- [#46898](https://github.com/apache/superset/pull/46898) fix(hive): keep Sundays in their own week for the Sunday-Saturday grains
-- [#46900](https://github.com/apache/superset/pull/46900) fix(ibmi): convert epoch columns to timestamps on IBM Db2 for i
-- [#46897](https://github.com/apache/superset/pull/46897) fix(kusto): emit valid T-SQL for the KustoSQL second time grain
 
 **[k8sgpt-ai/k8sgpt](https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged%20repo%3Ak8sgpt-ai/k8sgpt)** · 19
 
