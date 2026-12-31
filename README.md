@@ -111,7 +111,7 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 <p align="center">
   <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43%20is%3Amerged"><img src="https://img.shields.io/badge/merged%20upstream-487%20PRs-C4904A?style=for-the-badge&logo=git&logoColor=white" alt="487 merged pull requests"/></a>
   <img src="https://img.shields.io/badge/projects-23-2F6B58?style=for-the-badge&logo=github&logoColor=white" alt="23 projects"/>
-  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43+is%3Aopen"><img src="https://img.shields.io/badge/in%20review-53%20PRs-5E8C5A?style=for-the-badge&logo=githubactions&logoColor=white" alt="53 pull requests in review"/></a>
+  <a href="https://github.com/pulls?q=is%3Apr%20author%3AShivamSharma43+is%3Aopen"><img src="https://img.shields.io/badge/in%20review-56%20PRs-5E8C5A?style=for-the-badge&logo=githubactions&logoColor=white" alt="56 pull requests in review"/></a>
   <img src="https://img.shields.io/badge/since-Oct%202026-334155?style=for-the-badge" alt="since Oct 2026"/>
 </p>
 <p align="center">
@@ -159,14 +159,14 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 <!-- LATEST:START -->
 | Repository | Pull request | Status |
 |:--|:--|:--:|
+| [elastic/connectors](https://github.com/elastic/connectors) | [fix(servicenow): send the unserviced requests of a batch again](https://github.com/elastic/connectors/pull/5372) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
+| [apache/superset](https://github.com/apache/superset) | [fix(datafusion): accept float epoch_ms/epoch_us columns on older versions](https://github.com/apache/superset/pull/49031) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
+| [elastic/connectors](https://github.com/elastic/connectors) | [fix(servicenow): fail the sync when a table or attachment request fails](https://github.com/elastic/connectors/pull/5371) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
 | [k8sgpt-ai/k8sgpt](https://github.com/k8sgpt-ai/k8sgpt) | [fix: count default StorageClasses that --resource or --selector leave out](https://github.com/k8sgpt-ai/k8sgpt/pull/2103) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
 | [apache/superset](https://github.com/apache/superset) | [fix(parseable): convert epoch_ms/epoch_us columns without a division](https://github.com/apache/superset/pull/48995) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
 | [elastic/connectors](https://github.com/elastic/connectors) | [fix(confluence): do not log credentials when space permissions cannot be read](https://github.com/elastic/connectors/pull/5365) | <img src="https://img.shields.io/badge/merged-A0703C?style=flat-square&logo=git&logoColor=white" alt="merged"/> |
 | [elastic/connectors](https://github.com/elastic/connectors) | [fix(servicenow): fail the sync when access control data cannot be read](https://github.com/elastic/connectors/pull/5364) | <img src="https://img.shields.io/badge/merged-A0703C?style=flat-square&logo=git&logoColor=white" alt="merged"/> |
 | [k8sgpt-ai/k8sgpt](https://github.com/k8sgpt-ai/k8sgpt) | [fix: do not report an HPA whose target is scaled to zero](https://github.com/k8sgpt-ai/k8sgpt/pull/2101) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
-| [apache/superset](https://github.com/apache/superset) | [fix(datafusion): keep milliseconds and microseconds in epoch_ms/epoch_us columns](https://github.com/apache/superset/pull/48992) | <img src="https://img.shields.io/badge/merged-A0703C?style=flat-square&logo=git&logoColor=white" alt="merged"/> |
-| [elastic/connectors](https://github.com/elastic/connectors) | [fix(box): fail the sync when a folder listing fails](https://github.com/elastic/connectors/pull/5363) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
-| [k8sgpt-ai/k8sgpt](https://github.com/k8sgpt-ai/k8sgpt) | [fix: accept scale targets that set limits without requests](https://github.com/k8sgpt-ai/k8sgpt/pull/2091) | <img src="https://img.shields.io/badge/in%20review-5E8C5A?style=flat-square&logo=github&logoColor=white" alt="in review"/> |
 <!-- LATEST:END -->
 
 <!-- ALL:START -->
@@ -733,7 +733,7 @@ Working on **Legend**, CoreWorks AI's AI chief of staff.
 </details>
 <!-- ALL:END -->
 
-<p align="center"><sub>🤖 This section is refreshed automatically by a GitHub Action · last run <!-- UPDATED -->30 Dec 2026<!-- /UPDATED --></sub></p>
+<p align="center"><sub>🤖 This section is refreshed automatically by a GitHub Action · last run <!-- UPDATED -->31 Dec 2026<!-- /UPDATED --></sub></p>
 
 ---
 
